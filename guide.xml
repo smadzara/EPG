@@ -4690,13 +4690,13 @@
   </programme>
   <programme start="20261130230000 +0000" stop="20261201000100 +0000" channel="US| BEIN SPORTS 2 HD">
     <title lang="en">Footvolley</title>
-    <desc lang="en">Pro Tour: From Hollywood Beach, Fla.(c)</desc>
+    <desc lang="en">Pro Tour: From Hollywood Beach, Fla.</desc>
     <category lang="en">Sports event</category>
     <category lang="en">Footvolley</category>
   </programme>
   <programme start="20261201000100 +0000" stop="20261201033000 +0000" channel="US| BEIN SPORTS 2 HD">
     <title lang="en">Premier Padel</title>
-    <desc lang="en">Mexico, Finals.(c)</desc>
+    <desc lang="en">Mexico, Finals.</desc>
     <category lang="en">Sports event</category>
     <category lang="en">Racquet</category>
   </programme>
@@ -5299,28 +5299,26 @@ Istodobno na DAZN-u (UTC): 18:00 RedZone - Week 12; 21:25 Seahawks @ 49ers (DAZN
     <desc lang="en">The Run Home with Scope and Fletch</desc>
     <category lang="en">Rugby League</category>
   </programme>
-  <programme start="20261130103000 +0000" stop="20261130124500 +0000" channel="CA| DAZN 1 HD">
+  <programme start="20261130103000 +0000" stop="20261130130000 +0000" channel="CA| DAZN 1 HD">
     <title lang="en">Higher League - Ethiopia: Debre Berhan vs. Arba Minch</title>
     <desc lang="en">Watch Soccer action as Arba Minch Kenema takes on Debre Berhan City
-(Kraj procijenjen.)
 
 Istodobno na DAZN-u (UTC): 12:30 Croatia U17 vs. Uruguay U17 (DAZN 2); 12:30 Bishoftu vs. Dessie (DAZN 3); 12:30 Italy U17 vs. Tajikistan U17 (DAZN 4)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20261130130000 +0000" stop="20261130151500 +0000" channel="CA| DAZN 1 HD">
+  <programme start="20261130130000 +0000" stop="20261130160000 +0000" channel="CA| DAZN 1 HD">
     <title lang="en">FIFA U-17 World Cup™: Brazil U17 vs. Mozambique U17</title>
     <desc lang="en">Watch Soccer action as Mozambique U17 takes on Brazil U17
-(Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:30 Croatia U17 vs. Uruguay U17 (DAZN 2); 12:30 Bishoftu vs. Dessie (DAZN 3); 12:30 Italy U17 vs. Tajikistan U17 (DAZN 4); 13:00 Discoveries FC vs. Paynesville FC (DAZN 5); 13:00 Burayu vs. Menge (DAZN 6); 13:00 Gardnersville FC vs. Freeport FC (DAZN 7); 13:00 Black Man Warriors vs. Downtown FC (DAZN 8); 13:30 Belgium U17 vs. Saudi Arabia U17 (DAZN 9); 14:30 Port-Louis vs. Grande Rivière (DAZN 10); 14:30 Republic of Ireland U17 vs. Côte d'Ivoire U17 (DAZN 11); 15:00 Yeka vs. Melka Nono (DAZN 2); 15:00 Mexico U17 vs. Argentina U17 (DAZN 3)</desc>
+Istodobno na DAZN-u (UTC): 12:30 Croatia U17 vs. Uruguay U17 (DAZN 2); 12:30 Bishoftu vs. Dessie (DAZN 3); 12:30 Italy U17 vs. Tajikistan U17 (DAZN 4); 13:00 Discoveries FC vs. Paynesville FC (DAZN 5); 13:00 Burayu vs. Menge (DAZN 6); 13:00 Gardnersville FC vs. Freeport FC (DAZN 7); 13:00 Black Man Warriors vs. Downtown FC (DAZN 8); 13:30 Belgium U17 vs. Saudi Arabia U17 (DAZN 9); 14:30 Port-Louis vs. Grande Rivière (DAZN 10); 15:00 Yeka vs. Melka Nono (DAZN 3); 15:00 Mexico U17 vs. Argentina U17 (DAZN 11); 15:30 Chile U17 vs. Morocco U17 (DAZN 2); 15:30 Spain U17 vs. Uzbekistan U17 (DAZN 4)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20261130153000 +0000" stop="20261130174500 +0000" channel="CA| DAZN 1 HD">
-    <title lang="en">FIFA U-17 World Cup™: Chile U17 vs. Morocco U17</title>
-    <desc lang="en">Watch Soccer action as Morocco U17 takes on Chile U17
+  <programme start="20261130160000 +0000" stop="20261130181500 +0000" channel="CA| DAZN 1 HD">
+    <title lang="en">LFA First Division - Liberia: Bea Mountain FC vs. Wologisi FC</title>
+    <desc lang="en">Watch Soccer action as Wologisi FC takes on BEA Mountain
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 13:30 Belgium U17 vs. Saudi Arabia U17 (DAZN 9); 14:30 Port-Louis vs. Grande Rivière (DAZN 10); 14:30 Republic of Ireland U17 vs. Côte d'Ivoire U17 (DAZN 11); 15:00 Yeka vs. Melka Nono (DAZN 2); 15:00 Mexico U17 vs. Argentina U17 (DAZN 3); 15:30 Spain U17 vs. Uzbekistan U17 (DAZN 4); 16:00 Bea Mountain FC vs. Wologisi FC (DAZN 5); 16:00 Watanga FC vs. NPA Anchors (DAZN 6); 16:30 Finland vs. Estonia (DAZN 7); 17:00 Hungary vs. Slovenia (DAZN 8); 17:15 Germany U23 vs. USA U23 (DAZN 2); 17:30 Lecce vs. Atalanta (DAZN 3); 17:30 Israel vs. Latvia (DAZN 9)</desc>
+Istodobno na DAZN-u (UTC): 14:30 Port-Louis vs. Grande Rivière (DAZN 10); 15:00 Yeka vs. Melka Nono (DAZN 3); 15:00 Mexico U17 vs. Argentina U17 (DAZN 11); 15:30 Chile U17 vs. Morocco U17 (DAZN 2); 15:30 Spain U17 vs. Uzbekistan U17 (DAZN 4); 16:00 Watanga FC vs. NPA Anchors (DAZN 5); 16:30 Finland vs. Estonia (DAZN 6); 17:00 Hungary vs. Slovenia (DAZN 7); 17:15 Germany U23 vs. USA U23 (DAZN 3); 17:30 Lecce vs. Atalanta (DAZN 8); 17:30 Israel vs. Latvia (DAZN 9)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261130183000 +0000" stop="20261130204500 +0000" channel="CA| DAZN 1 HD">
@@ -5328,7 +5326,7 @@ Istodobno na DAZN-u (UTC): 13:30 Belgium U17 vs. Saudi Arabia U17 (DAZN 9); 14:3
     <desc lang="en">Watch Basketball action as Poland takes on Germany
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 16:30 Finland vs. Estonia (DAZN 7); 17:00 Hungary vs. Slovenia (DAZN 8); 17:15 Germany U23 vs. USA U23 (DAZN 2); 17:30 Lecce vs. Atalanta (DAZN 3); 17:30 Israel vs. Latvia (DAZN 9); 19:00 Croatia vs. Netherlands (DAZN 4); 19:30 France vs. Sweden (DAZN 2); 19:45 Cagliari vs. Milan (DAZN 3)</desc>
+Istodobno na DAZN-u (UTC): 16:30 Finland vs. Estonia (DAZN 6); 17:00 Hungary vs. Slovenia (DAZN 7); 17:15 Germany U23 vs. USA U23 (DAZN 3); 17:30 Lecce vs. Atalanta (DAZN 8); 17:30 Israel vs. Latvia (DAZN 9); 19:00 Croatia vs. Netherlands (DAZN 2); 19:30 France vs. Sweden (DAZN 3); 19:45 Cagliari vs. Milan (DAZN 4)</desc>
     <category lang="en">Basketball</category>
   </programme>
   <programme start="20261130224000 +0000" stop="20261201005500 +0000" channel="CA| DAZN 1 HD">
@@ -5358,15 +5356,15 @@ Istodobno na DAZN-u (UTC): 23:00 Villa Lions FC vs. Garden Stars FC (DAZN 2); 23
     <desc lang="en">Watch Soccer action as Australia U17 takes on Senegal U17
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:30 Mali U17 vs. Dominican Republic U17 (DAZN 2); 13:00 AS Real Kondzo vs. Etoile du Congo (DAZN 3); 13:00 Korea Republic U17 vs. Japan U17 (DAZN 4); 13:30 Serbia U17 vs. China PR U17 (DAZN 5); 14:00 Papua New Guinea vs. Chinese Taipei (DAZN 6); 14:30 Greece U17 vs. Ecuador U17 (DAZN 7)</desc>
+Istodobno na DAZN-u (UTC): 12:30 Mali U17 vs. Dominican Republic U17 (DAZN 2); 13:00 AS Kondzo vs. Étoile du Congo (DAZN 3); 13:00 LPRC Oilers vs. Heaven Eleven FC (DAZN 4); 13:00 Korea Republic U17 vs. Japan U17 (DAZN 5); 13:30 Serbia U17 vs. China PR U17 (DAZN 6); 14:00 Papua New Guinea vs. Chinese Taipei (DAZN 7); 14:30 Greece U17 vs. Ecuador U17 (DAZN 8)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261201150000 +0000" stop="20261201171500 +0000" channel="CA| DAZN 1 HD">
-    <title lang="en">Championnat National Direct Ligue 1: JST vs. CSM Diables Noirs</title>
+    <title lang="en">Championnat National Direct Ligue 1: JS Talangaï vs. Diables Noirs</title>
     <desc lang="en">Watch Soccer action as JS Talangaï takes on Diables Noirs
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 13:00 AS Real Kondzo vs. Etoile du Congo (DAZN 3); 13:00 Korea Republic U17 vs. Japan U17 (DAZN 4); 13:30 Serbia U17 vs. China PR U17 (DAZN 5); 14:00 Papua New Guinea vs. Chinese Taipei (DAZN 6); 14:30 Greece U17 vs. Ecuador U17 (DAZN 7); 15:00 Egypt U17 vs. Colombia U17 (DAZN 2); 15:30 France U17 vs. Uganda U17 (DAZN 3); 15:30 Venezuela U17 vs. Algeria U17 (DAZN 4); 16:30 Uzbekistan vs. Ghana (DAZN 5); 17:00 Kiel vs. Köln (DAZN 6); 17:00 Stuttgart vs. Dynamo (DAZN 7)</desc>
+Istodobno na DAZN-u (UTC): 13:00 AS Kondzo vs. Étoile du Congo (DAZN 3); 13:00 LPRC Oilers vs. Heaven Eleven FC (DAZN 4); 13:00 Korea Republic U17 vs. Japan U17 (DAZN 5); 13:30 Serbia U17 vs. China PR U17 (DAZN 6); 14:00 Papua New Guinea vs. Chinese Taipei (DAZN 7); 14:30 Greece U17 vs. Ecuador U17 (DAZN 8); 15:00 Egypt U17 vs. Colombia U17 (DAZN 2); 15:30 France U17 vs. Uganda U17 (DAZN 3); 15:30 Venezuela U17 vs. Algeria U17 (DAZN 4); 16:00 FC Fassell vs. Borough FC (DAZN 5); 16:30 Uzbekistan vs. Ghana (DAZN 6); 17:00 Kiel vs. Köln (DAZN 7); 17:00 Stuttgart vs. Dynamo (DAZN 8)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261201180000 +0000" stop="20261201201500 +0000" channel="CA| DAZN 1 HD">
@@ -5374,7 +5372,7 @@ Istodobno na DAZN-u (UTC): 13:00 AS Real Kondzo vs. Etoile du Congo (DAZN 3); 13
     <desc lang="en">Watch Soccer action as Germany U19 takes on Norway U19
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 16:30 Uzbekistan vs. Ghana (DAZN 5); 17:00 Kiel vs. Köln (DAZN 6); 17:00 Stuttgart vs. Dynamo (DAZN 7); 19:00 South Africa vs. Ecuador (DAZN 2); 19:45 Bayern Munich vs. Hertha Berlin (DAZN 3); 19:45 Mönchengladbach vs. Darmstadt (DAZN 4); 20:00 Coventry vs. Ipswich (DAZN 5); 20:00 Inter vs. Genoa (DAZN 6)</desc>
+Istodobno na DAZN-u (UTC): 16:00 FC Fassell vs. Borough FC (DAZN 5); 16:30 Uzbekistan vs. Ghana (DAZN 6); 17:00 Kiel vs. Köln (DAZN 7); 17:00 Stuttgart vs. Dynamo (DAZN 8); 19:00 South Africa vs. Ecuador (DAZN 2); 19:45 Bayern Munich vs. Hertha Berlin (DAZN 3); 19:45 Mönchengladbach vs. Darmstadt (DAZN 4); 20:00 Coventry vs. Ipswich (DAZN 5); 20:00 Inter vs. Genoa (DAZN 6)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261202000000 +0000" stop="20261202021500 +0000" channel="CA| DAZN 1 HD">
@@ -5452,7 +5450,7 @@ Istodobno na DAZN-u (UTC): 12:15 Nejmeh SC vs. Riyadi Abbasiyah (DAZN 2); 12:30 
     <desc lang="en">Watch Soccer action as Freeport takes on District-17 FC
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 16:00 NPA Anchors vs. Bea Mountain FC (DAZN 2); 17:30 FK Partizani vs. KF Egnatia (DAZN 3); 17:30 AF Elbasani vs. KF Tirana (DAZN 4)</desc>
+Istodobno na DAZN-u (UTC): 16:00 NPA Anchors vs. Bea Mountain FC (DAZN 2); 17:00 EFC 140: Manyamala vs. Santos (DAZN 3); 17:30 FK Partizani vs. KF Egnatia (DAZN 4); 17:30 AF Elbasani vs. KF Tirana (DAZN 5)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261203194500 +0000" stop="20261203220000 +0000" channel="CA| DAZN 1 HD">
@@ -5460,7 +5458,7 @@ Istodobno na DAZN-u (UTC): 16:00 NPA Anchors vs. Bea Mountain FC (DAZN 2); 17:30
     <desc lang="en">Watch Soccer action as Al Ansar takes on Jwayya SC
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 20:00 Juventus vs. Sassuolo (DAZN 2); 20:00 Spurs vs. Fulham (DAZN 3); 21:00 PPL Miami - Day 1 (DAZN 4)</desc>
+Istodobno na DAZN-u (UTC): 17:00 EFC 140: Manyamala vs. Santos (DAZN 3); 20:00 Juventus vs. Sassuolo (DAZN 2); 20:00 Spurs vs. Fulham (DAZN 3); 21:00 PPL Miami - Day 1 (DAZN 4)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261203230000 +0000" stop="20261204011500 +0000" channel="CA| DAZN 1 HD">
@@ -5468,7 +5466,7 @@ Istodobno na DAZN-u (UTC): 20:00 Juventus vs. Sassuolo (DAZN 2); 20:00 Spurs vs.
     <desc lang="en">Watch Soccer action as Broki takes on Inter Moengotapoe
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 21:00 PPL Miami - Day 1 (DAZN 4); 23:30 Inside The Ring – 3 Dec: On The Road (DAZN 2)</desc>
+Istodobno na DAZN-u (UTC): 21:00 PPL Miami - Day 1 (DAZN 4); 23:30 Inside The Ring - Dec 3: On The Road at Benavidez vs. Cieslak (DAZN 2)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261129000000 +0000" stop="20261129033029 +0000" channel="CA| DAZN 2 HD">
@@ -5527,36 +5525,27 @@ Istodobno na DAZN-u (UTC): 18:00 Ravens @ Texans (DAZN 3); 18:00 Titans @ Jaguar
 Istodobno na DAZN-u (UTC): 18:00 RedZone - Week 12; 21:25 Seahawks @ 49ers (DAZN 12); 21:25 Commanders @ Cardinals (DAZN 13); 22:00 Tigers SC vs. East End United (DAZN 1); 22:00 Voorwaarts vs. Robinhood (DAZN 3); 22:30 Islanders FC vs. Virgin Gorda FC (DAZN 4); 22:30 Police FC vs. Monedderlust FC (DAZN 5); 22:30 Red Bull BC One World Final (DAZN 6); 22:30 Lipscomb @ Ohio State (DAZN 7); 23:10 Panama vs. Bahamas (DAZN 8); 00:00 Dakota vs. Bubali (DAZN 9); 00:00 Inter Nassau FC vs. Renegades FC (DAZN 10); 00:00 Dennery vs. Gros Islet; 00:15 Lion Heart FC vs. One Love FC (DAZN 11); 00:30 Norfolk State @ Washington (DAZN 1); 01:20 Raiders @ Browns (DAZN 3); 01:20 Raiders @ Browns (in French) (DAZN 4)</desc>
     <category lang="en">Basketball</category>
   </programme>
-  <programme start="20261130123000 +0000" stop="20261130144500 +0000" channel="CA| DAZN 2 HD">
+  <programme start="20261130123000 +0000" stop="20261130153000 +0000" channel="CA| DAZN 2 HD">
     <title lang="en">FIFA U-17 World Cup™: Croatia U17 vs. Uruguay U17</title>
     <desc lang="en">Watch Soccer action as Croatia U17 takes on Uruguay U17
-(Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 10:30 Debre Berhan vs. Arba Minch (DAZN 1); 12:30 Bishoftu vs. Dessie (DAZN 3); 12:30 Italy U17 vs. Tajikistan U17 (DAZN 4); 13:00 Brazil U17 vs. Mozambique U17 (DAZN 1); 13:00 Discoveries FC vs. Paynesville FC (DAZN 5); 13:00 Burayu vs. Menge (DAZN 6); 13:00 Gardnersville FC vs. Freeport FC (DAZN 7); 13:00 Black Man Warriors vs. Downtown FC (DAZN 8); 13:30 Belgium U17 vs. Saudi Arabia U17 (DAZN 9); 14:30 Port-Louis vs. Grande Rivière (DAZN 10); 14:30 Republic of Ireland U17 vs. Côte d'Ivoire U17 (DAZN 11)</desc>
+Istodobno na DAZN-u (UTC): 10:30 Debre Berhan vs. Arba Minch (DAZN 1); 12:30 Bishoftu vs. Dessie (DAZN 3); 12:30 Italy U17 vs. Tajikistan U17 (DAZN 4); 13:00 Brazil U17 vs. Mozambique U17 (DAZN 1); 13:00 Discoveries FC vs. Paynesville FC (DAZN 5); 13:00 Burayu vs. Menge (DAZN 6); 13:00 Gardnersville FC vs. Freeport FC (DAZN 7); 13:00 Black Man Warriors vs. Downtown FC (DAZN 8); 13:30 Belgium U17 vs. Saudi Arabia U17 (DAZN 9); 14:30 Port-Louis vs. Grande Rivière (DAZN 10); 15:00 Yeka vs. Melka Nono (DAZN 3); 15:00 Mexico U17 vs. Argentina U17 (DAZN 11)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20261130150000 +0000" stop="20261130171500 +0000" channel="CA| DAZN 2 HD">
-    <title lang="en">Higher League - Ethiopia: Yeka vs. Melka Nono</title>
-    <desc lang="en">Watch Soccer action as Yeka Sub-city takes on Melka Nono SC
+  <programme start="20261130153000 +0000" stop="20261130174500 +0000" channel="CA| DAZN 2 HD">
+    <title lang="en">FIFA U-17 World Cup™: Chile U17 vs. Morocco U17</title>
+    <desc lang="en">Watch Soccer action as Morocco U17 takes on Chile U17
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 13:00 Brazil U17 vs. Mozambique U17 (DAZN 1); 13:00 Discoveries FC vs. Paynesville FC (DAZN 5); 13:00 Burayu vs. Menge (DAZN 6); 13:00 Gardnersville FC vs. Freeport FC (DAZN 7); 13:00 Black Man Warriors vs. Downtown FC (DAZN 8); 13:30 Belgium U17 vs. Saudi Arabia U17 (DAZN 9); 14:30 Port-Louis vs. Grande Rivière (DAZN 10); 14:30 Republic of Ireland U17 vs. Côte d'Ivoire U17 (DAZN 11); 15:00 Mexico U17 vs. Argentina U17 (DAZN 3); 15:30 Chile U17 vs. Morocco U17 (DAZN 1); 15:30 Spain U17 vs. Uzbekistan U17 (DAZN 4); 16:00 Bea Mountain FC vs. Wologisi FC (DAZN 5); 16:00 Watanga FC vs. NPA Anchors (DAZN 6); 16:30 Finland vs. Estonia (DAZN 7); 17:00 Hungary vs. Slovenia (DAZN 8)</desc>
+Istodobno na DAZN-u (UTC): 13:00 Brazil U17 vs. Mozambique U17 (DAZN 1); 13:30 Belgium U17 vs. Saudi Arabia U17 (DAZN 9); 14:30 Port-Louis vs. Grande Rivière (DAZN 10); 15:00 Yeka vs. Melka Nono (DAZN 3); 15:00 Mexico U17 vs. Argentina U17 (DAZN 11); 15:30 Spain U17 vs. Uzbekistan U17 (DAZN 4); 16:00 Bea Mountain FC vs. Wologisi FC (DAZN 1); 16:00 Watanga FC vs. NPA Anchors (DAZN 5); 16:30 Finland vs. Estonia (DAZN 6); 17:00 Hungary vs. Slovenia (DAZN 7); 17:15 Germany U23 vs. USA U23 (DAZN 3); 17:30 Lecce vs. Atalanta (DAZN 8); 17:30 Israel vs. Latvia (DAZN 9)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20261130171500 +0000" stop="20261130193000 +0000" channel="CA| DAZN 2 HD">
-    <title lang="en">U23 Women's National : Germany U23 vs. USA U23</title>
-    <desc lang="en">Watch Soccer action as Germany U23 takes on United States U23
+  <programme start="20261130190000 +0000" stop="20261130211500 +0000" channel="CA| DAZN 2 HD">
+    <title lang="en">WC European Qualifiers: Croatia vs. Netherlands</title>
+    <desc lang="en">Watch Basketball action as Netherlands takes on Croatia
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 15:30 Chile U17 vs. Morocco U17 (DAZN 1); 15:30 Spain U17 vs. Uzbekistan U17 (DAZN 4); 16:00 Bea Mountain FC vs. Wologisi FC (DAZN 5); 16:00 Watanga FC vs. NPA Anchors (DAZN 6); 16:30 Finland vs. Estonia (DAZN 7); 17:00 Hungary vs. Slovenia (DAZN 8); 17:30 Lecce vs. Atalanta (DAZN 3); 17:30 Israel vs. Latvia (DAZN 9); 18:30 Germany vs. Poland (DAZN 1); 19:00 Croatia vs. Netherlands (DAZN 4)</desc>
-    <category lang="en">Soccer</category>
-  </programme>
-  <programme start="20261130193000 +0000" stop="20261130214500 +0000" channel="CA| DAZN 2 HD">
-    <title lang="en">WC European Qualifiers: France vs. Sweden</title>
-    <desc lang="en">Watch Basketball action as France takes on Sweden
-(Kraj procijenjen.)
-
-Istodobno na DAZN-u (UTC): 17:30 Lecce vs. Atalanta (DAZN 3); 17:30 Israel vs. Latvia (DAZN 9); 18:30 Germany vs. Poland (DAZN 1); 19:00 Croatia vs. Netherlands (DAZN 4); 19:45 Cagliari vs. Milan (DAZN 3)</desc>
+Istodobno na DAZN-u (UTC): 17:00 Hungary vs. Slovenia (DAZN 7); 17:15 Germany U23 vs. USA U23 (DAZN 3); 17:30 Lecce vs. Atalanta (DAZN 8); 17:30 Israel vs. Latvia (DAZN 9); 18:30 Germany vs. Poland (DAZN 1); 19:30 France vs. Sweden (DAZN 3); 19:45 Cagliari vs. Milan (DAZN 4)</desc>
     <category lang="en">Basketball</category>
   </programme>
   <programme start="20261130230000 +0000" stop="20261201011500 +0000" channel="CA| DAZN 2 HD">
@@ -5580,7 +5569,7 @@ Istodobno na DAZN-u (UTC): 23:10 Brazil vs. Mexico (DAZN 3); 23:30 Rider @ UConn
     <desc lang="en">Watch Soccer action as Mali U17 takes on Dominican Republic U17
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:30 Australia U17 vs. Senegal U17 (DAZN 1); 13:00 AS Real Kondzo vs. Etoile du Congo (DAZN 3); 13:00 Korea Republic U17 vs. Japan U17 (DAZN 4); 13:30 Serbia U17 vs. China PR U17 (DAZN 5); 14:00 Papua New Guinea vs. Chinese Taipei (DAZN 6); 14:30 Greece U17 vs. Ecuador U17 (DAZN 7)</desc>
+Istodobno na DAZN-u (UTC): 12:30 Australia U17 vs. Senegal U17 (DAZN 1); 13:00 AS Kondzo vs. Étoile du Congo (DAZN 3); 13:00 LPRC Oilers vs. Heaven Eleven FC (DAZN 4); 13:00 Korea Republic U17 vs. Japan U17 (DAZN 5); 13:30 Serbia U17 vs. China PR U17 (DAZN 6); 14:00 Papua New Guinea vs. Chinese Taipei (DAZN 7); 14:30 Greece U17 vs. Ecuador U17 (DAZN 8)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261201150000 +0000" stop="20261201171500 +0000" channel="CA| DAZN 2 HD">
@@ -5588,7 +5577,7 @@ Istodobno na DAZN-u (UTC): 12:30 Australia U17 vs. Senegal U17 (DAZN 1); 13:00 A
     <desc lang="en">Watch Soccer action as Egypt U17 takes on Colombia U17
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 13:00 AS Real Kondzo vs. Etoile du Congo (DAZN 3); 13:00 Korea Republic U17 vs. Japan U17 (DAZN 4); 13:30 Serbia U17 vs. China PR U17 (DAZN 5); 14:00 Papua New Guinea vs. Chinese Taipei (DAZN 6); 14:30 Greece U17 vs. Ecuador U17 (DAZN 7); 15:00 JST vs. CSM Diables Noirs (DAZN 1); 15:30 France U17 vs. Uganda U17 (DAZN 3); 15:30 Venezuela U17 vs. Algeria U17 (DAZN 4); 16:30 Uzbekistan vs. Ghana (DAZN 5); 17:00 Kiel vs. Köln (DAZN 6); 17:00 Stuttgart vs. Dynamo (DAZN 7)</desc>
+Istodobno na DAZN-u (UTC): 13:00 AS Kondzo vs. Étoile du Congo (DAZN 3); 13:00 LPRC Oilers vs. Heaven Eleven FC (DAZN 4); 13:00 Korea Republic U17 vs. Japan U17 (DAZN 5); 13:30 Serbia U17 vs. China PR U17 (DAZN 6); 14:00 Papua New Guinea vs. Chinese Taipei (DAZN 7); 14:30 Greece U17 vs. Ecuador U17 (DAZN 8); 15:00 JS Talangaï vs. Diables Noirs (DAZN 1); 15:30 France U17 vs. Uganda U17 (DAZN 3); 15:30 Venezuela U17 vs. Algeria U17 (DAZN 4); 16:00 FC Fassell vs. Borough FC (DAZN 5); 16:30 Uzbekistan vs. Ghana (DAZN 6); 17:00 Kiel vs. Köln (DAZN 7); 17:00 Stuttgart vs. Dynamo (DAZN 8)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261201190000 +0000" stop="20261201211500 +0000" channel="CA| DAZN 2 HD">
@@ -5596,7 +5585,7 @@ Istodobno na DAZN-u (UTC): 13:00 AS Real Kondzo vs. Etoile du Congo (DAZN 3); 13
     <desc lang="en">Watch Soccer action as South Africa takes on Ecuador
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 17:00 Kiel vs. Köln (DAZN 6); 17:00 Stuttgart vs. Dynamo (DAZN 7); 18:00 Germany U19 vs. Norway U19 (FIFA+) (DAZN 1); 19:45 Bayern Munich vs. Hertha Berlin (DAZN 3); 19:45 Mönchengladbach vs. Darmstadt (DAZN 4); 20:00 Coventry vs. Ipswich (DAZN 5); 20:00 Inter vs. Genoa (DAZN 6)</desc>
+Istodobno na DAZN-u (UTC): 17:00 Kiel vs. Köln (DAZN 7); 17:00 Stuttgart vs. Dynamo (DAZN 8); 18:00 Germany U19 vs. Norway U19 (FIFA+) (DAZN 1); 19:45 Bayern Munich vs. Hertha Berlin (DAZN 3); 19:45 Mönchengladbach vs. Darmstadt (DAZN 4); 20:00 Coventry vs. Ipswich (DAZN 5); 20:00 Inter vs. Genoa (DAZN 6)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261202000000 +0000" stop="20261202021500 +0000" channel="CA| DAZN 2 HD">
@@ -5652,7 +5641,7 @@ Istodobno na DAZN-u (UTC): 12:15 Shabab Sahel vs. AC Tripoli (DAZN 1); 12:30 Gol
     <desc lang="en">Watch Soccer action as NPA Anchors takes on BEA Mountain
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 16:00 Freeport FC vs. District-17 FC (DAZN 1); 17:30 FK Partizani vs. KF Egnatia (DAZN 3); 17:30 AF Elbasani vs. KF Tirana (DAZN 4)</desc>
+Istodobno na DAZN-u (UTC): 16:00 Freeport FC vs. District-17 FC (DAZN 1); 17:00 EFC 140: Manyamala vs. Santos (DAZN 3); 17:30 FK Partizani vs. KF Egnatia (DAZN 4); 17:30 AF Elbasani vs. KF Tirana (DAZN 5)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261203200000 +0000" stop="20261203221500 +0000" channel="CA| DAZN 2 HD">
@@ -5664,7 +5653,7 @@ Istodobno na DAZN-u (UTC): 19:45 Al Ansar vs. Jwaya SC (DAZN 1); 20:00 Spurs vs.
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261203233000 +0000" stop="20261204023000 +0000" channel="CA| DAZN 2 HD">
-    <title lang="en">Inside The Ring – 3 Dec: On The Road</title>
+    <title lang="en">Inside The Ring - Dec 3: On The Road at Benavidez vs. Cieslak</title>
     <desc lang="en">Join the Inside The Ring team every week for  the latest news, exclusive interviews and in-depth reaction to recent results.
 (Kraj procijenjen.)
 
@@ -5720,37 +5709,36 @@ Istodobno na DAZN-u (UTC): 18:00 RedZone - Week 12; 20:00 Real Sociedad vs. Sevi
 Istodobno na DAZN-u (UTC): 22:30 Red Bull BC One World Final (DAZN 6); 22:30 Lipscomb @ Ohio State (DAZN 7); 23:10 Panama vs. Bahamas (DAZN 8); 00:00 Dakota vs. Bubali (DAZN 9); 00:00 Inter Nassau FC vs. Renegades FC (DAZN 10); 00:00 Dennery vs. Gros Islet; 00:10 Puerto Rico vs. Uruguay (DAZN 2); 00:15 Lion Heart FC vs. One Love FC (DAZN 11); 00:30 Norfolk State @ Washington (DAZN 1); 01:20 Raiders @ Browns (in French) (DAZN 4)</desc>
     <category lang="en">Football</category>
   </programme>
-  <programme start="20261130123000 +0000" stop="20261130144500 +0000" channel="CA| DAZN 3 HD">
+  <programme start="20261130123000 +0000" stop="20261130150000 +0000" channel="CA| DAZN 3 HD">
     <title lang="en">Higher League - Ethiopia: Bishoftu vs. Dessie</title>
     <desc lang="en">Watch Soccer action as Dessie City takes on Bishoftu Ketema
-(Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 10:30 Debre Berhan vs. Arba Minch (DAZN 1); 12:30 Croatia U17 vs. Uruguay U17 (DAZN 2); 12:30 Italy U17 vs. Tajikistan U17 (DAZN 4); 13:00 Brazil U17 vs. Mozambique U17 (DAZN 1); 13:00 Discoveries FC vs. Paynesville FC (DAZN 5); 13:00 Burayu vs. Menge (DAZN 6); 13:00 Gardnersville FC vs. Freeport FC (DAZN 7); 13:00 Black Man Warriors vs. Downtown FC (DAZN 8); 13:30 Belgium U17 vs. Saudi Arabia U17 (DAZN 9); 14:30 Port-Louis vs. Grande Rivière (DAZN 10); 14:30 Republic of Ireland U17 vs. Côte d'Ivoire U17 (DAZN 11)</desc>
+Istodobno na DAZN-u (UTC): 10:30 Debre Berhan vs. Arba Minch (DAZN 1); 12:30 Croatia U17 vs. Uruguay U17 (DAZN 2); 12:30 Italy U17 vs. Tajikistan U17 (DAZN 4); 13:00 Brazil U17 vs. Mozambique U17 (DAZN 1); 13:00 Discoveries FC vs. Paynesville FC (DAZN 5); 13:00 Burayu vs. Menge (DAZN 6); 13:00 Gardnersville FC vs. Freeport FC (DAZN 7); 13:00 Black Man Warriors vs. Downtown FC (DAZN 8); 13:30 Belgium U17 vs. Saudi Arabia U17 (DAZN 9); 14:30 Port-Louis vs. Grande Rivière (DAZN 10)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261130150000 +0000" stop="20261130171500 +0000" channel="CA| DAZN 3 HD">
-    <title lang="en">FIFA U-17 World Cup™: Mexico U17 vs. Argentina U17</title>
-    <desc lang="en">Watch Soccer action as Argentina U17 takes on Mexico U17
+    <title lang="en">Higher League - Ethiopia: Yeka vs. Melka Nono</title>
+    <desc lang="en">Watch Soccer action as Yeka Sub-city takes on Melka Nono SC
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 13:00 Brazil U17 vs. Mozambique U17 (DAZN 1); 13:00 Discoveries FC vs. Paynesville FC (DAZN 5); 13:00 Burayu vs. Menge (DAZN 6); 13:00 Gardnersville FC vs. Freeport FC (DAZN 7); 13:00 Black Man Warriors vs. Downtown FC (DAZN 8); 13:30 Belgium U17 vs. Saudi Arabia U17 (DAZN 9); 14:30 Port-Louis vs. Grande Rivière (DAZN 10); 14:30 Republic of Ireland U17 vs. Côte d'Ivoire U17 (DAZN 11); 15:00 Yeka vs. Melka Nono (DAZN 2); 15:30 Chile U17 vs. Morocco U17 (DAZN 1); 15:30 Spain U17 vs. Uzbekistan U17 (DAZN 4); 16:00 Bea Mountain FC vs. Wologisi FC (DAZN 5); 16:00 Watanga FC vs. NPA Anchors (DAZN 6); 16:30 Finland vs. Estonia (DAZN 7); 17:00 Hungary vs. Slovenia (DAZN 8)</desc>
+Istodobno na DAZN-u (UTC): 12:30 Croatia U17 vs. Uruguay U17 (DAZN 2); 12:30 Italy U17 vs. Tajikistan U17 (DAZN 4); 13:00 Brazil U17 vs. Mozambique U17 (DAZN 1); 13:00 Discoveries FC vs. Paynesville FC (DAZN 5); 13:00 Burayu vs. Menge (DAZN 6); 13:00 Gardnersville FC vs. Freeport FC (DAZN 7); 13:00 Black Man Warriors vs. Downtown FC (DAZN 8); 13:30 Belgium U17 vs. Saudi Arabia U17 (DAZN 9); 14:30 Port-Louis vs. Grande Rivière (DAZN 10); 15:00 Mexico U17 vs. Argentina U17 (DAZN 11); 15:30 Chile U17 vs. Morocco U17 (DAZN 2); 15:30 Spain U17 vs. Uzbekistan U17 (DAZN 4); 16:00 Bea Mountain FC vs. Wologisi FC (DAZN 1); 16:00 Watanga FC vs. NPA Anchors (DAZN 5); 16:30 Finland vs. Estonia (DAZN 6); 17:00 Hungary vs. Slovenia (DAZN 7)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20261130173000 +0000" stop="20261130194500 +0000" channel="CA| DAZN 3 HD">
-    <title lang="en">Lega Serie A: Lecce vs. Atalanta</title>
-    <desc lang="en">Lecce is set to meet Atalanta in a Serie A 26/27 clash full of excitement and determination. Each side will fight hard to earn valuable points in this competitive season. Can the home side find a way to control the game and claim victory? Tune in to witness every thrilling moment unfold!
+  <programme start="20261130171500 +0000" stop="20261130193000 +0000" channel="CA| DAZN 3 HD">
+    <title lang="en">U23 Women's National : Germany U23 vs. USA U23</title>
+    <desc lang="en">Watch Soccer action as Germany U23 takes on United States U23
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 15:30 Chile U17 vs. Morocco U17 (DAZN 1); 15:30 Spain U17 vs. Uzbekistan U17 (DAZN 4); 16:00 Bea Mountain FC vs. Wologisi FC (DAZN 5); 16:00 Watanga FC vs. NPA Anchors (DAZN 6); 16:30 Finland vs. Estonia (DAZN 7); 17:00 Hungary vs. Slovenia (DAZN 8); 17:15 Germany U23 vs. USA U23 (DAZN 2); 17:30 Israel vs. Latvia (DAZN 9); 18:30 Germany vs. Poland (DAZN 1); 19:00 Croatia vs. Netherlands (DAZN 4); 19:30 France vs. Sweden (DAZN 2)</desc>
+Istodobno na DAZN-u (UTC): 15:30 Chile U17 vs. Morocco U17 (DAZN 2); 15:30 Spain U17 vs. Uzbekistan U17 (DAZN 4); 16:00 Bea Mountain FC vs. Wologisi FC (DAZN 1); 16:00 Watanga FC vs. NPA Anchors (DAZN 5); 16:30 Finland vs. Estonia (DAZN 6); 17:00 Hungary vs. Slovenia (DAZN 7); 17:30 Lecce vs. Atalanta (DAZN 8); 17:30 Israel vs. Latvia (DAZN 9); 18:30 Germany vs. Poland (DAZN 1); 19:00 Croatia vs. Netherlands (DAZN 2)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20261130194500 +0000" stop="20261130220000 +0000" channel="CA| DAZN 3 HD">
-    <title lang="en">Lega Serie A: Cagliari vs. Milan</title>
-    <desc lang="en">Cagliari lines up against Milan in Serie A 26/27 action as two sides chase crucial points. Can the home side find a way through, or will the visitors control the game and take all three points? Follow Serie A on DAZN!
+  <programme start="20261130193000 +0000" stop="20261130214500 +0000" channel="CA| DAZN 3 HD">
+    <title lang="en">WC European Qualifiers: France vs. Sweden</title>
+    <desc lang="en">Watch Basketball action as France takes on Sweden
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 18:30 Germany vs. Poland (DAZN 1); 19:00 Croatia vs. Netherlands (DAZN 4); 19:30 France vs. Sweden (DAZN 2)</desc>
-    <category lang="en">Soccer</category>
+Istodobno na DAZN-u (UTC): 17:30 Lecce vs. Atalanta (DAZN 8); 17:30 Israel vs. Latvia (DAZN 9); 18:30 Germany vs. Poland (DAZN 1); 19:00 Croatia vs. Netherlands (DAZN 2); 19:45 Cagliari vs. Milan (DAZN 4)</desc>
+    <category lang="en">Basketball</category>
   </programme>
   <programme start="20261130231000 +0000" stop="20261201012500 +0000" channel="CA| DAZN 3 HD">
     <title lang="en">WC Americas Qualifiers: Brazil vs. Mexico</title>
@@ -5761,11 +5749,11 @@ Istodobno na DAZN-u (UTC): 22:40 Chile vs. Dominican Republic (DAZN 1); 23:00 Vi
     <category lang="en">Basketball</category>
   </programme>
   <programme start="20261201130000 +0000" stop="20261201151500 +0000" channel="CA| DAZN 3 HD">
-    <title lang="en">Championnat National Direct Ligue 1: AS Real Kondzo vs. Etoile du Congo</title>
+    <title lang="en">Championnat National Direct Ligue 1: AS Kondzo vs. Étoile du Congo</title>
     <desc lang="en">Watch Soccer action as Kondzo takes on Étoile du Congo
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:30 Australia U17 vs. Senegal U17 (DAZN 1); 12:30 Mali U17 vs. Dominican Republic U17 (DAZN 2); 13:00 Korea Republic U17 vs. Japan U17 (DAZN 4); 13:30 Serbia U17 vs. China PR U17 (DAZN 5); 14:00 Papua New Guinea vs. Chinese Taipei (DAZN 6); 14:30 Greece U17 vs. Ecuador U17 (DAZN 7); 15:00 JST vs. CSM Diables Noirs (DAZN 1); 15:00 Egypt U17 vs. Colombia U17 (DAZN 2)</desc>
+Istodobno na DAZN-u (UTC): 12:30 Australia U17 vs. Senegal U17 (DAZN 1); 12:30 Mali U17 vs. Dominican Republic U17 (DAZN 2); 13:00 LPRC Oilers vs. Heaven Eleven FC (DAZN 4); 13:00 Korea Republic U17 vs. Japan U17 (DAZN 5); 13:30 Serbia U17 vs. China PR U17 (DAZN 6); 14:00 Papua New Guinea vs. Chinese Taipei (DAZN 7); 14:30 Greece U17 vs. Ecuador U17 (DAZN 8); 15:00 JS Talangaï vs. Diables Noirs (DAZN 1); 15:00 Egypt U17 vs. Colombia U17 (DAZN 2)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261201153000 +0000" stop="20261201174500 +0000" channel="CA| DAZN 3 HD">
@@ -5773,7 +5761,7 @@ Istodobno na DAZN-u (UTC): 12:30 Australia U17 vs. Senegal U17 (DAZN 1); 12:30 M
     <desc lang="en">Watch Soccer action as Uganda U17 takes on France U17
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 13:30 Serbia U17 vs. China PR U17 (DAZN 5); 14:00 Papua New Guinea vs. Chinese Taipei (DAZN 6); 14:30 Greece U17 vs. Ecuador U17 (DAZN 7); 15:00 JST vs. CSM Diables Noirs (DAZN 1); 15:00 Egypt U17 vs. Colombia U17 (DAZN 2); 15:30 Venezuela U17 vs. Algeria U17 (DAZN 4); 16:30 Uzbekistan vs. Ghana (DAZN 5); 17:00 Kiel vs. Köln (DAZN 6); 17:00 Stuttgart vs. Dynamo (DAZN 7)</desc>
+Istodobno na DAZN-u (UTC): 13:30 Serbia U17 vs. China PR U17 (DAZN 6); 14:00 Papua New Guinea vs. Chinese Taipei (DAZN 7); 14:30 Greece U17 vs. Ecuador U17 (DAZN 8); 15:00 JS Talangaï vs. Diables Noirs (DAZN 1); 15:00 Egypt U17 vs. Colombia U17 (DAZN 2); 15:30 Venezuela U17 vs. Algeria U17 (DAZN 4); 16:00 FC Fassell vs. Borough FC (DAZN 5); 16:30 Uzbekistan vs. Ghana (DAZN 6); 17:00 Kiel vs. Köln (DAZN 7); 17:00 Stuttgart vs. Dynamo (DAZN 8)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261201194500 +0000" stop="20261201220000 +0000" channel="CA| DAZN 3 HD">
@@ -5824,13 +5812,13 @@ Istodobno na DAZN-u (UTC): 17:30 KF Teuta vs. KF Vllaznia (DAZN 1); 19:30 Hull v
 Istodobno na DAZN-u (UTC): 12:15 Shabab Sahel vs. AC Tripoli (DAZN 1); 12:15 Nejmeh SC vs. Riyadi Abbasiyah (DAZN 2); 12:30 Downtown FC vs. Watanga FC (DAZN 4); 12:30 Shaita vs. Black Man Warrior (DAZN 5); 12:30 Wologisi FC vs. FC Fassell (DAZN 6); 13:00 Azim vs. Valenzuela: Weigh-In (DAZN 7); 13:00 Walker vs. Rocha: Press Conference (DAZN 8)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20261203173000 +0000" stop="20261203194500 +0000" channel="CA| DAZN 3 HD">
-    <title lang="en">Superliga - Albania : FK Partizani vs. KF Egnatia</title>
-    <desc lang="en">Watch Soccer action as Egnatia Rrogozhinë takes on Partizani Tirana
+  <programme start="20261203170000 +0000" stop="20261203200000 +0000" channel="CA| DAZN 3 HD">
+    <title lang="en">Extreme Fighting Championship: EFC 140: Manyamala vs. Santos</title>
+    <desc lang="en">Watch EFC 140, the final Extreme Fighting Championship card of the year, headlined by the flyweight championship bought between champion Tumelo Manyamala and challenger Brandon Santos.
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 16:00 Freeport FC vs. District-17 FC (DAZN 1); 16:00 NPA Anchors vs. Bea Mountain FC (DAZN 2); 17:30 AF Elbasani vs. KF Tirana (DAZN 4)</desc>
-    <category lang="en">Soccer</category>
+Istodobno na DAZN-u (UTC): 16:00 Freeport FC vs. District-17 FC (DAZN 1); 16:00 NPA Anchors vs. Bea Mountain FC (DAZN 2); 17:30 FK Partizani vs. KF Egnatia (DAZN 4); 17:30 AF Elbasani vs. KF Tirana (DAZN 5); 19:45 Al Ansar vs. Jwaya SC (DAZN 1)</desc>
+    <category lang="en">MMA</category>
   </programme>
   <programme start="20261203200000 +0000" stop="20261203221500 +0000" channel="CA| DAZN 3 HD">
     <title lang="en">Premier League: Spurs vs. Fulham</title>
@@ -5889,12 +5877,11 @@ Istodobno na DAZN-u (UTC): 18:00 RedZone - Week 12; 21:00 Pigotts Bullets SC vs.
 Istodobno na DAZN-u (UTC): 22:30 Red Bull BC One World Final (DAZN 6); 22:30 Lipscomb @ Ohio State (DAZN 7); 23:10 Panama vs. Bahamas (DAZN 8); 00:00 Dakota vs. Bubali (DAZN 9); 00:00 Inter Nassau FC vs. Renegades FC (DAZN 10); 00:00 Dennery vs. Gros Islet; 00:10 Puerto Rico vs. Uruguay (DAZN 2); 00:15 Lion Heart FC vs. One Love FC (DAZN 11); 00:30 Norfolk State @ Washington (DAZN 1); 01:20 Raiders @ Browns (DAZN 3)</desc>
     <category lang="en">Football</category>
   </programme>
-  <programme start="20261130123000 +0000" stop="20261130144500 +0000" channel="CA| DAZN 4 HD">
+  <programme start="20261130123000 +0000" stop="20261130153000 +0000" channel="CA| DAZN 4 HD">
     <title lang="en">FIFA U-17 World Cup™: Italy U17 vs. Tajikistan U17</title>
     <desc lang="en">Watch Soccer action as Tajikistan U17 takes on Italy U17
-(Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 10:30 Debre Berhan vs. Arba Minch (DAZN 1); 12:30 Croatia U17 vs. Uruguay U17 (DAZN 2); 12:30 Bishoftu vs. Dessie (DAZN 3); 13:00 Brazil U17 vs. Mozambique U17 (DAZN 1); 13:00 Discoveries FC vs. Paynesville FC (DAZN 5); 13:00 Burayu vs. Menge (DAZN 6); 13:00 Gardnersville FC vs. Freeport FC (DAZN 7); 13:00 Black Man Warriors vs. Downtown FC (DAZN 8); 13:30 Belgium U17 vs. Saudi Arabia U17 (DAZN 9); 14:30 Port-Louis vs. Grande Rivière (DAZN 10); 14:30 Republic of Ireland U17 vs. Côte d'Ivoire U17 (DAZN 11)</desc>
+Istodobno na DAZN-u (UTC): 10:30 Debre Berhan vs. Arba Minch (DAZN 1); 12:30 Croatia U17 vs. Uruguay U17 (DAZN 2); 12:30 Bishoftu vs. Dessie (DAZN 3); 13:00 Brazil U17 vs. Mozambique U17 (DAZN 1); 13:00 Discoveries FC vs. Paynesville FC (DAZN 5); 13:00 Burayu vs. Menge (DAZN 6); 13:00 Gardnersville FC vs. Freeport FC (DAZN 7); 13:00 Black Man Warriors vs. Downtown FC (DAZN 8); 13:30 Belgium U17 vs. Saudi Arabia U17 (DAZN 9); 14:30 Port-Louis vs. Grande Rivière (DAZN 10); 15:00 Yeka vs. Melka Nono (DAZN 3); 15:00 Mexico U17 vs. Argentina U17 (DAZN 11)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261130153000 +0000" stop="20261130174500 +0000" channel="CA| DAZN 4 HD">
@@ -5902,16 +5889,16 @@ Istodobno na DAZN-u (UTC): 10:30 Debre Berhan vs. Arba Minch (DAZN 1); 12:30 Cro
     <desc lang="en">Watch Soccer action as Uzbekistan U17 takes on Spain U17
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 13:30 Belgium U17 vs. Saudi Arabia U17 (DAZN 9); 14:30 Port-Louis vs. Grande Rivière (DAZN 10); 14:30 Republic of Ireland U17 vs. Côte d'Ivoire U17 (DAZN 11); 15:00 Yeka vs. Melka Nono (DAZN 2); 15:00 Mexico U17 vs. Argentina U17 (DAZN 3); 15:30 Chile U17 vs. Morocco U17 (DAZN 1); 16:00 Bea Mountain FC vs. Wologisi FC (DAZN 5); 16:00 Watanga FC vs. NPA Anchors (DAZN 6); 16:30 Finland vs. Estonia (DAZN 7); 17:00 Hungary vs. Slovenia (DAZN 8); 17:15 Germany U23 vs. USA U23 (DAZN 2); 17:30 Lecce vs. Atalanta (DAZN 3); 17:30 Israel vs. Latvia (DAZN 9)</desc>
+Istodobno na DAZN-u (UTC): 13:00 Brazil U17 vs. Mozambique U17 (DAZN 1); 13:30 Belgium U17 vs. Saudi Arabia U17 (DAZN 9); 14:30 Port-Louis vs. Grande Rivière (DAZN 10); 15:00 Yeka vs. Melka Nono (DAZN 3); 15:00 Mexico U17 vs. Argentina U17 (DAZN 11); 15:30 Chile U17 vs. Morocco U17 (DAZN 2); 16:00 Bea Mountain FC vs. Wologisi FC (DAZN 1); 16:00 Watanga FC vs. NPA Anchors (DAZN 5); 16:30 Finland vs. Estonia (DAZN 6); 17:00 Hungary vs. Slovenia (DAZN 7); 17:15 Germany U23 vs. USA U23 (DAZN 3); 17:30 Lecce vs. Atalanta (DAZN 8); 17:30 Israel vs. Latvia (DAZN 9)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20261130190000 +0000" stop="20261130211500 +0000" channel="CA| DAZN 4 HD">
-    <title lang="en">WC European Qualifiers: Croatia vs. Netherlands</title>
-    <desc lang="en">Watch Basketball action as Netherlands takes on Croatia
+  <programme start="20261130194500 +0000" stop="20261130220000 +0000" channel="CA| DAZN 4 HD">
+    <title lang="en">Lega Serie A: Cagliari vs. Milan</title>
+    <desc lang="en">Cagliari lines up against Milan in Serie A 26/27 action as two sides chase crucial points. Can the home side find a way through, or will the visitors control the game and take all three points? Follow Serie A on DAZN!
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 17:00 Hungary vs. Slovenia (DAZN 8); 17:15 Germany U23 vs. USA U23 (DAZN 2); 17:30 Lecce vs. Atalanta (DAZN 3); 17:30 Israel vs. Latvia (DAZN 9); 18:30 Germany vs. Poland (DAZN 1); 19:30 France vs. Sweden (DAZN 2); 19:45 Cagliari vs. Milan (DAZN 3)</desc>
-    <category lang="en">Basketball</category>
+Istodobno na DAZN-u (UTC): 18:30 Germany vs. Poland (DAZN 1); 19:00 Croatia vs. Netherlands (DAZN 2); 19:30 France vs. Sweden (DAZN 3)</desc>
+    <category lang="en">Soccer</category>
   </programme>
   <programme start="20261130233000 +0000" stop="20261201014500 +0000" channel="CA| DAZN 4 HD">
     <title lang="en">NCAA Men's Basketball: Rider @ UConn</title>
@@ -5922,11 +5909,11 @@ Istodobno na DAZN-u (UTC): 22:40 Chile vs. Dominican Republic (DAZN 1); 23:00 Vi
     <category lang="en">Basketball</category>
   </programme>
   <programme start="20261201130000 +0000" stop="20261201151500 +0000" channel="CA| DAZN 4 HD">
-    <title lang="en">FIFA U-17 World Cup™: Korea Republic U17 vs. Japan U17</title>
-    <desc lang="en">Watch Soccer action as Korea Republic U17 takes on Japan U17
+    <title lang="en">LFA First Division - Liberia: LPRC Oilers vs. Heaven Eleven FC</title>
+    <desc lang="en">Watch Soccer action as LPRC Oilers takes on Heaven Eleven
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:30 Australia U17 vs. Senegal U17 (DAZN 1); 12:30 Mali U17 vs. Dominican Republic U17 (DAZN 2); 13:00 AS Real Kondzo vs. Etoile du Congo (DAZN 3); 13:30 Serbia U17 vs. China PR U17 (DAZN 5); 14:00 Papua New Guinea vs. Chinese Taipei (DAZN 6); 14:30 Greece U17 vs. Ecuador U17 (DAZN 7); 15:00 JST vs. CSM Diables Noirs (DAZN 1); 15:00 Egypt U17 vs. Colombia U17 (DAZN 2)</desc>
+Istodobno na DAZN-u (UTC): 12:30 Australia U17 vs. Senegal U17 (DAZN 1); 12:30 Mali U17 vs. Dominican Republic U17 (DAZN 2); 13:00 AS Kondzo vs. Étoile du Congo (DAZN 3); 13:00 Korea Republic U17 vs. Japan U17 (DAZN 5); 13:30 Serbia U17 vs. China PR U17 (DAZN 6); 14:00 Papua New Guinea vs. Chinese Taipei (DAZN 7); 14:30 Greece U17 vs. Ecuador U17 (DAZN 8); 15:00 JS Talangaï vs. Diables Noirs (DAZN 1); 15:00 Egypt U17 vs. Colombia U17 (DAZN 2)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261201153000 +0000" stop="20261201174500 +0000" channel="CA| DAZN 4 HD">
@@ -5934,7 +5921,7 @@ Istodobno na DAZN-u (UTC): 12:30 Australia U17 vs. Senegal U17 (DAZN 1); 12:30 M
     <desc lang="en">Watch Soccer action as Algeria U17 takes on Venezuela U17
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 13:30 Serbia U17 vs. China PR U17 (DAZN 5); 14:00 Papua New Guinea vs. Chinese Taipei (DAZN 6); 14:30 Greece U17 vs. Ecuador U17 (DAZN 7); 15:00 JST vs. CSM Diables Noirs (DAZN 1); 15:00 Egypt U17 vs. Colombia U17 (DAZN 2); 15:30 France U17 vs. Uganda U17 (DAZN 3); 16:30 Uzbekistan vs. Ghana (DAZN 5); 17:00 Kiel vs. Köln (DAZN 6); 17:00 Stuttgart vs. Dynamo (DAZN 7)</desc>
+Istodobno na DAZN-u (UTC): 13:30 Serbia U17 vs. China PR U17 (DAZN 6); 14:00 Papua New Guinea vs. Chinese Taipei (DAZN 7); 14:30 Greece U17 vs. Ecuador U17 (DAZN 8); 15:00 JS Talangaï vs. Diables Noirs (DAZN 1); 15:00 Egypt U17 vs. Colombia U17 (DAZN 2); 15:30 France U17 vs. Uganda U17 (DAZN 3); 16:00 FC Fassell vs. Borough FC (DAZN 5); 16:30 Uzbekistan vs. Ghana (DAZN 6); 17:00 Kiel vs. Köln (DAZN 7); 17:00 Stuttgart vs. Dynamo (DAZN 8)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261201194500 +0000" stop="20261201220000 +0000" channel="CA| DAZN 4 HD">
@@ -5986,11 +5973,11 @@ Istodobno na DAZN-u (UTC): 12:15 Shabab Sahel vs. AC Tripoli (DAZN 1); 12:15 Nej
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261203173000 +0000" stop="20261203194500 +0000" channel="CA| DAZN 4 HD">
-    <title lang="en">Superliga - Albania : AF Elbasani vs. KF Tirana</title>
-    <desc lang="en">Watch Soccer action as AF Elbasani takes on Tirana
+    <title lang="en">Superliga - Albania : FK Partizani vs. KF Egnatia</title>
+    <desc lang="en">Watch Soccer action as Egnatia Rrogozhinë takes on Partizani Tirana
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 16:00 Freeport FC vs. District-17 FC (DAZN 1); 16:00 NPA Anchors vs. Bea Mountain FC (DAZN 2); 17:30 FK Partizani vs. KF Egnatia (DAZN 3)</desc>
+Istodobno na DAZN-u (UTC): 16:00 Freeport FC vs. District-17 FC (DAZN 1); 16:00 NPA Anchors vs. Bea Mountain FC (DAZN 2); 17:00 EFC 140: Manyamala vs. Santos (DAZN 3); 17:30 AF Elbasani vs. KF Tirana (DAZN 5)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261203210000 +0000" stop="20261204010000 +0000" channel="CA| DAZN 4 HD">
@@ -5999,7 +5986,7 @@ Istodobno na DAZN-u (UTC): 16:00 Freeport FC vs. District-17 FC (DAZN 1); 16:00 
     <desc lang="en">Watch all the latest action in the Pro Padel League.
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 19:45 Al Ansar vs. Jwaya SC (DAZN 1); 20:00 Juventus vs. Sassuolo (DAZN 2); 20:00 Spurs vs. Fulham (DAZN 3); 23:00 Broki vs. Inter Moengotapoe (DAZN 1); 23:30 Inside The Ring – 3 Dec: On The Road (DAZN 2)</desc>
+Istodobno na DAZN-u (UTC): 19:45 Al Ansar vs. Jwaya SC (DAZN 1); 20:00 Juventus vs. Sassuolo (DAZN 2); 20:00 Spurs vs. Fulham (DAZN 3); 23:00 Broki vs. Inter Moengotapoe (DAZN 1); 23:30 Inside The Ring - Dec 3: On The Road at Benavidez vs. Cieslak (DAZN 2)</desc>
     <category lang="en">Padel</category>
   </programme>
   <programme start="20261129003000 +0000" stop="20261129043446 +0000" channel="CA| DAZN 5 HD">
@@ -6044,20 +6031,19 @@ Istodobno na DAZN-u (UTC): 16:00 Saudi Arabia vs. Korea Republic; 16:30 Ukraine 
 Istodobno na DAZN-u (UTC): 18:00 RedZone - Week 12; 21:00 Pigotts Bullets SC vs. Potters Tigers FC (DAZN 9); 21:05 Patriots @ Chargers (DAZN 2); 21:10 Argentina vs. Canada (DAZN 11); 21:25 Seahawks @ 49ers (DAZN 12); 21:25 Commanders @ Cardinals (DAZN 13); 22:00 Tigers SC vs. East End United (DAZN 1); 22:00 Voorwaarts vs. Robinhood (DAZN 3); 22:30 Islanders FC vs. Virgin Gorda FC (DAZN 4); 22:30 Red Bull BC One World Final (DAZN 6); 22:30 Lipscomb @ Ohio State (DAZN 7); 23:10 Panama vs. Bahamas (DAZN 8); 00:00 Dakota vs. Bubali (DAZN 9); 00:00 Inter Nassau FC vs. Renegades FC (DAZN 10); 00:00 Dennery vs. Gros Islet; 00:10 Puerto Rico vs. Uruguay (DAZN 2); 00:15 Lion Heart FC vs. One Love FC (DAZN 11); 00:30 Norfolk State @ Washington (DAZN 1)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20261130130000 +0000" stop="20261130151500 +0000" channel="CA| DAZN 5 HD">
+  <programme start="20261130130000 +0000" stop="20261130153000 +0000" channel="CA| DAZN 5 HD">
     <title lang="en">LFA First Division - Liberia: Discoveries FC vs. Paynesville FC</title>
     <desc lang="en">Watch Soccer action as Paynesville takes on Discoveries
-(Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:30 Croatia U17 vs. Uruguay U17 (DAZN 2); 12:30 Bishoftu vs. Dessie (DAZN 3); 12:30 Italy U17 vs. Tajikistan U17 (DAZN 4); 13:00 Brazil U17 vs. Mozambique U17 (DAZN 1); 13:00 Burayu vs. Menge (DAZN 6); 13:00 Gardnersville FC vs. Freeport FC (DAZN 7); 13:00 Black Man Warriors vs. Downtown FC (DAZN 8); 13:30 Belgium U17 vs. Saudi Arabia U17 (DAZN 9); 14:30 Port-Louis vs. Grande Rivière (DAZN 10); 14:30 Republic of Ireland U17 vs. Côte d'Ivoire U17 (DAZN 11); 15:00 Yeka vs. Melka Nono (DAZN 2); 15:00 Mexico U17 vs. Argentina U17 (DAZN 3)</desc>
+Istodobno na DAZN-u (UTC): 12:30 Croatia U17 vs. Uruguay U17 (DAZN 2); 12:30 Bishoftu vs. Dessie (DAZN 3); 12:30 Italy U17 vs. Tajikistan U17 (DAZN 4); 13:00 Brazil U17 vs. Mozambique U17 (DAZN 1); 13:00 Burayu vs. Menge (DAZN 6); 13:00 Gardnersville FC vs. Freeport FC (DAZN 7); 13:00 Black Man Warriors vs. Downtown FC (DAZN 8); 13:30 Belgium U17 vs. Saudi Arabia U17 (DAZN 9); 14:30 Port-Louis vs. Grande Rivière (DAZN 10); 15:00 Yeka vs. Melka Nono (DAZN 3); 15:00 Mexico U17 vs. Argentina U17 (DAZN 11)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261130160000 +0000" stop="20261130181500 +0000" channel="CA| DAZN 5 HD">
-    <title lang="en">LFA First Division - Liberia: Bea Mountain FC vs. Wologisi FC</title>
-    <desc lang="en">Watch Soccer action as Wologisi FC takes on BEA Mountain
+    <title lang="en">LFA First Division - Liberia: Watanga FC vs. NPA Anchors</title>
+    <desc lang="en">Watch Soccer action as Watanga takes on NPA Anchors
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 14:30 Port-Louis vs. Grande Rivière (DAZN 10); 14:30 Republic of Ireland U17 vs. Côte d'Ivoire U17 (DAZN 11); 15:00 Yeka vs. Melka Nono (DAZN 2); 15:00 Mexico U17 vs. Argentina U17 (DAZN 3); 15:30 Chile U17 vs. Morocco U17 (DAZN 1); 15:30 Spain U17 vs. Uzbekistan U17 (DAZN 4); 16:00 Watanga FC vs. NPA Anchors (DAZN 6); 16:30 Finland vs. Estonia (DAZN 7); 17:00 Hungary vs. Slovenia (DAZN 8); 17:15 Germany U23 vs. USA U23 (DAZN 2); 17:30 Lecce vs. Atalanta (DAZN 3); 17:30 Israel vs. Latvia (DAZN 9)</desc>
+Istodobno na DAZN-u (UTC): 14:30 Port-Louis vs. Grande Rivière (DAZN 10); 15:00 Yeka vs. Melka Nono (DAZN 3); 15:00 Mexico U17 vs. Argentina U17 (DAZN 11); 15:30 Chile U17 vs. Morocco U17 (DAZN 2); 15:30 Spain U17 vs. Uzbekistan U17 (DAZN 4); 16:00 Bea Mountain FC vs. Wologisi FC (DAZN 1); 16:30 Finland vs. Estonia (DAZN 6); 17:00 Hungary vs. Slovenia (DAZN 7); 17:15 Germany U23 vs. USA U23 (DAZN 3); 17:30 Lecce vs. Atalanta (DAZN 8); 17:30 Israel vs. Latvia (DAZN 9)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261201003000 +0000" stop="20261201024500 +0000" channel="CA| DAZN 5 HD">
@@ -6068,20 +6054,20 @@ Istodobno na DAZN-u (UTC): 14:30 Port-Louis vs. Grande Rivière (DAZN 10); 14:30
 Istodobno na DAZN-u (UTC): 22:40 Chile vs. Dominican Republic (DAZN 1); 23:00 Villa Lions FC vs. Garden Stars FC (DAZN 2); 23:10 Brazil vs. Mexico (DAZN 3); 23:30 Rider @ UConn (DAZN 4); 01:00 Field Pass with The Pat McAfee Show: Panthers @ Buccaneers (DAZN 1); 01:10 Colombia vs. United States (DAZN 6); 01:15 Panthers @ Buccaneers (DAZN 2); 01:15 Panthers @ Buccaneers (in French) (DAZN 7)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20261201133000 +0000" stop="20261201154500 +0000" channel="CA| DAZN 5 HD">
-    <title lang="en">FIFA U-17 World Cup™: Serbia U17 vs. China PR U17</title>
-    <desc lang="en">Watch Soccer action as China PR U17 takes on Serbia U17
+  <programme start="20261201130000 +0000" stop="20261201151500 +0000" channel="CA| DAZN 5 HD">
+    <title lang="en">FIFA U-17 World Cup™: Korea Republic U17 vs. Japan U17</title>
+    <desc lang="en">Watch Soccer action as Korea Republic U17 takes on Japan U17
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:30 Australia U17 vs. Senegal U17 (DAZN 1); 12:30 Mali U17 vs. Dominican Republic U17 (DAZN 2); 13:00 AS Real Kondzo vs. Etoile du Congo (DAZN 3); 13:00 Korea Republic U17 vs. Japan U17 (DAZN 4); 14:00 Papua New Guinea vs. Chinese Taipei (DAZN 6); 14:30 Greece U17 vs. Ecuador U17 (DAZN 7); 15:00 JST vs. CSM Diables Noirs (DAZN 1); 15:00 Egypt U17 vs. Colombia U17 (DAZN 2); 15:30 France U17 vs. Uganda U17 (DAZN 3); 15:30 Venezuela U17 vs. Algeria U17 (DAZN 4)</desc>
+Istodobno na DAZN-u (UTC): 12:30 Australia U17 vs. Senegal U17 (DAZN 1); 12:30 Mali U17 vs. Dominican Republic U17 (DAZN 2); 13:00 AS Kondzo vs. Étoile du Congo (DAZN 3); 13:00 LPRC Oilers vs. Heaven Eleven FC (DAZN 4); 13:30 Serbia U17 vs. China PR U17 (DAZN 6); 14:00 Papua New Guinea vs. Chinese Taipei (DAZN 7); 14:30 Greece U17 vs. Ecuador U17 (DAZN 8); 15:00 JS Talangaï vs. Diables Noirs (DAZN 1); 15:00 Egypt U17 vs. Colombia U17 (DAZN 2)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20261201163000 +0000" stop="20261201184500 +0000" channel="CA| DAZN 5 HD">
-    <title lang="en">Women's WC Qualification Intercontinental Play-offs : Uzbekistan vs. Ghana</title>
-    <desc lang="en">Watch Soccer action as Uzbekistan takes on Ghana
+  <programme start="20261201160000 +0000" stop="20261201181500 +0000" channel="CA| DAZN 5 HD">
+    <title lang="en">LFA First Division - Liberia: FC Fassell vs. Borough FC</title>
+    <desc lang="en">Watch Soccer action as Borough FC takes on Fassell
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 14:30 Greece U17 vs. Ecuador U17 (DAZN 7); 15:00 JST vs. CSM Diables Noirs (DAZN 1); 15:00 Egypt U17 vs. Colombia U17 (DAZN 2); 15:30 France U17 vs. Uganda U17 (DAZN 3); 15:30 Venezuela U17 vs. Algeria U17 (DAZN 4); 17:00 Kiel vs. Köln (DAZN 6); 17:00 Stuttgart vs. Dynamo (DAZN 7); 18:00 Germany U19 vs. Norway U19 (FIFA+) (DAZN 1)</desc>
+Istodobno na DAZN-u (UTC): 14:00 Papua New Guinea vs. Chinese Taipei (DAZN 7); 14:30 Greece U17 vs. Ecuador U17 (DAZN 8); 15:00 JS Talangaï vs. Diables Noirs (DAZN 1); 15:00 Egypt U17 vs. Colombia U17 (DAZN 2); 15:30 France U17 vs. Uganda U17 (DAZN 3); 15:30 Venezuela U17 vs. Algeria U17 (DAZN 4); 16:30 Uzbekistan vs. Ghana (DAZN 6); 17:00 Kiel vs. Köln (DAZN 7); 17:00 Stuttgart vs. Dynamo (DAZN 8); 18:00 Germany U19 vs. Norway U19 (FIFA+) (DAZN 1)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261201200000 +0000" stop="20261201221500 +0000" channel="CA| DAZN 5 HD">
@@ -6106,6 +6092,14 @@ Istodobno na DAZN-u (UTC): 17:30 KF Teuta vs. KF Vllaznia (DAZN 1); 19:30 Hull v
 (Kraj procijenjen.)
 
 Istodobno na DAZN-u (UTC): 12:15 Shabab Sahel vs. AC Tripoli (DAZN 1); 12:15 Nejmeh SC vs. Riyadi Abbasiyah (DAZN 2); 12:30 Golden Dream FC vs. Discoveries FC (DAZN 3); 12:30 Downtown FC vs. Watanga FC (DAZN 4); 12:30 Wologisi FC vs. FC Fassell (DAZN 6); 13:00 Azim vs. Valenzuela: Weigh-In (DAZN 7); 13:00 Walker vs. Rocha: Press Conference (DAZN 8)</desc>
+    <category lang="en">Soccer</category>
+  </programme>
+  <programme start="20261203173000 +0000" stop="20261203194500 +0000" channel="CA| DAZN 5 HD">
+    <title lang="en">Superliga - Albania : AF Elbasani vs. KF Tirana</title>
+    <desc lang="en">Watch Soccer action as AF Elbasani takes on Tirana
+(Kraj procijenjen.)
+
+Istodobno na DAZN-u (UTC): 16:00 Freeport FC vs. District-17 FC (DAZN 1); 16:00 NPA Anchors vs. Bea Mountain FC (DAZN 2); 17:00 EFC 140: Manyamala vs. Santos (DAZN 3); 17:30 FK Partizani vs. KF Egnatia (DAZN 4)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261129010000 +0000" stop="20261129033000 +0000" channel="CA| DAZN 6 HD">
@@ -6151,21 +6145,20 @@ Istodobno na DAZN-u (UTC): 16:00 Saudi Arabia vs. Korea Republic; 16:30 Ukraine 
 Istodobno na DAZN-u (UTC): 18:00 RedZone - Week 12; 21:00 Pigotts Bullets SC vs. Potters Tigers FC (DAZN 9); 21:05 Patriots @ Chargers (DAZN 2); 21:10 Argentina vs. Canada (DAZN 11); 21:25 Seahawks @ 49ers (DAZN 12); 21:25 Commanders @ Cardinals (DAZN 13); 22:00 Tigers SC vs. East End United (DAZN 1); 22:00 Voorwaarts vs. Robinhood (DAZN 3); 22:30 Islanders FC vs. Virgin Gorda FC (DAZN 4); 22:30 Police FC vs. Monedderlust FC (DAZN 5); 22:30 Lipscomb @ Ohio State (DAZN 7); 23:10 Panama vs. Bahamas (DAZN 8); 00:00 Dakota vs. Bubali (DAZN 9); 00:00 Inter Nassau FC vs. Renegades FC (DAZN 10); 00:00 Dennery vs. Gros Islet; 00:10 Puerto Rico vs. Uruguay (DAZN 2); 00:15 Lion Heart FC vs. One Love FC (DAZN 11); 00:30 Norfolk State @ Washington (DAZN 1); 01:20 Raiders @ Browns (DAZN 3); 01:20 Raiders @ Browns (in French) (DAZN 4)</desc>
     <category lang="en">Extreme Sports</category>
   </programme>
-  <programme start="20261130130000 +0000" stop="20261130151500 +0000" channel="CA| DAZN 6 HD">
+  <programme start="20261130130000 +0000" stop="20261130153000 +0000" channel="CA| DAZN 6 HD">
     <title lang="en">Higher League - Ethiopia: Burayu vs. Menge</title>
     <desc lang="en">Watch Soccer action as Burayou SC takes on Menge Belashangul
-(Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:30 Croatia U17 vs. Uruguay U17 (DAZN 2); 12:30 Bishoftu vs. Dessie (DAZN 3); 12:30 Italy U17 vs. Tajikistan U17 (DAZN 4); 13:00 Brazil U17 vs. Mozambique U17 (DAZN 1); 13:00 Discoveries FC vs. Paynesville FC (DAZN 5); 13:00 Gardnersville FC vs. Freeport FC (DAZN 7); 13:00 Black Man Warriors vs. Downtown FC (DAZN 8); 13:30 Belgium U17 vs. Saudi Arabia U17 (DAZN 9); 14:30 Port-Louis vs. Grande Rivière (DAZN 10); 14:30 Republic of Ireland U17 vs. Côte d'Ivoire U17 (DAZN 11); 15:00 Yeka vs. Melka Nono (DAZN 2); 15:00 Mexico U17 vs. Argentina U17 (DAZN 3)</desc>
+Istodobno na DAZN-u (UTC): 12:30 Croatia U17 vs. Uruguay U17 (DAZN 2); 12:30 Bishoftu vs. Dessie (DAZN 3); 12:30 Italy U17 vs. Tajikistan U17 (DAZN 4); 13:00 Brazil U17 vs. Mozambique U17 (DAZN 1); 13:00 Discoveries FC vs. Paynesville FC (DAZN 5); 13:00 Gardnersville FC vs. Freeport FC (DAZN 7); 13:00 Black Man Warriors vs. Downtown FC (DAZN 8); 13:30 Belgium U17 vs. Saudi Arabia U17 (DAZN 9); 14:30 Port-Louis vs. Grande Rivière (DAZN 10); 15:00 Yeka vs. Melka Nono (DAZN 3); 15:00 Mexico U17 vs. Argentina U17 (DAZN 11)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20261130160000 +0000" stop="20261130181500 +0000" channel="CA| DAZN 6 HD">
-    <title lang="en">LFA First Division - Liberia: Watanga FC vs. NPA Anchors</title>
-    <desc lang="en">Watch Soccer action as Watanga takes on NPA Anchors
+  <programme start="20261130163000 +0000" stop="20261130184500 +0000" channel="CA| DAZN 6 HD">
+    <title lang="en">WC European Qualifiers: Finland vs. Estonia</title>
+    <desc lang="en">Watch Basketball action as Finland takes on Estonia
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 14:30 Port-Louis vs. Grande Rivière (DAZN 10); 14:30 Republic of Ireland U17 vs. Côte d'Ivoire U17 (DAZN 11); 15:00 Yeka vs. Melka Nono (DAZN 2); 15:00 Mexico U17 vs. Argentina U17 (DAZN 3); 15:30 Chile U17 vs. Morocco U17 (DAZN 1); 15:30 Spain U17 vs. Uzbekistan U17 (DAZN 4); 16:00 Bea Mountain FC vs. Wologisi FC (DAZN 5); 16:30 Finland vs. Estonia (DAZN 7); 17:00 Hungary vs. Slovenia (DAZN 8); 17:15 Germany U23 vs. USA U23 (DAZN 2); 17:30 Lecce vs. Atalanta (DAZN 3); 17:30 Israel vs. Latvia (DAZN 9)</desc>
-    <category lang="en">Soccer</category>
+Istodobno na DAZN-u (UTC): 14:30 Port-Louis vs. Grande Rivière (DAZN 10); 15:00 Yeka vs. Melka Nono (DAZN 3); 15:00 Mexico U17 vs. Argentina U17 (DAZN 11); 15:30 Chile U17 vs. Morocco U17 (DAZN 2); 15:30 Spain U17 vs. Uzbekistan U17 (DAZN 4); 16:00 Bea Mountain FC vs. Wologisi FC (DAZN 1); 16:00 Watanga FC vs. NPA Anchors (DAZN 5); 17:00 Hungary vs. Slovenia (DAZN 7); 17:15 Germany U23 vs. USA U23 (DAZN 3); 17:30 Lecce vs. Atalanta (DAZN 8); 17:30 Israel vs. Latvia (DAZN 9); 18:30 Germany vs. Poland (DAZN 1)</desc>
+    <category lang="en">Basketball</category>
   </programme>
   <programme start="20261201011000 +0000" stop="20261201032500 +0000" channel="CA| DAZN 6 HD">
     <title lang="en">WC Americas Qualifiers: Colombia vs. United States</title>
@@ -6175,20 +6168,20 @@ Istodobno na DAZN-u (UTC): 14:30 Port-Louis vs. Grande Rivière (DAZN 10); 14:30
 Istodobno na DAZN-u (UTC): 23:00 Villa Lions FC vs. Garden Stars FC (DAZN 2); 23:10 Brazil vs. Mexico (DAZN 3); 23:30 Rider @ UConn (DAZN 4); 00:30 River Plate Aruba vs. La Fama (DAZN 5); 01:00 Field Pass with The Pat McAfee Show: Panthers @ Buccaneers (DAZN 1); 01:15 Panthers @ Buccaneers (DAZN 2); 01:15 Panthers @ Buccaneers (in French) (DAZN 7)</desc>
     <category lang="en">Basketball</category>
   </programme>
-  <programme start="20261201140000 +0000" stop="20261201161500 +0000" channel="CA| DAZN 6 HD">
-    <title lang="en">Women's WC Qualification Intercontinental Play-offs : Papua New Guinea vs. Chinese Taipei</title>
-    <desc lang="en">Watch Soccer action as Chinese Taipei takes on Papua New Guinea
+  <programme start="20261201133000 +0000" stop="20261201154500 +0000" channel="CA| DAZN 6 HD">
+    <title lang="en">FIFA U-17 World Cup™: Serbia U17 vs. China PR U17</title>
+    <desc lang="en">Watch Soccer action as China PR U17 takes on Serbia U17
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:30 Australia U17 vs. Senegal U17 (DAZN 1); 12:30 Mali U17 vs. Dominican Republic U17 (DAZN 2); 13:00 AS Real Kondzo vs. Etoile du Congo (DAZN 3); 13:00 Korea Republic U17 vs. Japan U17 (DAZN 4); 13:30 Serbia U17 vs. China PR U17 (DAZN 5); 14:30 Greece U17 vs. Ecuador U17 (DAZN 7); 15:00 JST vs. CSM Diables Noirs (DAZN 1); 15:00 Egypt U17 vs. Colombia U17 (DAZN 2); 15:30 France U17 vs. Uganda U17 (DAZN 3); 15:30 Venezuela U17 vs. Algeria U17 (DAZN 4)</desc>
+Istodobno na DAZN-u (UTC): 12:30 Australia U17 vs. Senegal U17 (DAZN 1); 12:30 Mali U17 vs. Dominican Republic U17 (DAZN 2); 13:00 AS Kondzo vs. Étoile du Congo (DAZN 3); 13:00 LPRC Oilers vs. Heaven Eleven FC (DAZN 4); 13:00 Korea Republic U17 vs. Japan U17 (DAZN 5); 14:00 Papua New Guinea vs. Chinese Taipei (DAZN 7); 14:30 Greece U17 vs. Ecuador U17 (DAZN 8); 15:00 JS Talangaï vs. Diables Noirs (DAZN 1); 15:00 Egypt U17 vs. Colombia U17 (DAZN 2); 15:30 France U17 vs. Uganda U17 (DAZN 3); 15:30 Venezuela U17 vs. Algeria U17 (DAZN 4)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20261201170000 +0000" stop="20261201191500 +0000" channel="CA| DAZN 6 HD">
-    <title lang="en">DFB-Pokal: Kiel vs. Köln</title>
-    <desc lang="en">Watch Soccer action as Holstein Kiel takes on Köln
+  <programme start="20261201163000 +0000" stop="20261201184500 +0000" channel="CA| DAZN 6 HD">
+    <title lang="en">Women's WC Qualification Intercontinental Play-offs : Uzbekistan vs. Ghana</title>
+    <desc lang="en">Watch Soccer action as Uzbekistan takes on Ghana
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 15:00 JST vs. CSM Diables Noirs (DAZN 1); 15:00 Egypt U17 vs. Colombia U17 (DAZN 2); 15:30 France U17 vs. Uganda U17 (DAZN 3); 15:30 Venezuela U17 vs. Algeria U17 (DAZN 4); 16:30 Uzbekistan vs. Ghana (DAZN 5); 17:00 Stuttgart vs. Dynamo (DAZN 7); 18:00 Germany U19 vs. Norway U19 (FIFA+) (DAZN 1); 19:00 South Africa vs. Ecuador (DAZN 2)</desc>
+Istodobno na DAZN-u (UTC): 14:30 Greece U17 vs. Ecuador U17 (DAZN 8); 15:00 JS Talangaï vs. Diables Noirs (DAZN 1); 15:00 Egypt U17 vs. Colombia U17 (DAZN 2); 15:30 France U17 vs. Uganda U17 (DAZN 3); 15:30 Venezuela U17 vs. Algeria U17 (DAZN 4); 16:00 FC Fassell vs. Borough FC (DAZN 5); 17:00 Kiel vs. Köln (DAZN 7); 17:00 Stuttgart vs. Dynamo (DAZN 8); 18:00 Germany U19 vs. Norway U19 (FIFA+) (DAZN 1)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261201200000 +0000" stop="20261201221500 +0000" channel="CA| DAZN 6 HD">
@@ -6257,20 +6250,19 @@ Istodobno na DAZN-u (UTC): 16:00 Saudi Arabia vs. Korea Republic; 16:30 Ukraine 
 Istodobno na DAZN-u (UTC): 18:00 RedZone - Week 12; 21:00 Pigotts Bullets SC vs. Potters Tigers FC (DAZN 9); 21:05 Patriots @ Chargers (DAZN 2); 21:10 Argentina vs. Canada (DAZN 11); 21:25 Seahawks @ 49ers (DAZN 12); 21:25 Commanders @ Cardinals (DAZN 13); 22:00 Tigers SC vs. East End United (DAZN 1); 22:00 Voorwaarts vs. Robinhood (DAZN 3); 22:30 Islanders FC vs. Virgin Gorda FC (DAZN 4); 22:30 Police FC vs. Monedderlust FC (DAZN 5); 22:30 Red Bull BC One World Final (DAZN 6); 23:10 Panama vs. Bahamas (DAZN 8); 00:00 Dakota vs. Bubali (DAZN 9); 00:00 Inter Nassau FC vs. Renegades FC (DAZN 10); 00:00 Dennery vs. Gros Islet; 00:10 Puerto Rico vs. Uruguay (DAZN 2); 00:15 Lion Heart FC vs. One Love FC (DAZN 11); 00:30 Norfolk State @ Washington (DAZN 1); 01:20 Raiders @ Browns (DAZN 3); 01:20 Raiders @ Browns (in French) (DAZN 4)</desc>
     <category lang="en">Basketball</category>
   </programme>
-  <programme start="20261130130000 +0000" stop="20261130151500 +0000" channel="CA| DAZN 7 HD">
+  <programme start="20261130130000 +0000" stop="20261130153000 +0000" channel="CA| DAZN 7 HD">
     <title lang="en">LFA First Division - Liberia: Gardnersville FC vs. Freeport FC</title>
     <desc lang="en">Watch Soccer action as Freeport takes on Gardnersville FC
-(Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:30 Croatia U17 vs. Uruguay U17 (DAZN 2); 12:30 Bishoftu vs. Dessie (DAZN 3); 12:30 Italy U17 vs. Tajikistan U17 (DAZN 4); 13:00 Brazil U17 vs. Mozambique U17 (DAZN 1); 13:00 Discoveries FC vs. Paynesville FC (DAZN 5); 13:00 Burayu vs. Menge (DAZN 6); 13:00 Black Man Warriors vs. Downtown FC (DAZN 8); 13:30 Belgium U17 vs. Saudi Arabia U17 (DAZN 9); 14:30 Port-Louis vs. Grande Rivière (DAZN 10); 14:30 Republic of Ireland U17 vs. Côte d'Ivoire U17 (DAZN 11); 15:00 Yeka vs. Melka Nono (DAZN 2); 15:00 Mexico U17 vs. Argentina U17 (DAZN 3)</desc>
+Istodobno na DAZN-u (UTC): 12:30 Croatia U17 vs. Uruguay U17 (DAZN 2); 12:30 Bishoftu vs. Dessie (DAZN 3); 12:30 Italy U17 vs. Tajikistan U17 (DAZN 4); 13:00 Brazil U17 vs. Mozambique U17 (DAZN 1); 13:00 Discoveries FC vs. Paynesville FC (DAZN 5); 13:00 Burayu vs. Menge (DAZN 6); 13:00 Black Man Warriors vs. Downtown FC (DAZN 8); 13:30 Belgium U17 vs. Saudi Arabia U17 (DAZN 9); 14:30 Port-Louis vs. Grande Rivière (DAZN 10); 15:00 Yeka vs. Melka Nono (DAZN 3); 15:00 Mexico U17 vs. Argentina U17 (DAZN 11)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20261130163000 +0000" stop="20261130184500 +0000" channel="CA| DAZN 7 HD">
-    <title lang="en">WC European Qualifiers: Finland vs. Estonia</title>
-    <desc lang="en">Watch Basketball action as Finland takes on Estonia
+  <programme start="20261130170000 +0000" stop="20261130191500 +0000" channel="CA| DAZN 7 HD">
+    <title lang="en">WC European Qualifiers: Hungary vs. Slovenia</title>
+    <desc lang="en">Watch Basketball action as Slovenia takes on Hungary
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 14:30 Port-Louis vs. Grande Rivière (DAZN 10); 14:30 Republic of Ireland U17 vs. Côte d'Ivoire U17 (DAZN 11); 15:00 Yeka vs. Melka Nono (DAZN 2); 15:00 Mexico U17 vs. Argentina U17 (DAZN 3); 15:30 Chile U17 vs. Morocco U17 (DAZN 1); 15:30 Spain U17 vs. Uzbekistan U17 (DAZN 4); 16:00 Bea Mountain FC vs. Wologisi FC (DAZN 5); 16:00 Watanga FC vs. NPA Anchors (DAZN 6); 17:00 Hungary vs. Slovenia (DAZN 8); 17:15 Germany U23 vs. USA U23 (DAZN 2); 17:30 Lecce vs. Atalanta (DAZN 3); 17:30 Israel vs. Latvia (DAZN 9); 18:30 Germany vs. Poland (DAZN 1)</desc>
+Istodobno na DAZN-u (UTC): 15:00 Yeka vs. Melka Nono (DAZN 3); 15:00 Mexico U17 vs. Argentina U17 (DAZN 11); 15:30 Chile U17 vs. Morocco U17 (DAZN 2); 15:30 Spain U17 vs. Uzbekistan U17 (DAZN 4); 16:00 Bea Mountain FC vs. Wologisi FC (DAZN 1); 16:00 Watanga FC vs. NPA Anchors (DAZN 5); 16:30 Finland vs. Estonia (DAZN 6); 17:15 Germany U23 vs. USA U23 (DAZN 3); 17:30 Lecce vs. Atalanta (DAZN 8); 17:30 Israel vs. Latvia (DAZN 9); 18:30 Germany vs. Poland (DAZN 1); 19:00 Croatia vs. Netherlands (DAZN 2)</desc>
     <category lang="en">Basketball</category>
   </programme>
   <programme start="20261201011500 +0000" stop="20261201044500 +0000" channel="CA| DAZN 7 HD">
@@ -6281,20 +6273,20 @@ Istodobno na DAZN-u (UTC): 14:30 Port-Louis vs. Grande Rivière (DAZN 10); 14:30
 Istodobno na DAZN-u (UTC): 23:10 Brazil vs. Mexico (DAZN 3); 23:30 Rider @ UConn (DAZN 4); 00:30 River Plate Aruba vs. La Fama (DAZN 5); 01:00 Field Pass with The Pat McAfee Show: Panthers @ Buccaneers (DAZN 1); 01:10 Colombia vs. United States (DAZN 6); 01:15 Panthers @ Buccaneers (DAZN 2)</desc>
     <category lang="en">Football</category>
   </programme>
-  <programme start="20261201143000 +0000" stop="20261201164500 +0000" channel="CA| DAZN 7 HD">
-    <title lang="en">FIFA U-17 World Cup™: Greece U17 vs. Ecuador U17</title>
-    <desc lang="en">Watch Soccer action as Greece U17 takes on Ecuador U17
+  <programme start="20261201140000 +0000" stop="20261201161500 +0000" channel="CA| DAZN 7 HD">
+    <title lang="en">Women's WC Qualification Intercontinental Play-offs : Papua New Guinea vs. Chinese Taipei</title>
+    <desc lang="en">Watch Soccer action as Chinese Taipei takes on Papua New Guinea
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:30 Australia U17 vs. Senegal U17 (DAZN 1); 12:30 Mali U17 vs. Dominican Republic U17 (DAZN 2); 13:00 AS Real Kondzo vs. Etoile du Congo (DAZN 3); 13:00 Korea Republic U17 vs. Japan U17 (DAZN 4); 13:30 Serbia U17 vs. China PR U17 (DAZN 5); 14:00 Papua New Guinea vs. Chinese Taipei (DAZN 6); 15:00 JST vs. CSM Diables Noirs (DAZN 1); 15:00 Egypt U17 vs. Colombia U17 (DAZN 2); 15:30 France U17 vs. Uganda U17 (DAZN 3); 15:30 Venezuela U17 vs. Algeria U17 (DAZN 4); 16:30 Uzbekistan vs. Ghana (DAZN 5)</desc>
+Istodobno na DAZN-u (UTC): 12:30 Australia U17 vs. Senegal U17 (DAZN 1); 12:30 Mali U17 vs. Dominican Republic U17 (DAZN 2); 13:00 AS Kondzo vs. Étoile du Congo (DAZN 3); 13:00 LPRC Oilers vs. Heaven Eleven FC (DAZN 4); 13:00 Korea Republic U17 vs. Japan U17 (DAZN 5); 13:30 Serbia U17 vs. China PR U17 (DAZN 6); 14:30 Greece U17 vs. Ecuador U17 (DAZN 8); 15:00 JS Talangaï vs. Diables Noirs (DAZN 1); 15:00 Egypt U17 vs. Colombia U17 (DAZN 2); 15:30 France U17 vs. Uganda U17 (DAZN 3); 15:30 Venezuela U17 vs. Algeria U17 (DAZN 4); 16:00 FC Fassell vs. Borough FC (DAZN 5)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261201170000 +0000" stop="20261201191500 +0000" channel="CA| DAZN 7 HD">
-    <title lang="en">DFB-Pokal: Stuttgart vs. Dynamo</title>
-    <desc lang="en">Watch Soccer action as Dynamo Dresden takes on Stuttgart
+    <title lang="en">DFB-Pokal: Kiel vs. Köln</title>
+    <desc lang="en">Watch Soccer action as Holstein Kiel takes on Köln
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 15:00 JST vs. CSM Diables Noirs (DAZN 1); 15:00 Egypt U17 vs. Colombia U17 (DAZN 2); 15:30 France U17 vs. Uganda U17 (DAZN 3); 15:30 Venezuela U17 vs. Algeria U17 (DAZN 4); 16:30 Uzbekistan vs. Ghana (DAZN 5); 17:00 Kiel vs. Köln (DAZN 6); 18:00 Germany U19 vs. Norway U19 (FIFA+) (DAZN 1); 19:00 South Africa vs. Ecuador (DAZN 2)</desc>
+Istodobno na DAZN-u (UTC): 15:00 JS Talangaï vs. Diables Noirs (DAZN 1); 15:00 Egypt U17 vs. Colombia U17 (DAZN 2); 15:30 France U17 vs. Uganda U17 (DAZN 3); 15:30 Venezuela U17 vs. Algeria U17 (DAZN 4); 16:00 FC Fassell vs. Borough FC (DAZN 5); 16:30 Uzbekistan vs. Ghana (DAZN 6); 17:00 Stuttgart vs. Dynamo (DAZN 8); 18:00 Germany U19 vs. Norway U19 (FIFA+) (DAZN 1); 19:00 South Africa vs. Ecuador (DAZN 2)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261202194500 +0000" stop="20261202220000 +0000" channel="CA| DAZN 7 HD">
@@ -6356,21 +6348,36 @@ Istodobno na DAZN-u (UTC): 18:00 Saints @ Bengals (DAZN 2); 18:00 Ravens @ Texan
 Istodobno na DAZN-u (UTC): 18:00 RedZone - Week 12; 21:00 Pigotts Bullets SC vs. Potters Tigers FC (DAZN 9); 21:05 Patriots @ Chargers (DAZN 2); 21:10 Argentina vs. Canada (DAZN 11); 21:25 Seahawks @ 49ers (DAZN 12); 21:25 Commanders @ Cardinals (DAZN 13); 22:00 Tigers SC vs. East End United (DAZN 1); 22:00 Voorwaarts vs. Robinhood (DAZN 3); 22:30 Islanders FC vs. Virgin Gorda FC (DAZN 4); 22:30 Police FC vs. Monedderlust FC (DAZN 5); 22:30 Red Bull BC One World Final (DAZN 6); 22:30 Lipscomb @ Ohio State (DAZN 7); 00:00 Dakota vs. Bubali (DAZN 9); 00:00 Inter Nassau FC vs. Renegades FC (DAZN 10); 00:00 Dennery vs. Gros Islet; 00:10 Puerto Rico vs. Uruguay (DAZN 2); 00:15 Lion Heart FC vs. One Love FC (DAZN 11); 00:30 Norfolk State @ Washington (DAZN 1); 01:20 Raiders @ Browns (DAZN 3); 01:20 Raiders @ Browns (in French) (DAZN 4)</desc>
     <category lang="en">Basketball</category>
   </programme>
-  <programme start="20261130130000 +0000" stop="20261130151500 +0000" channel="CA| DAZN 8 HD">
+  <programme start="20261130130000 +0000" stop="20261130153000 +0000" channel="CA| DAZN 8 HD">
     <title lang="en">LFA First Division - Liberia: Black Man Warriors vs. Downtown FC</title>
     <desc lang="en">Watch Soccer action as Black Man Warrior takes on Downtown FC
-(Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:30 Croatia U17 vs. Uruguay U17 (DAZN 2); 12:30 Bishoftu vs. Dessie (DAZN 3); 12:30 Italy U17 vs. Tajikistan U17 (DAZN 4); 13:00 Brazil U17 vs. Mozambique U17 (DAZN 1); 13:00 Discoveries FC vs. Paynesville FC (DAZN 5); 13:00 Burayu vs. Menge (DAZN 6); 13:00 Gardnersville FC vs. Freeport FC (DAZN 7); 13:30 Belgium U17 vs. Saudi Arabia U17 (DAZN 9); 14:30 Port-Louis vs. Grande Rivière (DAZN 10); 14:30 Republic of Ireland U17 vs. Côte d'Ivoire U17 (DAZN 11); 15:00 Yeka vs. Melka Nono (DAZN 2); 15:00 Mexico U17 vs. Argentina U17 (DAZN 3)</desc>
+Istodobno na DAZN-u (UTC): 12:30 Croatia U17 vs. Uruguay U17 (DAZN 2); 12:30 Bishoftu vs. Dessie (DAZN 3); 12:30 Italy U17 vs. Tajikistan U17 (DAZN 4); 13:00 Brazil U17 vs. Mozambique U17 (DAZN 1); 13:00 Discoveries FC vs. Paynesville FC (DAZN 5); 13:00 Burayu vs. Menge (DAZN 6); 13:00 Gardnersville FC vs. Freeport FC (DAZN 7); 13:30 Belgium U17 vs. Saudi Arabia U17 (DAZN 9); 14:30 Port-Louis vs. Grande Rivière (DAZN 10); 15:00 Yeka vs. Melka Nono (DAZN 3); 15:00 Mexico U17 vs. Argentina U17 (DAZN 11)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20261130170000 +0000" stop="20261130191500 +0000" channel="CA| DAZN 8 HD">
-    <title lang="en">WC European Qualifiers: Hungary vs. Slovenia</title>
-    <desc lang="en">Watch Basketball action as Slovenia takes on Hungary
+  <programme start="20261130173000 +0000" stop="20261130194500 +0000" channel="CA| DAZN 8 HD">
+    <title lang="en">Lega Serie A: Lecce vs. Atalanta</title>
+    <desc lang="en">Lecce is set to meet Atalanta in a Serie A 26/27 clash full of excitement and determination. Each side will fight hard to earn valuable points in this competitive season. Can the home side find a way to control the game and claim victory? Tune in to witness every thrilling moment unfold!
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 15:00 Yeka vs. Melka Nono (DAZN 2); 15:00 Mexico U17 vs. Argentina U17 (DAZN 3); 15:30 Chile U17 vs. Morocco U17 (DAZN 1); 15:30 Spain U17 vs. Uzbekistan U17 (DAZN 4); 16:00 Bea Mountain FC vs. Wologisi FC (DAZN 5); 16:00 Watanga FC vs. NPA Anchors (DAZN 6); 16:30 Finland vs. Estonia (DAZN 7); 17:15 Germany U23 vs. USA U23 (DAZN 2); 17:30 Lecce vs. Atalanta (DAZN 3); 17:30 Israel vs. Latvia (DAZN 9); 18:30 Germany vs. Poland (DAZN 1); 19:00 Croatia vs. Netherlands (DAZN 4)</desc>
-    <category lang="en">Basketball</category>
+Istodobno na DAZN-u (UTC): 15:30 Chile U17 vs. Morocco U17 (DAZN 2); 15:30 Spain U17 vs. Uzbekistan U17 (DAZN 4); 16:00 Bea Mountain FC vs. Wologisi FC (DAZN 1); 16:00 Watanga FC vs. NPA Anchors (DAZN 5); 16:30 Finland vs. Estonia (DAZN 6); 17:00 Hungary vs. Slovenia (DAZN 7); 17:15 Germany U23 vs. USA U23 (DAZN 3); 17:30 Israel vs. Latvia (DAZN 9); 18:30 Germany vs. Poland (DAZN 1); 19:00 Croatia vs. Netherlands (DAZN 2); 19:30 France vs. Sweden (DAZN 3)</desc>
+    <category lang="en">Soccer</category>
+  </programme>
+  <programme start="20261201143000 +0000" stop="20261201164500 +0000" channel="CA| DAZN 8 HD">
+    <title lang="en">FIFA U-17 World Cup™: Greece U17 vs. Ecuador U17</title>
+    <desc lang="en">Watch Soccer action as Greece U17 takes on Ecuador U17
+(Kraj procijenjen.)
+
+Istodobno na DAZN-u (UTC): 12:30 Australia U17 vs. Senegal U17 (DAZN 1); 12:30 Mali U17 vs. Dominican Republic U17 (DAZN 2); 13:00 AS Kondzo vs. Étoile du Congo (DAZN 3); 13:00 LPRC Oilers vs. Heaven Eleven FC (DAZN 4); 13:00 Korea Republic U17 vs. Japan U17 (DAZN 5); 13:30 Serbia U17 vs. China PR U17 (DAZN 6); 14:00 Papua New Guinea vs. Chinese Taipei (DAZN 7); 15:00 JS Talangaï vs. Diables Noirs (DAZN 1); 15:00 Egypt U17 vs. Colombia U17 (DAZN 2); 15:30 France U17 vs. Uganda U17 (DAZN 3); 15:30 Venezuela U17 vs. Algeria U17 (DAZN 4); 16:00 FC Fassell vs. Borough FC (DAZN 5); 16:30 Uzbekistan vs. Ghana (DAZN 6)</desc>
+    <category lang="en">Soccer</category>
+  </programme>
+  <programme start="20261201170000 +0000" stop="20261201191500 +0000" channel="CA| DAZN 8 HD">
+    <title lang="en">DFB-Pokal: Stuttgart vs. Dynamo</title>
+    <desc lang="en">Watch Soccer action as Dynamo Dresden takes on Stuttgart
+(Kraj procijenjen.)
+
+Istodobno na DAZN-u (UTC): 15:00 JS Talangaï vs. Diables Noirs (DAZN 1); 15:00 Egypt U17 vs. Colombia U17 (DAZN 2); 15:30 France U17 vs. Uganda U17 (DAZN 3); 15:30 Venezuela U17 vs. Algeria U17 (DAZN 4); 16:00 FC Fassell vs. Borough FC (DAZN 5); 16:30 Uzbekistan vs. Ghana (DAZN 6); 17:00 Kiel vs. Köln (DAZN 7); 18:00 Germany U19 vs. Norway U19 (FIFA+) (DAZN 1); 19:00 South Africa vs. Ecuador (DAZN 2)</desc>
+    <category lang="en">Soccer</category>
   </programme>
   <programme start="20261202195000 +0000" stop="20261202220500 +0000" channel="CA| DAZN 8 HD">
     <title lang="en">Premier League - Mauritania: Chemal FC vs. Kaedi FC</title>
@@ -6435,7 +6442,7 @@ Istodobno na DAZN-u (UTC): 18:00 RedZone - Week 12; 21:05 Patriots @ Chargers (D
     <desc lang="en">Watch Soccer action as Saudi Arabia U17 takes on Belgium U17
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:30 Croatia U17 vs. Uruguay U17 (DAZN 2); 12:30 Bishoftu vs. Dessie (DAZN 3); 12:30 Italy U17 vs. Tajikistan U17 (DAZN 4); 13:00 Brazil U17 vs. Mozambique U17 (DAZN 1); 13:00 Discoveries FC vs. Paynesville FC (DAZN 5); 13:00 Burayu vs. Menge (DAZN 6); 13:00 Gardnersville FC vs. Freeport FC (DAZN 7); 13:00 Black Man Warriors vs. Downtown FC (DAZN 8); 14:30 Port-Louis vs. Grande Rivière (DAZN 10); 14:30 Republic of Ireland U17 vs. Côte d'Ivoire U17 (DAZN 11); 15:00 Yeka vs. Melka Nono (DAZN 2); 15:00 Mexico U17 vs. Argentina U17 (DAZN 3); 15:30 Chile U17 vs. Morocco U17 (DAZN 1); 15:30 Spain U17 vs. Uzbekistan U17 (DAZN 4)</desc>
+Istodobno na DAZN-u (UTC): 12:30 Croatia U17 vs. Uruguay U17 (DAZN 2); 12:30 Bishoftu vs. Dessie (DAZN 3); 12:30 Italy U17 vs. Tajikistan U17 (DAZN 4); 13:00 Brazil U17 vs. Mozambique U17 (DAZN 1); 13:00 Discoveries FC vs. Paynesville FC (DAZN 5); 13:00 Burayu vs. Menge (DAZN 6); 13:00 Gardnersville FC vs. Freeport FC (DAZN 7); 13:00 Black Man Warriors vs. Downtown FC (DAZN 8); 14:30 Port-Louis vs. Grande Rivière (DAZN 10); 15:00 Yeka vs. Melka Nono (DAZN 3); 15:00 Mexico U17 vs. Argentina U17 (DAZN 11); 15:30 Chile U17 vs. Morocco U17 (DAZN 2); 15:30 Spain U17 vs. Uzbekistan U17 (DAZN 4)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261130173000 +0000" stop="20261130194500 +0000" channel="CA| DAZN 9 HD">
@@ -6443,7 +6450,7 @@ Istodobno na DAZN-u (UTC): 12:30 Croatia U17 vs. Uruguay U17 (DAZN 2); 12:30 Bis
     <desc lang="en">Watch Basketball action as Latvia takes on Israel
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 15:30 Chile U17 vs. Morocco U17 (DAZN 1); 15:30 Spain U17 vs. Uzbekistan U17 (DAZN 4); 16:00 Bea Mountain FC vs. Wologisi FC (DAZN 5); 16:00 Watanga FC vs. NPA Anchors (DAZN 6); 16:30 Finland vs. Estonia (DAZN 7); 17:00 Hungary vs. Slovenia (DAZN 8); 17:15 Germany U23 vs. USA U23 (DAZN 2); 17:30 Lecce vs. Atalanta (DAZN 3); 18:30 Germany vs. Poland (DAZN 1); 19:00 Croatia vs. Netherlands (DAZN 4); 19:30 France vs. Sweden (DAZN 2)</desc>
+Istodobno na DAZN-u (UTC): 15:30 Chile U17 vs. Morocco U17 (DAZN 2); 15:30 Spain U17 vs. Uzbekistan U17 (DAZN 4); 16:00 Bea Mountain FC vs. Wologisi FC (DAZN 1); 16:00 Watanga FC vs. NPA Anchors (DAZN 5); 16:30 Finland vs. Estonia (DAZN 6); 17:00 Hungary vs. Slovenia (DAZN 7); 17:15 Germany U23 vs. USA U23 (DAZN 3); 17:30 Lecce vs. Atalanta (DAZN 8); 18:30 Germany vs. Poland (DAZN 1); 19:00 Croatia vs. Netherlands (DAZN 2); 19:30 France vs. Sweden (DAZN 3)</desc>
     <category lang="en">Basketball</category>
   </programme>
   <programme start="20261202200000 +0000" stop="20261202221500 +0000" channel="CA| DAZN 9 HD">
@@ -6502,7 +6509,7 @@ Istodobno na DAZN-u (UTC): 18:00 RedZone - Week 12; 21:05 Patriots @ Chargers (D
     <desc lang="en">Watch Soccer action as Grande Riviere Sud Est takes on ASPL 2000
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:30 Croatia U17 vs. Uruguay U17 (DAZN 2); 12:30 Bishoftu vs. Dessie (DAZN 3); 12:30 Italy U17 vs. Tajikistan U17 (DAZN 4); 13:00 Brazil U17 vs. Mozambique U17 (DAZN 1); 13:00 Discoveries FC vs. Paynesville FC (DAZN 5); 13:00 Burayu vs. Menge (DAZN 6); 13:00 Gardnersville FC vs. Freeport FC (DAZN 7); 13:00 Black Man Warriors vs. Downtown FC (DAZN 8); 13:30 Belgium U17 vs. Saudi Arabia U17 (DAZN 9); 14:30 Republic of Ireland U17 vs. Côte d'Ivoire U17 (DAZN 11); 15:00 Yeka vs. Melka Nono (DAZN 2); 15:00 Mexico U17 vs. Argentina U17 (DAZN 3); 15:30 Chile U17 vs. Morocco U17 (DAZN 1); 15:30 Spain U17 vs. Uzbekistan U17 (DAZN 4); 16:00 Bea Mountain FC vs. Wologisi FC (DAZN 5); 16:00 Watanga FC vs. NPA Anchors (DAZN 6); 16:30 Finland vs. Estonia (DAZN 7)</desc>
+Istodobno na DAZN-u (UTC): 12:30 Croatia U17 vs. Uruguay U17 (DAZN 2); 12:30 Bishoftu vs. Dessie (DAZN 3); 12:30 Italy U17 vs. Tajikistan U17 (DAZN 4); 13:00 Brazil U17 vs. Mozambique U17 (DAZN 1); 13:00 Discoveries FC vs. Paynesville FC (DAZN 5); 13:00 Burayu vs. Menge (DAZN 6); 13:00 Gardnersville FC vs. Freeport FC (DAZN 7); 13:00 Black Man Warriors vs. Downtown FC (DAZN 8); 13:30 Belgium U17 vs. Saudi Arabia U17 (DAZN 9); 15:00 Yeka vs. Melka Nono (DAZN 3); 15:00 Mexico U17 vs. Argentina U17 (DAZN 11); 15:30 Chile U17 vs. Morocco U17 (DAZN 2); 15:30 Spain U17 vs. Uzbekistan U17 (DAZN 4); 16:00 Bea Mountain FC vs. Wologisi FC (DAZN 1); 16:00 Watanga FC vs. NPA Anchors (DAZN 5); 16:30 Finland vs. Estonia (DAZN 6)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261202201500 +0000" stop="20261202223000 +0000" channel="CA| DAZN 10 HD">
@@ -6555,12 +6562,12 @@ Istodobno na DAZN-u (UTC): 18:00 Ravens @ Texans (DAZN 3); 18:00 Titans @ Jaguar
 Istodobno na DAZN-u (UTC): 18:00 RedZone - Week 12; 21:25 Seahawks @ 49ers (DAZN 12); 21:25 Commanders @ Cardinals (DAZN 13); 22:00 Tigers SC vs. East End United (DAZN 1); 22:00 Voorwaarts vs. Robinhood (DAZN 3); 22:30 Islanders FC vs. Virgin Gorda FC (DAZN 4); 22:30 Police FC vs. Monedderlust FC (DAZN 5); 22:30 Red Bull BC One World Final (DAZN 6); 22:30 Lipscomb @ Ohio State (DAZN 7); 23:10 Panama vs. Bahamas (DAZN 8); 00:00 Dakota vs. Bubali (DAZN 9); 00:00 Inter Nassau FC vs. Renegades FC (DAZN 10); 00:00 Dennery vs. Gros Islet; 00:10 Puerto Rico vs. Uruguay (DAZN 2); 00:30 Norfolk State @ Washington (DAZN 1); 01:20 Raiders @ Browns (DAZN 3); 01:20 Raiders @ Browns (in French) (DAZN 4)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20261130143000 +0000" stop="20261130164500 +0000" channel="CA| DAZN 11 HD">
-    <title lang="en">FIFA U-17 World Cup™: Republic of Ireland U17 vs. Côte d'Ivoire U17</title>
-    <desc lang="en">Watch Soccer action as Ivory Coast U17 takes on Republic of Ireland U17
+  <programme start="20261130150000 +0000" stop="20261130171500 +0000" channel="CA| DAZN 11 HD">
+    <title lang="en">FIFA U-17 World Cup™: Mexico U17 vs. Argentina U17</title>
+    <desc lang="en">Watch Soccer action as Argentina U17 takes on Mexico U17
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:30 Croatia U17 vs. Uruguay U17 (DAZN 2); 12:30 Bishoftu vs. Dessie (DAZN 3); 12:30 Italy U17 vs. Tajikistan U17 (DAZN 4); 13:00 Brazil U17 vs. Mozambique U17 (DAZN 1); 13:00 Discoveries FC vs. Paynesville FC (DAZN 5); 13:00 Burayu vs. Menge (DAZN 6); 13:00 Gardnersville FC vs. Freeport FC (DAZN 7); 13:00 Black Man Warriors vs. Downtown FC (DAZN 8); 13:30 Belgium U17 vs. Saudi Arabia U17 (DAZN 9); 14:30 Port-Louis vs. Grande Rivière (DAZN 10); 15:00 Yeka vs. Melka Nono (DAZN 2); 15:00 Mexico U17 vs. Argentina U17 (DAZN 3); 15:30 Chile U17 vs. Morocco U17 (DAZN 1); 15:30 Spain U17 vs. Uzbekistan U17 (DAZN 4); 16:00 Bea Mountain FC vs. Wologisi FC (DAZN 5); 16:00 Watanga FC vs. NPA Anchors (DAZN 6); 16:30 Finland vs. Estonia (DAZN 7)</desc>
+Istodobno na DAZN-u (UTC): 12:30 Croatia U17 vs. Uruguay U17 (DAZN 2); 12:30 Italy U17 vs. Tajikistan U17 (DAZN 4); 13:00 Brazil U17 vs. Mozambique U17 (DAZN 1); 13:00 Discoveries FC vs. Paynesville FC (DAZN 5); 13:00 Burayu vs. Menge (DAZN 6); 13:00 Gardnersville FC vs. Freeport FC (DAZN 7); 13:00 Black Man Warriors vs. Downtown FC (DAZN 8); 13:30 Belgium U17 vs. Saudi Arabia U17 (DAZN 9); 14:30 Port-Louis vs. Grande Rivière (DAZN 10); 15:00 Yeka vs. Melka Nono (DAZN 3); 15:30 Chile U17 vs. Morocco U17 (DAZN 2); 15:30 Spain U17 vs. Uzbekistan U17 (DAZN 4); 16:00 Bea Mountain FC vs. Wologisi FC (DAZN 1); 16:00 Watanga FC vs. NPA Anchors (DAZN 5); 16:30 Finland vs. Estonia (DAZN 6); 17:00 Hungary vs. Slovenia (DAZN 7)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261202201500 +0000" stop="20261202223000 +0000" channel="CA| DAZN 11 HD">
@@ -6642,14 +6649,6 @@ Istodobno na DAZN-u (UTC): 18:00 Ravens @ Texans (DAZN 3); 18:00 RedZone - Week 
 
 Istodobno na DAZN-u (UTC): 19:30 Hull vs. Nottingham Forest (DAZN 2); 19:30 Chelsea vs. Crystal Palace (DAZN 3); 19:30 Liverpool vs. Sunderland (DAZN 4); 19:30 Man City vs. Leeds (DAZN 5); 19:30 London Lions vs. Caledonia Gladiators (DAZN 6); 19:45 Frankfurt vs. Dortmund (DAZN 1); 19:45 Bochum vs. Augsburg (DAZN 7); 19:50 Chemal FC vs. Kaedi FC (DAZN 8); 20:00 Como vs. Cremonese (DAZN 9); 20:15 Bournemouth vs. Brighton (DAZN 10); 20:15 Brentford vs. Arsenal (DAZN 11); 20:15 Newcastle vs. Man United (DAZN 12); 20:15 Tre Fiori vs. Libertas</desc>
     <category lang="en">Soccer</category>
-  </programme>
-  <programme start="20261129210000 +0000" stop="20261130010000 +0000" channel="CA| SPORTSNET WORLD EXTRA 1">
-    <title lang="en">Sportsnet World Plus-More Live Coverage</title>
-    <desc lang="en">Sportsnet World Plus carries live Sportsnet World games only and will be dark outside scheduled games. Broadcast schedules are managed by Rogers Sportsnet and subject to change without notice.</desc>
-  </programme>
-  <programme start="20261130010000 +0000" stop="20261130050000 +0000" channel="CA| SPORTSNET WORLD EXTRA 1">
-    <title lang="en">Sportsnet World Plus-More Live Coverage</title>
-    <desc lang="en">Sportsnet World Plus carries live Sportsnet World games only and will be dark outside scheduled games. Broadcast schedules are managed by Rogers Sportsnet and subject to change without notice.</desc>
   </programme>
   <programme start="20261130050000 +0000" stop="20261130090000 +0000" channel="CA| SPORTSNET WORLD EXTRA 1">
     <title lang="en">Sportsnet World Plus-More Live Coverage</title>
@@ -6763,7 +6762,11 @@ Istodobno na DAZN-u (UTC): 19:30 Hull vs. Nottingham Forest (DAZN 2); 19:30 Chel
     <title lang="en">Sportsnet World Plus-More Live Coverage</title>
     <desc lang="en">Sportsnet World Plus carries live Sportsnet World games only and will be dark outside scheduled games. Broadcast schedules are managed by Rogers Sportsnet and subject to change without notice.</desc>
   </programme>
-  <programme start="20261129230000 +0000" stop="20261130030000 +0000" channel="CA| SPORTSNET WORLD EXTRA 2">
+  <programme start="20261204010000 +0000" stop="20261204050000 +0000" channel="CA| SPORTSNET WORLD EXTRA 1">
+    <title lang="en">Sportsnet World Plus-More Live Coverage</title>
+    <desc lang="en">Sportsnet World Plus carries live Sportsnet World games only and will be dark outside scheduled games. Broadcast schedules are managed by Rogers Sportsnet and subject to change without notice.</desc>
+  </programme>
+  <programme start="20261204050000 +0000" stop="20261204080000 +0000" channel="CA| SPORTSNET WORLD EXTRA 1">
     <title lang="en">Sportsnet World Plus-More Live Coverage</title>
     <desc lang="en">Sportsnet World Plus carries live Sportsnet World games only and will be dark outside scheduled games. Broadcast schedules are managed by Rogers Sportsnet and subject to change without notice.</desc>
   </programme>
@@ -6863,7 +6866,7 @@ Istodobno na DAZN-u (UTC): 19:30 Hull vs. Nottingham Forest (DAZN 2); 19:30 Chel
     <title lang="en">Sportsnet World Plus-More Live Coverage</title>
     <desc lang="en">Sportsnet World Plus carries live Sportsnet World games only and will be dark outside scheduled games. Broadcast schedules are managed by Rogers Sportsnet and subject to change without notice.</desc>
   </programme>
-  <programme start="20261129230000 +0000" stop="20261130030000 +0000" channel="CA| SPORTSNET WORLD EXTRA 3">
+  <programme start="20261204030000 +0000" stop="20261204070000 +0000" channel="CA| SPORTSNET WORLD EXTRA 2">
     <title lang="en">Sportsnet World Plus-More Live Coverage</title>
     <desc lang="en">Sportsnet World Plus carries live Sportsnet World games only and will be dark outside scheduled games. Broadcast schedules are managed by Rogers Sportsnet and subject to change without notice.</desc>
   </programme>
@@ -6963,7 +6966,7 @@ Istodobno na DAZN-u (UTC): 19:30 Hull vs. Nottingham Forest (DAZN 2); 19:30 Chel
     <title lang="en">Sportsnet World Plus-More Live Coverage</title>
     <desc lang="en">Sportsnet World Plus carries live Sportsnet World games only and will be dark outside scheduled games. Broadcast schedules are managed by Rogers Sportsnet and subject to change without notice.</desc>
   </programme>
-  <programme start="20261129230000 +0000" stop="20261130030000 +0000" channel="CA| SPORTSNET WORLD EXTRA 4">
+  <programme start="20261204030000 +0000" stop="20261204070000 +0000" channel="CA| SPORTSNET WORLD EXTRA 3">
     <title lang="en">Sportsnet World Plus-More Live Coverage</title>
     <desc lang="en">Sportsnet World Plus carries live Sportsnet World games only and will be dark outside scheduled games. Broadcast schedules are managed by Rogers Sportsnet and subject to change without notice.</desc>
   </programme>
@@ -7060,6 +7063,10 @@ Istodobno na DAZN-u (UTC): 19:30 Hull vs. Nottingham Forest (DAZN 2); 19:30 Chel
     <desc lang="en">Sportsnet World Plus carries live Sportsnet World games only and will be dark outside scheduled games. Broadcast schedules are managed by Rogers Sportsnet and subject to change without notice.</desc>
   </programme>
   <programme start="20261203230000 +0000" stop="20261204030000 +0000" channel="CA| SPORTSNET WORLD EXTRA 4">
+    <title lang="en">Sportsnet World Plus-More Live Coverage</title>
+    <desc lang="en">Sportsnet World Plus carries live Sportsnet World games only and will be dark outside scheduled games. Broadcast schedules are managed by Rogers Sportsnet and subject to change without notice.</desc>
+  </programme>
+  <programme start="20261204030000 +0000" stop="20261204070000 +0000" channel="CA| SPORTSNET WORLD EXTRA 4">
     <title lang="en">Sportsnet World Plus-More Live Coverage</title>
     <desc lang="en">Sportsnet World Plus carries live Sportsnet World games only and will be dark outside scheduled games. Broadcast schedules are managed by Rogers Sportsnet and subject to change without notice.</desc>
   </programme>
