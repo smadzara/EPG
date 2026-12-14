@@ -5727,15 +5727,14 @@ Istodobno na DAZN-u (UTC): 18:00 RedZone - Week 14; 21:25 Giants @ Seahawks (DAZ
 Istodobno na DAZN-u (UTC): 01:20 Bills @ Packers (DAZN 4); 01:20 Bills @ Packers (in French) (DAZN 5)</desc>
     <category lang="en">Football</category>
   </programme>
-  <programme start="20261214080000 +0000" stop="20261214104500 +0000" channel="CA| DAZN 1 HD">
+  <programme start="20261214080000 +0000" stop="20261214114500 +0000" channel="CA| DAZN 1 HD">
     <title lang="en">AFLW Draft 2027</title>
     <desc lang="en">Coverage of the AFLW Draft 2027.</desc>
     <category lang="en">Australian Rules</category>
   </programme>
-  <programme start="20261214121500 +0000" stop="20261214143000 +0000" channel="CA| DAZN 1 HD">
+  <programme start="20261214121500 +0000" stop="20261214144500 +0000" channel="CA| DAZN 1 HD">
     <title lang="en">Premier League - Lebanon: Al Ansar FC vs. Al Mabarrah SC</title>
     <desc lang="en">Watch Soccer action as Al Mabarra FC takes on Al Ansar
-(Kraj procijenjen.)
 
 Istodobno na DAZN-u (UTC): 12:15 Tripoli SC vs. Nejmeh SC (DAZN 2)</desc>
     <category lang="en">Soccer</category>
@@ -5745,7 +5744,7 @@ Istodobno na DAZN-u (UTC): 12:15 Tripoli SC vs. Nejmeh SC (DAZN 2)</desc>
     <desc lang="en">Watch Soccer action as FUS Rabat takes on Union Touarga Sportiff
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 15:30 HYPE Dubai: Tsarukyan vs. Bykov (DAZN 2); 16:00 Gardnersville FC vs. Black Man Warriors (DAZN 3); 17:00 ASC Gendrim vs. ASC Police (DAZN 4); 17:00 Leverkusen vs. Köln (DAZN 5)</desc>
+Istodobno na DAZN-u (UTC): 16:00 Gardnersville FC vs. Black Man Warriors (DAZN 2); 17:00 ASC Gendrim vs. ASC Police (DAZN 3); 17:00 Leverkusen vs. Köln (DAZN 4)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261214173000 +0000" stop="20261214194500 +0000" channel="CA| DAZN 1 HD">
@@ -5753,7 +5752,7 @@ Istodobno na DAZN-u (UTC): 15:30 HYPE Dubai: Tsarukyan vs. Bykov (DAZN 2); 16:00
     <desc lang="en">Atalanta lines up against Genoa in Serie A 26/27 action as two sides chase valuable points. The home squad looks to control the game while the visitors aim to stay competitive. Can either team seize the moment and claim victory? Tune in to witness every moment of this compelling matchup!
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 15:30 HYPE Dubai: Tsarukyan vs. Bykov (DAZN 2); 16:00 Gardnersville FC vs. Black Man Warriors (DAZN 3); 17:00 ASC Gendrim vs. ASC Police (DAZN 4); 17:00 Leverkusen vs. Köln (DAZN 5)</desc>
+Istodobno na DAZN-u (UTC): 16:00 Gardnersville FC vs. Black Man Warriors (DAZN 2); 17:00 ASC Gendrim vs. ASC Police (DAZN 3); 17:00 Leverkusen vs. Köln (DAZN 4)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261214194500 +0000" stop="20261214220000 +0000" channel="CA| DAZN 1 HD">
@@ -5850,21 +5849,21 @@ Istodobno na DAZN-u (UTC): 01:00 Morgan State @ Maryland (DAZN 2)</desc>
 (Kraj procijenjen.)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261216191500 +0000" channel="CA| DAZN 1 HD">
-    <title lang="en">Basketball Champions League: Falco-Vulcano Szombathely vs. Windrose Giants Antwerp</title>
-    <desc lang="en">Watch Basketball action as Szombathely takes on Antwerp Giants
+  <programme start="20261216161500 +0000" stop="20261216183000 +0000" channel="CA| DAZN 1 HD">
+    <title lang="en">Premier League - Sierra Leone: FC Kallon vs. Star Sport Academy</title>
+    <desc lang="en">Watch Soccer action as Star Sport Academy takes on Kallon
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 17:00 BK KVIS Pardubice vs. BC Juventus Utena (DAZN 2); 17:00 Nouakchott Académie vs. Nouakchott Kings (DAZN 3); 19:00 Telekom Baskets Bonn vs. Asisa Joventut (DAZN 4)</desc>
-    <category lang="en">Basketball</category>
-  </programme>
-  <programme start="20261216193000 +0000" stop="20261216214500 +0000" channel="CA| DAZN 1 HD">
-    <title lang="en">Carabao Cup: Crystal Palace vs. Sunderland</title>
-    <desc lang="en">Watch Soccer action as Sunderland takes on Crystal Palace
-(Kraj procijenjen.)
-
-Istodobno na DAZN-u (UTC): 19:00 Telekom Baskets Bonn vs. Asisa Joventut (DAZN 4); 19:30 FC Porto vs. Bnei Penlink Herzliya (DAZN 2); 19:50 Chemal FC vs. FC Tevragh-Zeina (DAZN 3); 20:00 Liverpool vs. Bournemouth (DAZN 5); 20:00 Napoli vs. Fiorentina (DAZN 6)</desc>
+Istodobno na DAZN-u (UTC): 17:00 Falco-Vulcano Szombathely vs. Windrose Giants Antwerp (DAZN 2); 17:00 BK KVIS Pardubice vs. BC Juventus Utena (DAZN 3); 17:00 Nouakchott Académie vs. Nouakchott Kings (DAZN 4)</desc>
     <category lang="en">Soccer</category>
+  </programme>
+  <programme start="20261216190000 +0000" stop="20261216211500 +0000" channel="CA| DAZN 1 HD">
+    <title lang="en">Basketball Champions League: Telekom Baskets Bonn vs. Asisa Joventut</title>
+    <desc lang="en">Watch Basketball action as Joventut takes on Bonn
+(Kraj procijenjen.)
+
+Istodobno na DAZN-u (UTC): 17:00 Falco-Vulcano Szombathely vs. Windrose Giants Antwerp (DAZN 2); 17:00 BK KVIS Pardubice vs. BC Juventus Utena (DAZN 3); 17:00 Nouakchott Académie vs. Nouakchott Kings (DAZN 4); 19:30 Crystal Palace vs. Sunderland (DAZN 2); 19:30 FC Porto vs. Bnei Penlink Herzliya (DAZN 3); 19:50 Chemal FC vs. FC Tevragh-Zeina (DAZN 4); 20:00 Liverpool vs. Bournemouth (DAZN 5); 20:00 Napoli vs. Fiorentina (DAZN 6)</desc>
+    <category lang="en">Basketball</category>
   </programme>
   <programme start="20261216230000 +0000" stop="20261217000000 +0000" channel="CA| DAZN 1 HD">
     <title lang="en">DeMoor v Arlovski: DeMoor vs. Arlovski: Press Conference</title>
@@ -5901,7 +5900,7 @@ Istodobno na DAZN-u (UTC): 07:00 Comoros U14 vs. Madagascar U14 (DAZN 2); 07:00 
     <desc lang="en">Watch Soccer action as NPA Anchors takes on Discoveries
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 11:00 Comoros U14 vs. Mauritius U14 (DAZN 2); 11:00 Seychelles U14 vs. Madagascar U14 (DAZN 4); 13:00 Comoros U14 vs. Mayotte U14 (DAZN 3); 13:00 Mauritius U14 vs. Madagascar U14 (DAZN 5)</desc>
+Istodobno na DAZN-u (UTC): 11:00 Comoros U14 vs. Mauritius U14 (DAZN 2); 11:00 Seychelles U14 vs. Madagascar U14 (DAZN 4); 13:00 Kitwe United vs. Lumwana Radiants (DAZN 3); 13:00 Comoros U14 vs. Mayotte U14 (DAZN 5); 13:00 Mauritius U14 vs. Madagascar U14 (DAZN 6)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261217160000 +0000" stop="20261217181500 +0000" channel="CA| DAZN 1 HD">
@@ -5912,13 +5911,21 @@ Istodobno na DAZN-u (UTC): 11:00 Comoros U14 vs. Mauritius U14 (DAZN 2); 11:00 S
 Istodobno na DAZN-u (UTC): 16:00 Black Man Warriors vs. Watanga (DAZN 2)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20261217200000 +0000" stop="20261217221500 +0000" channel="CA| DAZN 1 HD">
-    <title lang="en">UEFA Conference League: Panathinaikos vs. Brighton</title>
-    <desc lang="en">Watch Soccer action as Panathinaikos takes on Brighton &amp; Hove Albion
+  <programme start="20261217190000 +0000" stop="20261217220000 +0000" channel="CA| DAZN 1 HD">
+    <title lang="en">Inside The Ring - Dec 17</title>
+    <desc lang="en">Join the Inside The Ring team every week for  the latest news, exclusive interviews and in-depth reaction to recent results.
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 20:00 Ajax vs. Getafe (DAZN 2); 20:00 Fleetwood vs. Everton (DAZN 3); 20:00 Atalanta vs. Mjällby (DAZN 4); 20:00 Kauno Žalgiris vs. Freiburg (DAZN 5); 20:00 Monaco vs. Lincoln Red Imps (DAZN 6); 20:00 Red Star Belgrade vs. Trabzonspor (DAZN 7); 20:00 Crewe vs. Salford (DAZN 8); 22:00 Haney vs. Paro: Press Conference (DAZN 9)</desc>
-    <category lang="en">Soccer</category>
+Istodobno na DAZN-u (UTC): 20:00 Panathinaikos vs. Brighton (DAZN 2); 20:00 Ajax vs. Getafe (DAZN 3); 20:00 Fleetwood vs. Everton (DAZN 4); 20:00 Atalanta vs. Mjällby (DAZN 5); 20:00 Kauno Žalgiris vs. Freiburg (DAZN 6); 20:00 Monaco vs. Lincoln Red Imps (DAZN 7); 20:00 Red Star Belgrade vs. Trabzonspor (DAZN 8); 20:00 Crewe vs. Salford (DAZN 9)</desc>
+    <category lang="en">Boxing</category>
+  </programme>
+  <programme start="20261217220000 +0000" stop="20261217230000 +0000" channel="CA| DAZN 1 HD">
+    <title lang="en">Top Rank: Haney vs. Paro: Press Conference</title>
+    <desc lang="en">Devin Haney and Liam Paro face the media ahead of their huge title fight at Chase Center, in San Francisco, California
+(Kraj procijenjen.)
+
+Istodobno na DAZN-u (UTC): 20:00 Panathinaikos vs. Brighton (DAZN 2); 20:00 Ajax vs. Getafe (DAZN 3); 20:00 Fleetwood vs. Everton (DAZN 4); 20:00 Atalanta vs. Mjällby (DAZN 5); 20:00 Kauno Žalgiris vs. Freiburg (DAZN 6); 20:00 Monaco vs. Lincoln Red Imps (DAZN 7); 20:00 Red Star Belgrade vs. Trabzonspor (DAZN 8); 20:00 Crewe vs. Salford (DAZN 9)</desc>
+    <category lang="en">Boxing</category>
   </programme>
   <programme start="20261217230000 +0000" stop="20261218000000 +0000" channel="CA| DAZN 1 HD">
     <title lang="en">DeMoor v Arlovski: DeMoor vs. Arlovski: Weigh-In</title>
@@ -5992,21 +5999,20 @@ Istodobno na DAZN-u (UTC): 18:00 RedZone - Week 14; 19:00 MLTT - Week 8: Chicago
 Istodobno na DAZN-u (UTC): 18:00 RedZone - Week 14; 21:05 Chargers @ Raiders (DAZN 6); 21:25 Rams @ 49ers (DAZN 1); 21:25 Giants @ Seahawks (DAZN 4); 22:00 Central FC vs. Morvant Caledonia United (DAZN 3); 22:00 Voorwaarts vs. Broki (DAZN 5); 22:30 MLTT - Week 8: Bay Area Blasters vs. Los Angeles Spinners (DAZN 7); 22:30 One Love FC vs. Panthers FC (DAZN 8); 23:00 Western Illinois @ Iowa (DAZN 9); 23:45 Atletiko Saliña vs. Centro Dominguito (DAZN 10); 00:00 Inter Nassau FC vs. Baha Juniors FC (DAZN 11); 00:00 Point Fortin Civic vs. Defence Force FC (DAZN 12); 00:00 Final | Canaries vs. Gros Islet (DAZN 13); 00:30 Old Madrid FC vs. VG United FC (DAZN 1); 01:00 UCLA @ Washington (DAZN 3); 01:20 Bills @ Packers (DAZN 4); 01:20 Bills @ Packers (in French) (DAZN 5)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20261214121500 +0000" stop="20261214143000 +0000" channel="CA| DAZN 2 HD">
+  <programme start="20261214121500 +0000" stop="20261214144500 +0000" channel="CA| DAZN 2 HD">
     <title lang="en">Premier League - Lebanon: Tripoli SC vs. Nejmeh SC</title>
     <desc lang="en">Watch Soccer action as Nejmeh SC takes on Tripoli SC
-(Kraj procijenjen.)
 
 Istodobno na DAZN-u (UTC): 12:15 Al Ansar FC vs. Al Mabarrah SC (DAZN 1)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20261214153000 +0000" stop="20261214183000 +0000" channel="CA| DAZN 2 HD">
-    <title lang="en">HYPE Fighting Championship: HYPE Dubai: Tsarukyan vs. Bykov</title>
-    <desc lang="en">Watch HYPE on DAZN, as Dubai/Chile hosts a thrilling evening of MMA action.
+  <programme start="20261214160000 +0000" stop="20261214181500 +0000" channel="CA| DAZN 2 HD">
+    <title lang="en">LFA First Division - Liberia: Gardnersville FC vs. Black Man Warriors</title>
+    <desc lang="en">Watch Soccer action as Gardnersville FC takes on Black Man Warrior
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 15:00 Fath US vs. US Touarga (DAZN 1); 16:00 Gardnersville FC vs. Black Man Warriors (DAZN 3); 17:00 ASC Gendrim vs. ASC Police (DAZN 4); 17:00 Leverkusen vs. Köln (DAZN 5); 17:30 Atalanta vs. Genoa (DAZN 1)</desc>
-    <category lang="en">MMA</category>
+Istodobno na DAZN-u (UTC): 15:00 Fath US vs. US Touarga (DAZN 1); 17:00 ASC Gendrim vs. ASC Police (DAZN 3); 17:00 Leverkusen vs. Köln (DAZN 4); 17:30 Atalanta vs. Genoa (DAZN 1)</desc>
+    <category lang="en">Soccer</category>
   </programme>
   <programme start="20261214195000 +0000" stop="20261214220500 +0000" channel="CA| DAZN 2 HD">
     <title lang="en">Premier League - Mauritania: AS Douanes vs. AS Pompier</title>
@@ -6074,20 +6080,20 @@ Istodobno na DAZN-u (UTC): 23:00 Stony Brook @ Ohio State (DAZN 1)</desc>
     <category lang="en">Basketball</category>
   </programme>
   <programme start="20261216170000 +0000" stop="20261216191500 +0000" channel="CA| DAZN 2 HD">
-    <title lang="en">Basketball Champions League: BK KVIS Pardubice vs. BC Juventus Utena</title>
-    <desc lang="en">Watch Basketball action as BK Pardubice takes on Juventus
+    <title lang="en">Basketball Champions League: Falco-Vulcano Szombathely vs. Windrose Giants Antwerp</title>
+    <desc lang="en">Watch Basketball action as Szombathely takes on Antwerp Giants
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 17:00 Falco-Vulcano Szombathely vs. Windrose Giants Antwerp (DAZN 1); 17:00 Nouakchott Académie vs. Nouakchott Kings (DAZN 3); 19:00 Telekom Baskets Bonn vs. Asisa Joventut (DAZN 4)</desc>
+Istodobno na DAZN-u (UTC): 16:15 FC Kallon vs. Star Sport Academy (DAZN 1); 17:00 BK KVIS Pardubice vs. BC Juventus Utena (DAZN 3); 17:00 Nouakchott Académie vs. Nouakchott Kings (DAZN 4); 19:00 Telekom Baskets Bonn vs. Asisa Joventut (DAZN 1)</desc>
     <category lang="en">Basketball</category>
   </programme>
   <programme start="20261216193000 +0000" stop="20261216214500 +0000" channel="CA| DAZN 2 HD">
-    <title lang="en">Basketball Champions League: FC Porto vs. Bnei Penlink Herzliya</title>
-    <desc lang="en">Watch Basketball action as Porto takes on Bnei Herzliya
+    <title lang="en">Carabao Cup: Crystal Palace vs. Sunderland</title>
+    <desc lang="en">Watch Soccer action as Sunderland takes on Crystal Palace
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 19:00 Telekom Baskets Bonn vs. Asisa Joventut (DAZN 4); 19:30 Crystal Palace vs. Sunderland (DAZN 1); 19:50 Chemal FC vs. FC Tevragh-Zeina (DAZN 3); 20:00 Liverpool vs. Bournemouth (DAZN 5); 20:00 Napoli vs. Fiorentina (DAZN 6)</desc>
-    <category lang="en">Basketball</category>
+Istodobno na DAZN-u (UTC): 19:00 Telekom Baskets Bonn vs. Asisa Joventut (DAZN 1); 19:30 FC Porto vs. Bnei Penlink Herzliya (DAZN 3); 19:50 Chemal FC vs. FC Tevragh-Zeina (DAZN 4); 20:00 Liverpool vs. Bournemouth (DAZN 5); 20:00 Napoli vs. Fiorentina (DAZN 6)</desc>
+    <category lang="en">Soccer</category>
   </programme>
   <programme start="20261217033000 +0000" stop="20261217054500 +0000" channel="CA| DAZN 2 HD">
     <title lang="en">NCAA Men's Basketball: Southern @ Oregon</title>
@@ -6110,7 +6116,7 @@ Istodobno na DAZN-u (UTC): 05:00 Seychelles U14 vs. Comoros U14 (DAZN 1); 05:00 
     <desc lang="en">Watch Soccer action as Comoros U14 takes on Mauritius U14
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 09:00 Seychelles U14 vs. Mauritius U14 (DAZN 1); 09:00 Mayotte U14 vs. Madagascar U14 (DAZN 3); 11:00 Seychelles U14 vs. Madagascar U14 (DAZN 4); 13:00 NPA Anchors FC vs. Discoveries FC (DAZN 1); 13:00 Comoros U14 vs. Mayotte U14 (DAZN 3); 13:00 Mauritius U14 vs. Madagascar U14 (DAZN 5)</desc>
+Istodobno na DAZN-u (UTC): 09:00 Seychelles U14 vs. Mauritius U14 (DAZN 1); 09:00 Mayotte U14 vs. Madagascar U14 (DAZN 3); 11:00 Seychelles U14 vs. Madagascar U14 (DAZN 4); 13:00 NPA Anchors FC vs. Discoveries FC (DAZN 1); 13:00 Kitwe United vs. Lumwana Radiants (DAZN 3); 13:00 Comoros U14 vs. Mayotte U14 (DAZN 5); 13:00 Mauritius U14 vs. Madagascar U14 (DAZN 6)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261217160000 +0000" stop="20261217181500 +0000" channel="CA| DAZN 2 HD">
@@ -6122,11 +6128,11 @@ Istodobno na DAZN-u (UTC): 16:00 Wologisi vs. Paynesville FC (DAZN 1)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261217200000 +0000" stop="20261217221500 +0000" channel="CA| DAZN 2 HD">
-    <title lang="en">UEFA Conference League: Ajax vs. Getafe</title>
-    <desc lang="en">Watch Soccer action as Getafe takes on Ajax
+    <title lang="en">UEFA Conference League: Panathinaikos vs. Brighton</title>
+    <desc lang="en">Watch Soccer action as Panathinaikos takes on Brighton &amp; Hove Albion
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 20:00 Panathinaikos vs. Brighton (DAZN 1); 20:00 Fleetwood vs. Everton (DAZN 3); 20:00 Atalanta vs. Mjällby (DAZN 4); 20:00 Kauno Žalgiris vs. Freiburg (DAZN 5); 20:00 Monaco vs. Lincoln Red Imps (DAZN 6); 20:00 Red Star Belgrade vs. Trabzonspor (DAZN 7); 20:00 Crewe vs. Salford (DAZN 8); 22:00 Haney vs. Paro: Press Conference (DAZN 9)</desc>
+Istodobno na DAZN-u (UTC): 19:00 Inside The Ring - Dec 17 (DAZN 1); 20:00 Ajax vs. Getafe (DAZN 3); 20:00 Fleetwood vs. Everton (DAZN 4); 20:00 Atalanta vs. Mjällby (DAZN 5); 20:00 Kauno Žalgiris vs. Freiburg (DAZN 6); 20:00 Monaco vs. Lincoln Red Imps (DAZN 7); 20:00 Red Star Belgrade vs. Trabzonspor (DAZN 8); 20:00 Crewe vs. Salford (DAZN 9); 22:00 Haney vs. Paro: Press Conference (DAZN 1)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261217233000 +0000" stop="20261218014500 +0000" channel="CA| DAZN 2 HD">
@@ -6200,12 +6206,12 @@ Istodobno na DAZN-u (UTC): 18:00 RedZone - Week 14; 20:00 Real Madrid vs. Osasun
 Istodobno na DAZN-u (UTC): 22:30 MLTT - Week 8: Bay Area Blasters vs. Los Angeles Spinners (DAZN 7); 23:00 Western Illinois @ Iowa (DAZN 9); 23:45 Atletiko Saliña vs. Centro Dominguito (DAZN 10); 00:00 Britannia vs. Dakota (DAZN 2); 00:00 Inter Nassau FC vs. Baha Juniors FC (DAZN 11); 00:00 Point Fortin Civic vs. Defence Force FC (DAZN 12); 00:00 Final | Canaries vs. Gros Islet (DAZN 13); 00:30 Old Madrid FC vs. VG United FC (DAZN 1); 01:20 Bills @ Packers (DAZN 4); 01:20 Bills @ Packers (in French) (DAZN 5)</desc>
     <category lang="en">Basketball</category>
   </programme>
-  <programme start="20261214160000 +0000" stop="20261214181500 +0000" channel="CA| DAZN 3 HD">
-    <title lang="en">LFA First Division - Liberia: Gardnersville FC vs. Black Man Warriors</title>
-    <desc lang="en">Watch Soccer action as Gardnersville FC takes on Black Man Warrior
+  <programme start="20261214170000 +0000" stop="20261214191500 +0000" channel="CA| DAZN 3 HD">
+    <title lang="en">Premier League - Mauritania: ASC Gendrim vs. ASC Police</title>
+    <desc lang="en">Watch Soccer action as Gendrim takes on Police
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 15:00 Fath US vs. US Touarga (DAZN 1); 15:30 HYPE Dubai: Tsarukyan vs. Bykov (DAZN 2); 17:00 ASC Gendrim vs. ASC Police (DAZN 4); 17:00 Leverkusen vs. Köln (DAZN 5); 17:30 Atalanta vs. Genoa (DAZN 1)</desc>
+Istodobno na DAZN-u (UTC): 15:00 Fath US vs. US Touarga (DAZN 1); 16:00 Gardnersville FC vs. Black Man Warriors (DAZN 2); 17:00 Leverkusen vs. Köln (DAZN 4); 17:30 Atalanta vs. Genoa (DAZN 1)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261214200000 +0000" stop="20261214221500 +0000" channel="CA| DAZN 3 HD">
@@ -6257,20 +6263,20 @@ Istodobno na DAZN-u (UTC): 17:30 Salon Vilpas vs. AEK BC (DAZN 1); 19:00 Legia W
     <category lang="en">Basketball</category>
   </programme>
   <programme start="20261216170000 +0000" stop="20261216191500 +0000" channel="CA| DAZN 3 HD">
-    <title lang="en">Premier League - Mauritania: Nouakchott Académie vs. Nouakchott Kings</title>
-    <desc lang="en">Watch Soccer action as Nouakchott King's takes on Nouakchott Academy
+    <title lang="en">Basketball Champions League: BK KVIS Pardubice vs. BC Juventus Utena</title>
+    <desc lang="en">Watch Basketball action as BK Pardubice takes on Juventus
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 17:00 Falco-Vulcano Szombathely vs. Windrose Giants Antwerp (DAZN 1); 17:00 BK KVIS Pardubice vs. BC Juventus Utena (DAZN 2); 19:00 Telekom Baskets Bonn vs. Asisa Joventut (DAZN 4)</desc>
-    <category lang="en">Soccer</category>
+Istodobno na DAZN-u (UTC): 16:15 FC Kallon vs. Star Sport Academy (DAZN 1); 17:00 Falco-Vulcano Szombathely vs. Windrose Giants Antwerp (DAZN 2); 17:00 Nouakchott Académie vs. Nouakchott Kings (DAZN 4); 19:00 Telekom Baskets Bonn vs. Asisa Joventut (DAZN 1)</desc>
+    <category lang="en">Basketball</category>
   </programme>
-  <programme start="20261216195000 +0000" stop="20261216220500 +0000" channel="CA| DAZN 3 HD">
-    <title lang="en">Premier League - Mauritania: Chemal FC vs. FC Tevragh-Zeina</title>
-    <desc lang="en">Watch Soccer action as Chemal takes on Tevragh-Zeïne
+  <programme start="20261216193000 +0000" stop="20261216214500 +0000" channel="CA| DAZN 3 HD">
+    <title lang="en">Basketball Champions League: FC Porto vs. Bnei Penlink Herzliya</title>
+    <desc lang="en">Watch Basketball action as Porto takes on Bnei Herzliya
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 19:00 Telekom Baskets Bonn vs. Asisa Joventut (DAZN 4); 19:30 Crystal Palace vs. Sunderland (DAZN 1); 19:30 FC Porto vs. Bnei Penlink Herzliya (DAZN 2); 20:00 Liverpool vs. Bournemouth (DAZN 5); 20:00 Napoli vs. Fiorentina (DAZN 6)</desc>
-    <category lang="en">Soccer</category>
+Istodobno na DAZN-u (UTC): 19:00 Telekom Baskets Bonn vs. Asisa Joventut (DAZN 1); 19:30 Crystal Palace vs. Sunderland (DAZN 2); 19:50 Chemal FC vs. FC Tevragh-Zeina (DAZN 4); 20:00 Liverpool vs. Bournemouth (DAZN 5); 20:00 Napoli vs. Fiorentina (DAZN 6)</desc>
+    <category lang="en">Basketball</category>
   </programme>
   <programme start="20261217050000 +0000" stop="20261217071500 +0000" channel="CA| DAZN 3 HD">
     <title lang="en">Island Festival U14: Mayotte U14 vs. Mauritius U14</title>
@@ -6289,19 +6295,19 @@ Istodobno na DAZN-u (UTC): 07:00 Comoros U14 vs. Madagascar U14 (DAZN 2); 07:00 
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261217130000 +0000" stop="20261217151500 +0000" channel="CA| DAZN 3 HD">
-    <title lang="en">Island Festival U14: Comoros U14 vs. Mayotte U14</title>
-    <desc lang="en">Watch Soccer action as Mayotte U14 takes on Comoros U14
+    <title lang="en">ZPL Men's National League - Zambia: Kitwe United vs. Lumwana Radiants</title>
+    <desc lang="en">Watch Soccer action as Kitwe United takes on Lumwana Radiants
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 11:00 Comoros U14 vs. Mauritius U14 (DAZN 2); 11:00 Seychelles U14 vs. Madagascar U14 (DAZN 4); 13:00 NPA Anchors FC vs. Discoveries FC (DAZN 1); 13:00 Mauritius U14 vs. Madagascar U14 (DAZN 5)</desc>
+Istodobno na DAZN-u (UTC): 11:00 Comoros U14 vs. Mauritius U14 (DAZN 2); 11:00 Seychelles U14 vs. Madagascar U14 (DAZN 4); 13:00 NPA Anchors FC vs. Discoveries FC (DAZN 1); 13:00 Comoros U14 vs. Mayotte U14 (DAZN 5); 13:00 Mauritius U14 vs. Madagascar U14 (DAZN 6)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261217200000 +0000" stop="20261217221500 +0000" channel="CA| DAZN 3 HD">
-    <title lang="en">Carabao Cup: Fleetwood vs. Everton</title>
-    <desc lang="en">Watch Soccer action as Everton takes on Fleetwood Town
+    <title lang="en">UEFA Conference League: Ajax vs. Getafe</title>
+    <desc lang="en">Watch Soccer action as Getafe takes on Ajax
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 20:00 Panathinaikos vs. Brighton (DAZN 1); 20:00 Ajax vs. Getafe (DAZN 2); 20:00 Atalanta vs. Mjällby (DAZN 4); 20:00 Kauno Žalgiris vs. Freiburg (DAZN 5); 20:00 Monaco vs. Lincoln Red Imps (DAZN 6); 20:00 Red Star Belgrade vs. Trabzonspor (DAZN 7); 20:00 Crewe vs. Salford (DAZN 8); 22:00 Haney vs. Paro: Press Conference (DAZN 9)</desc>
+Istodobno na DAZN-u (UTC): 19:00 Inside The Ring - Dec 17 (DAZN 1); 20:00 Panathinaikos vs. Brighton (DAZN 2); 20:00 Fleetwood vs. Everton (DAZN 4); 20:00 Atalanta vs. Mjällby (DAZN 5); 20:00 Kauno Žalgiris vs. Freiburg (DAZN 6); 20:00 Monaco vs. Lincoln Red Imps (DAZN 7); 20:00 Red Star Belgrade vs. Trabzonspor (DAZN 8); 20:00 Crewe vs. Salford (DAZN 9); 22:00 Haney vs. Paro: Press Conference (DAZN 1)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261213003000 +0000" stop="20261213030000 +0000" channel="CA| DAZN 4 HD">
@@ -6354,11 +6360,11 @@ Istodobno na DAZN-u (UTC): 22:30 MLTT - Week 8: Bay Area Blasters vs. Los Angele
     <category lang="en">Football</category>
   </programme>
   <programme start="20261214170000 +0000" stop="20261214191500 +0000" channel="CA| DAZN 4 HD">
-    <title lang="en">Premier League - Mauritania: ASC Gendrim vs. ASC Police</title>
-    <desc lang="en">Watch Soccer action as Gendrim takes on Police
+    <title lang="en">Frauen Bundesliga: Leverkusen vs. Köln</title>
+    <desc lang="en">Watch Soccer action as Bayer Leverkusen takes on Köln
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 15:00 Fath US vs. US Touarga (DAZN 1); 15:30 HYPE Dubai: Tsarukyan vs. Bykov (DAZN 2); 16:00 Gardnersville FC vs. Black Man Warriors (DAZN 3); 17:00 Leverkusen vs. Köln (DAZN 5); 17:30 Atalanta vs. Genoa (DAZN 1)</desc>
+Istodobno na DAZN-u (UTC): 15:00 Fath US vs. US Touarga (DAZN 1); 16:00 Gardnersville FC vs. Black Man Warriors (DAZN 2); 17:00 ASC Gendrim vs. ASC Police (DAZN 3); 17:30 Atalanta vs. Genoa (DAZN 1)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261215011500 +0000" stop="20261215044500 +0000" channel="CA| DAZN 4 HD">
@@ -6385,13 +6391,21 @@ Istodobno na DAZN-u (UTC): 10:45 Comoros U16 vs. Madagascar U16 (DAZN 1); 11:30 
 Istodobno na DAZN-u (UTC): 17:30 Salon Vilpas vs. AEK BC (DAZN 1); 19:00 Legia Warszawa vs. Cibona (DAZN 2); 19:00 Pallacanestro Reggiana vs. Unicaja (DAZN 3); 19:45 Barrow vs. Forest Green (DAZN 1); 19:45 Tre Fiori vs. Domagnano (DAZN 5); 20:00 Man City vs. Bradford (DAZN 6); 20:00 Bologna vs. Palermo (DAZN 7)</desc>
     <category lang="en">Basketball</category>
   </programme>
-  <programme start="20261216190000 +0000" stop="20261216211500 +0000" channel="CA| DAZN 4 HD">
-    <title lang="en">Basketball Champions League: Telekom Baskets Bonn vs. Asisa Joventut</title>
-    <desc lang="en">Watch Basketball action as Joventut takes on Bonn
+  <programme start="20261216170000 +0000" stop="20261216191500 +0000" channel="CA| DAZN 4 HD">
+    <title lang="en">Premier League - Mauritania: Nouakchott Académie vs. Nouakchott Kings</title>
+    <desc lang="en">Watch Soccer action as Nouakchott King's takes on Nouakchott Academy
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 17:00 Falco-Vulcano Szombathely vs. Windrose Giants Antwerp (DAZN 1); 17:00 BK KVIS Pardubice vs. BC Juventus Utena (DAZN 2); 17:00 Nouakchott Académie vs. Nouakchott Kings (DAZN 3); 19:30 Crystal Palace vs. Sunderland (DAZN 1); 19:30 FC Porto vs. Bnei Penlink Herzliya (DAZN 2); 19:50 Chemal FC vs. FC Tevragh-Zeina (DAZN 3); 20:00 Liverpool vs. Bournemouth (DAZN 5); 20:00 Napoli vs. Fiorentina (DAZN 6)</desc>
-    <category lang="en">Basketball</category>
+Istodobno na DAZN-u (UTC): 16:15 FC Kallon vs. Star Sport Academy (DAZN 1); 17:00 Falco-Vulcano Szombathely vs. Windrose Giants Antwerp (DAZN 2); 17:00 BK KVIS Pardubice vs. BC Juventus Utena (DAZN 3); 19:00 Telekom Baskets Bonn vs. Asisa Joventut (DAZN 1)</desc>
+    <category lang="en">Soccer</category>
+  </programme>
+  <programme start="20261216195000 +0000" stop="20261216220500 +0000" channel="CA| DAZN 4 HD">
+    <title lang="en">Premier League - Mauritania: Chemal FC vs. FC Tevragh-Zeina</title>
+    <desc lang="en">Watch Soccer action as Chemal takes on Tevragh-Zeïne
+(Kraj procijenjen.)
+
+Istodobno na DAZN-u (UTC): 19:00 Telekom Baskets Bonn vs. Asisa Joventut (DAZN 1); 19:30 Crystal Palace vs. Sunderland (DAZN 2); 19:30 FC Porto vs. Bnei Penlink Herzliya (DAZN 3); 20:00 Liverpool vs. Bournemouth (DAZN 5); 20:00 Napoli vs. Fiorentina (DAZN 6)</desc>
+    <category lang="en">Soccer</category>
   </programme>
   <programme start="20261217070000 +0000" stop="20261217091500 +0000" channel="CA| DAZN 4 HD">
     <title lang="en">Island Festival U14: Seychelles U14 vs. Mayotte U14</title>
@@ -6406,15 +6420,15 @@ Istodobno na DAZN-u (UTC): 05:00 Seychelles U14 vs. Comoros U14 (DAZN 1); 05:00 
     <desc lang="en">Watch Soccer action as Seychelles U14 takes on Madagascar U14
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 09:00 Seychelles U14 vs. Mauritius U14 (DAZN 1); 09:00 Mayotte U14 vs. Madagascar U14 (DAZN 3); 11:00 Comoros U14 vs. Mauritius U14 (DAZN 2); 13:00 NPA Anchors FC vs. Discoveries FC (DAZN 1); 13:00 Comoros U14 vs. Mayotte U14 (DAZN 3); 13:00 Mauritius U14 vs. Madagascar U14 (DAZN 5)</desc>
+Istodobno na DAZN-u (UTC): 09:00 Seychelles U14 vs. Mauritius U14 (DAZN 1); 09:00 Mayotte U14 vs. Madagascar U14 (DAZN 3); 11:00 Comoros U14 vs. Mauritius U14 (DAZN 2); 13:00 NPA Anchors FC vs. Discoveries FC (DAZN 1); 13:00 Kitwe United vs. Lumwana Radiants (DAZN 3); 13:00 Comoros U14 vs. Mayotte U14 (DAZN 5); 13:00 Mauritius U14 vs. Madagascar U14 (DAZN 6)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261217200000 +0000" stop="20261217221500 +0000" channel="CA| DAZN 4 HD">
-    <title lang="en">UEFA Conference League: Atalanta vs. Mjällby</title>
-    <desc lang="en">Watch Soccer action as Atalanta takes on Mjällby
+    <title lang="en">Carabao Cup: Fleetwood vs. Everton</title>
+    <desc lang="en">Watch Soccer action as Everton takes on Fleetwood Town
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 20:00 Panathinaikos vs. Brighton (DAZN 1); 20:00 Ajax vs. Getafe (DAZN 2); 20:00 Fleetwood vs. Everton (DAZN 3); 20:00 Kauno Žalgiris vs. Freiburg (DAZN 5); 20:00 Monaco vs. Lincoln Red Imps (DAZN 6); 20:00 Red Star Belgrade vs. Trabzonspor (DAZN 7); 20:00 Crewe vs. Salford (DAZN 8); 22:00 Haney vs. Paro: Press Conference (DAZN 9)</desc>
+Istodobno na DAZN-u (UTC): 19:00 Inside The Ring - Dec 17 (DAZN 1); 20:00 Panathinaikos vs. Brighton (DAZN 2); 20:00 Ajax vs. Getafe (DAZN 3); 20:00 Atalanta vs. Mjällby (DAZN 5); 20:00 Kauno Žalgiris vs. Freiburg (DAZN 6); 20:00 Monaco vs. Lincoln Red Imps (DAZN 7); 20:00 Red Star Belgrade vs. Trabzonspor (DAZN 8); 20:00 Crewe vs. Salford (DAZN 9); 22:00 Haney vs. Paro: Press Conference (DAZN 1)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261213010000 +0000" stop="20261213040000 +0000" channel="CA| DAZN 5 HD">
@@ -6466,14 +6480,6 @@ Istodobno na DAZN-u (UTC): 18:00 RedZone - Week 14; 20:00 Real Madrid vs. Osasun
 Istodobno na DAZN-u (UTC): 22:30 MLTT - Week 8: Bay Area Blasters vs. Los Angeles Spinners (DAZN 7); 23:00 Western Illinois @ Iowa (DAZN 9); 23:45 Atletiko Saliña vs. Centro Dominguito (DAZN 10); 00:00 Britannia vs. Dakota (DAZN 2); 00:00 Inter Nassau FC vs. Baha Juniors FC (DAZN 11); 00:00 Point Fortin Civic vs. Defence Force FC (DAZN 12); 00:00 Final | Canaries vs. Gros Islet (DAZN 13); 00:30 Old Madrid FC vs. VG United FC (DAZN 1); 01:00 UCLA @ Washington (DAZN 3); 01:20 Bills @ Packers (DAZN 4); 04:30 NFL GameDay Final (DAZN 1)</desc>
     <category lang="en">Football</category>
   </programme>
-  <programme start="20261214170000 +0000" stop="20261214191500 +0000" channel="CA| DAZN 5 HD">
-    <title lang="en">Frauen Bundesliga: Leverkusen vs. Köln</title>
-    <desc lang="en">Watch Soccer action as Bayer Leverkusen takes on Köln
-(Kraj procijenjen.)
-
-Istodobno na DAZN-u (UTC): 15:00 Fath US vs. US Touarga (DAZN 1); 15:30 HYPE Dubai: Tsarukyan vs. Bykov (DAZN 2); 16:00 Gardnersville FC vs. Black Man Warriors (DAZN 3); 17:00 ASC Gendrim vs. ASC Police (DAZN 4); 17:30 Atalanta vs. Genoa (DAZN 1)</desc>
-    <category lang="en">Soccer</category>
-  </programme>
   <programme start="20261215121500 +0000" stop="20261215143000 +0000" channel="CA| DAZN 5 HD">
     <title lang="en">Premier League - Lebanon: Shabab Al Sahel FC vs. Akhaa Ahli Aley FC</title>
     <desc lang="en">Watch Soccer action as Al Akhaa Al Ahli takes on Shabab Al Sahel FC
@@ -6495,23 +6501,23 @@ Istodobno na DAZN-u (UTC): 19:00 Legia Warszawa vs. Cibona (DAZN 2); 19:00 Palla
     <desc lang="en">Watch Soccer action as Liverpool takes on AFC Bournemouth
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 19:00 Telekom Baskets Bonn vs. Asisa Joventut (DAZN 4); 19:30 Crystal Palace vs. Sunderland (DAZN 1); 19:30 FC Porto vs. Bnei Penlink Herzliya (DAZN 2); 19:50 Chemal FC vs. FC Tevragh-Zeina (DAZN 3); 20:00 Napoli vs. Fiorentina (DAZN 6)</desc>
+Istodobno na DAZN-u (UTC): 19:00 Telekom Baskets Bonn vs. Asisa Joventut (DAZN 1); 19:30 Crystal Palace vs. Sunderland (DAZN 2); 19:30 FC Porto vs. Bnei Penlink Herzliya (DAZN 3); 19:50 Chemal FC vs. FC Tevragh-Zeina (DAZN 4); 20:00 Napoli vs. Fiorentina (DAZN 6)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261217130000 +0000" stop="20261217151500 +0000" channel="CA| DAZN 5 HD">
-    <title lang="en">Island Festival U14: Mauritius U14 vs. Madagascar U14</title>
-    <desc lang="en">Watch Soccer action as Madagascar U14 takes on Mauritius U14
+    <title lang="en">Island Festival U14: Comoros U14 vs. Mayotte U14</title>
+    <desc lang="en">Watch Soccer action as Mayotte U14 takes on Comoros U14
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 11:00 Comoros U14 vs. Mauritius U14 (DAZN 2); 11:00 Seychelles U14 vs. Madagascar U14 (DAZN 4); 13:00 NPA Anchors FC vs. Discoveries FC (DAZN 1); 13:00 Comoros U14 vs. Mayotte U14 (DAZN 3)</desc>
+Istodobno na DAZN-u (UTC): 11:00 Comoros U14 vs. Mauritius U14 (DAZN 2); 11:00 Seychelles U14 vs. Madagascar U14 (DAZN 4); 13:00 NPA Anchors FC vs. Discoveries FC (DAZN 1); 13:00 Kitwe United vs. Lumwana Radiants (DAZN 3); 13:00 Mauritius U14 vs. Madagascar U14 (DAZN 6)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261217200000 +0000" stop="20261217221500 +0000" channel="CA| DAZN 5 HD">
-    <title lang="en">UEFA Conference League: Kauno Žalgiris vs. Freiburg</title>
-    <desc lang="en">Watch Soccer action as Kauno Žalgiris takes on Freiburg
+    <title lang="en">UEFA Conference League: Atalanta vs. Mjällby</title>
+    <desc lang="en">Watch Soccer action as Atalanta takes on Mjällby
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 20:00 Panathinaikos vs. Brighton (DAZN 1); 20:00 Ajax vs. Getafe (DAZN 2); 20:00 Fleetwood vs. Everton (DAZN 3); 20:00 Atalanta vs. Mjällby (DAZN 4); 20:00 Monaco vs. Lincoln Red Imps (DAZN 6); 20:00 Red Star Belgrade vs. Trabzonspor (DAZN 7); 20:00 Crewe vs. Salford (DAZN 8); 22:00 Haney vs. Paro: Press Conference (DAZN 9)</desc>
+Istodobno na DAZN-u (UTC): 19:00 Inside The Ring - Dec 17 (DAZN 1); 20:00 Panathinaikos vs. Brighton (DAZN 2); 20:00 Ajax vs. Getafe (DAZN 3); 20:00 Fleetwood vs. Everton (DAZN 4); 20:00 Kauno Žalgiris vs. Freiburg (DAZN 6); 20:00 Monaco vs. Lincoln Red Imps (DAZN 7); 20:00 Red Star Belgrade vs. Trabzonspor (DAZN 8); 20:00 Crewe vs. Salford (DAZN 9); 22:00 Haney vs. Paro: Press Conference (DAZN 1)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261213010000 +0000" stop="20261213043000 +0000" channel="CA| DAZN 6 HD">
@@ -6569,15 +6575,23 @@ Istodobno na DAZN-u (UTC): 19:00 Legia Warszawa vs. Cibona (DAZN 2); 19:00 Palla
     <desc lang="en">Watch Soccer action as Napoli takes on Fiorentina
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 19:00 Telekom Baskets Bonn vs. Asisa Joventut (DAZN 4); 19:30 Crystal Palace vs. Sunderland (DAZN 1); 19:30 FC Porto vs. Bnei Penlink Herzliya (DAZN 2); 19:50 Chemal FC vs. FC Tevragh-Zeina (DAZN 3); 20:00 Liverpool vs. Bournemouth (DAZN 5)</desc>
+Istodobno na DAZN-u (UTC): 19:00 Telekom Baskets Bonn vs. Asisa Joventut (DAZN 1); 19:30 Crystal Palace vs. Sunderland (DAZN 2); 19:30 FC Porto vs. Bnei Penlink Herzliya (DAZN 3); 19:50 Chemal FC vs. FC Tevragh-Zeina (DAZN 4); 20:00 Liverpool vs. Bournemouth (DAZN 5)</desc>
+    <category lang="en">Soccer</category>
+  </programme>
+  <programme start="20261217130000 +0000" stop="20261217151500 +0000" channel="CA| DAZN 6 HD">
+    <title lang="en">Island Festival U14: Mauritius U14 vs. Madagascar U14</title>
+    <desc lang="en">Watch Soccer action as Madagascar U14 takes on Mauritius U14
+(Kraj procijenjen.)
+
+Istodobno na DAZN-u (UTC): 11:00 Comoros U14 vs. Mauritius U14 (DAZN 2); 11:00 Seychelles U14 vs. Madagascar U14 (DAZN 4); 13:00 NPA Anchors FC vs. Discoveries FC (DAZN 1); 13:00 Kitwe United vs. Lumwana Radiants (DAZN 3); 13:00 Comoros U14 vs. Mayotte U14 (DAZN 5)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261217200000 +0000" stop="20261217221500 +0000" channel="CA| DAZN 6 HD">
-    <title lang="en">UEFA Conference League: Monaco vs. Lincoln Red Imps</title>
-    <desc lang="en">Watch Soccer action as Lincoln Red Imps takes on Monaco
+    <title lang="en">UEFA Conference League: Kauno Žalgiris vs. Freiburg</title>
+    <desc lang="en">Watch Soccer action as Kauno Žalgiris takes on Freiburg
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 20:00 Panathinaikos vs. Brighton (DAZN 1); 20:00 Ajax vs. Getafe (DAZN 2); 20:00 Fleetwood vs. Everton (DAZN 3); 20:00 Atalanta vs. Mjällby (DAZN 4); 20:00 Kauno Žalgiris vs. Freiburg (DAZN 5); 20:00 Red Star Belgrade vs. Trabzonspor (DAZN 7); 20:00 Crewe vs. Salford (DAZN 8); 22:00 Haney vs. Paro: Press Conference (DAZN 9)</desc>
+Istodobno na DAZN-u (UTC): 19:00 Inside The Ring - Dec 17 (DAZN 1); 20:00 Panathinaikos vs. Brighton (DAZN 2); 20:00 Ajax vs. Getafe (DAZN 3); 20:00 Fleetwood vs. Everton (DAZN 4); 20:00 Atalanta vs. Mjällby (DAZN 5); 20:00 Monaco vs. Lincoln Red Imps (DAZN 7); 20:00 Red Star Belgrade vs. Trabzonspor (DAZN 8); 20:00 Crewe vs. Salford (DAZN 9); 22:00 Haney vs. Paro: Press Conference (DAZN 1)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261213010000 +0000" stop="20261213043000 +0000" channel="CA| DAZN 7 HD">
@@ -6631,11 +6645,11 @@ Istodobno na DAZN-u (UTC): 19:00 Legia Warszawa vs. Cibona (DAZN 2); 19:00 Palla
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261217200000 +0000" stop="20261217221500 +0000" channel="CA| DAZN 7 HD">
-    <title lang="en">UEFA Conference League: Red Star Belgrade vs. Trabzonspor</title>
-    <desc lang="en">Watch Soccer action as Trabzonspor takes on Crvena zvezda
+    <title lang="en">UEFA Conference League: Monaco vs. Lincoln Red Imps</title>
+    <desc lang="en">Watch Soccer action as Lincoln Red Imps takes on Monaco
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 20:00 Panathinaikos vs. Brighton (DAZN 1); 20:00 Ajax vs. Getafe (DAZN 2); 20:00 Fleetwood vs. Everton (DAZN 3); 20:00 Atalanta vs. Mjällby (DAZN 4); 20:00 Kauno Žalgiris vs. Freiburg (DAZN 5); 20:00 Monaco vs. Lincoln Red Imps (DAZN 6); 20:00 Crewe vs. Salford (DAZN 8); 22:00 Haney vs. Paro: Press Conference (DAZN 9)</desc>
+Istodobno na DAZN-u (UTC): 19:00 Inside The Ring - Dec 17 (DAZN 1); 20:00 Panathinaikos vs. Brighton (DAZN 2); 20:00 Ajax vs. Getafe (DAZN 3); 20:00 Fleetwood vs. Everton (DAZN 4); 20:00 Atalanta vs. Mjällby (DAZN 5); 20:00 Kauno Žalgiris vs. Freiburg (DAZN 6); 20:00 Red Star Belgrade vs. Trabzonspor (DAZN 8); 20:00 Crewe vs. Salford (DAZN 9); 22:00 Haney vs. Paro: Press Conference (DAZN 1)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261213011500 +0000" stop="20261213034500 +0000" channel="CA| DAZN 8 HD">
@@ -6681,11 +6695,11 @@ Istodobno na DAZN-u (UTC): 18:00 RedZone - Week 14; 20:30 Helenites SC vs. CAPA 
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261217200000 +0000" stop="20261217221500 +0000" channel="CA| DAZN 8 HD">
-    <title lang="en">Sky Bet League Two: Crewe vs. Salford</title>
-    <desc lang="en">Watch Soccer action as Salford City takes on Crewe Alexandra
+    <title lang="en">UEFA Conference League: Red Star Belgrade vs. Trabzonspor</title>
+    <desc lang="en">Watch Soccer action as Trabzonspor takes on Crvena zvezda
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 20:00 Panathinaikos vs. Brighton (DAZN 1); 20:00 Ajax vs. Getafe (DAZN 2); 20:00 Fleetwood vs. Everton (DAZN 3); 20:00 Atalanta vs. Mjällby (DAZN 4); 20:00 Kauno Žalgiris vs. Freiburg (DAZN 5); 20:00 Monaco vs. Lincoln Red Imps (DAZN 6); 20:00 Red Star Belgrade vs. Trabzonspor (DAZN 7); 22:00 Haney vs. Paro: Press Conference (DAZN 9)</desc>
+Istodobno na DAZN-u (UTC): 19:00 Inside The Ring - Dec 17 (DAZN 1); 20:00 Panathinaikos vs. Brighton (DAZN 2); 20:00 Ajax vs. Getafe (DAZN 3); 20:00 Fleetwood vs. Everton (DAZN 4); 20:00 Atalanta vs. Mjällby (DAZN 5); 20:00 Kauno Žalgiris vs. Freiburg (DAZN 6); 20:00 Monaco vs. Lincoln Red Imps (DAZN 7); 20:00 Crewe vs. Salford (DAZN 9); 22:00 Haney vs. Paro: Press Conference (DAZN 1)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261213113000 +0000" stop="20261213140000 +0000" channel="CA| DAZN 9 HD">
@@ -6724,21 +6738,13 @@ Istodobno na DAZN-u (UTC): 17:30 Cheshire Phoenix vs. Sheffield Sharks (DAZN 6);
 Istodobno na DAZN-u (UTC): 18:00 RedZone - Week 14; 21:05 Chargers @ Raiders (DAZN 6); 21:25 Rams @ 49ers (DAZN 1); 21:25 Giants @ Seahawks (DAZN 4); 21:30 Scherpenheuvel vs. Jong Colombia (DAZN 2); 22:00 Central FC vs. Morvant Caledonia United (DAZN 3); 22:00 Voorwaarts vs. Broki (DAZN 5); 22:30 MLTT - Week 8: Bay Area Blasters vs. Los Angeles Spinners (DAZN 7); 22:30 One Love FC vs. Panthers FC (DAZN 8); 23:45 Atletiko Saliña vs. Centro Dominguito (DAZN 10); 00:00 Britannia vs. Dakota (DAZN 2); 00:00 Inter Nassau FC vs. Baha Juniors FC (DAZN 11); 00:00 Point Fortin Civic vs. Defence Force FC (DAZN 12); 00:00 Final | Canaries vs. Gros Islet (DAZN 13); 00:30 Old Madrid FC vs. VG United FC (DAZN 1); 01:00 UCLA @ Washington (DAZN 3); 01:20 Bills @ Packers (DAZN 4); 01:20 Bills @ Packers (in French) (DAZN 5)</desc>
     <category lang="en">Basketball</category>
   </programme>
-  <programme start="20261217220000 +0000" stop="20261217230000 +0000" channel="CA| DAZN 9 HD">
-    <title lang="en">Top Rank: Haney vs. Paro: Press Conference</title>
-    <desc lang="en">Devin Haney and Liam Paro face the media ahead of their huge title fight at Chase Center, in San Francisco, California
+  <programme start="20261217200000 +0000" stop="20261217221500 +0000" channel="CA| DAZN 9 HD">
+    <title lang="en">Sky Bet League Two: Crewe vs. Salford</title>
+    <desc lang="en">Watch Soccer action as Salford City takes on Crewe Alexandra
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 20:00 Panathinaikos vs. Brighton (DAZN 1); 20:00 Ajax vs. Getafe (DAZN 2); 20:00 Fleetwood vs. Everton (DAZN 3); 20:00 Atalanta vs. Mjällby (DAZN 4); 20:00 Kauno Žalgiris vs. Freiburg (DAZN 5); 20:00 Monaco vs. Lincoln Red Imps (DAZN 6); 20:00 Red Star Belgrade vs. Trabzonspor (DAZN 7); 20:00 Crewe vs. Salford (DAZN 8)</desc>
-    <category lang="en">Boxing</category>
-  </programme>
-  <programme start="20261213210000 +0000" stop="20261214010000 +0000" channel="CA| SPORTSNET WORLD EXTRA 1">
-    <title lang="en">Sportsnet World Plus-More Live Coverage</title>
-    <desc lang="en">Sportsnet World Plus carries live Sportsnet World games only and will be dark outside scheduled games. Broadcast schedules are managed by Rogers Sportsnet and subject to change without notice.</desc>
-  </programme>
-  <programme start="20261214010000 +0000" stop="20261214050000 +0000" channel="CA| SPORTSNET WORLD EXTRA 1">
-    <title lang="en">Sportsnet World Plus-More Live Coverage</title>
-    <desc lang="en">Sportsnet World Plus carries live Sportsnet World games only and will be dark outside scheduled games. Broadcast schedules are managed by Rogers Sportsnet and subject to change without notice.</desc>
+Istodobno na DAZN-u (UTC): 19:00 Inside The Ring - Dec 17 (DAZN 1); 20:00 Panathinaikos vs. Brighton (DAZN 2); 20:00 Ajax vs. Getafe (DAZN 3); 20:00 Fleetwood vs. Everton (DAZN 4); 20:00 Atalanta vs. Mjällby (DAZN 5); 20:00 Kauno Žalgiris vs. Freiburg (DAZN 6); 20:00 Monaco vs. Lincoln Red Imps (DAZN 7); 20:00 Red Star Belgrade vs. Trabzonspor (DAZN 8); 22:00 Haney vs. Paro: Press Conference (DAZN 1)</desc>
+    <category lang="en">Soccer</category>
   </programme>
   <programme start="20261214050000 +0000" stop="20261214090000 +0000" channel="CA| SPORTSNET WORLD EXTRA 1">
     <title lang="en">Sportsnet World Plus-More Live Coverage</title>
@@ -6852,7 +6858,11 @@ Istodobno na DAZN-u (UTC): 20:00 Panathinaikos vs. Brighton (DAZN 1); 20:00 Ajax
     <title lang="en">Sportsnet World Plus-More Live Coverage</title>
     <desc lang="en">Sportsnet World Plus carries live Sportsnet World games only and will be dark outside scheduled games. Broadcast schedules are managed by Rogers Sportsnet and subject to change without notice.</desc>
   </programme>
-  <programme start="20261213230000 +0000" stop="20261214030000 +0000" channel="CA| SPORTSNET WORLD EXTRA 2">
+  <programme start="20261218010000 +0000" stop="20261218050000 +0000" channel="CA| SPORTSNET WORLD EXTRA 1">
+    <title lang="en">Sportsnet World Plus-More Live Coverage</title>
+    <desc lang="en">Sportsnet World Plus carries live Sportsnet World games only and will be dark outside scheduled games. Broadcast schedules are managed by Rogers Sportsnet and subject to change without notice.</desc>
+  </programme>
+  <programme start="20261218050000 +0000" stop="20261218080000 +0000" channel="CA| SPORTSNET WORLD EXTRA 1">
     <title lang="en">Sportsnet World Plus-More Live Coverage</title>
     <desc lang="en">Sportsnet World Plus carries live Sportsnet World games only and will be dark outside scheduled games. Broadcast schedules are managed by Rogers Sportsnet and subject to change without notice.</desc>
   </programme>
@@ -6952,7 +6962,7 @@ Istodobno na DAZN-u (UTC): 20:00 Panathinaikos vs. Brighton (DAZN 1); 20:00 Ajax
     <title lang="en">Sportsnet World Plus-More Live Coverage</title>
     <desc lang="en">Sportsnet World Plus carries live Sportsnet World games only and will be dark outside scheduled games. Broadcast schedules are managed by Rogers Sportsnet and subject to change without notice.</desc>
   </programme>
-  <programme start="20261213230000 +0000" stop="20261214030000 +0000" channel="CA| SPORTSNET WORLD EXTRA 3">
+  <programme start="20261218030000 +0000" stop="20261218070000 +0000" channel="CA| SPORTSNET WORLD EXTRA 2">
     <title lang="en">Sportsnet World Plus-More Live Coverage</title>
     <desc lang="en">Sportsnet World Plus carries live Sportsnet World games only and will be dark outside scheduled games. Broadcast schedules are managed by Rogers Sportsnet and subject to change without notice.</desc>
   </programme>
@@ -7052,7 +7062,7 @@ Istodobno na DAZN-u (UTC): 20:00 Panathinaikos vs. Brighton (DAZN 1); 20:00 Ajax
     <title lang="en">Sportsnet World Plus-More Live Coverage</title>
     <desc lang="en">Sportsnet World Plus carries live Sportsnet World games only and will be dark outside scheduled games. Broadcast schedules are managed by Rogers Sportsnet and subject to change without notice.</desc>
   </programme>
-  <programme start="20261213230000 +0000" stop="20261214030000 +0000" channel="CA| SPORTSNET WORLD EXTRA 4">
+  <programme start="20261218030000 +0000" stop="20261218070000 +0000" channel="CA| SPORTSNET WORLD EXTRA 3">
     <title lang="en">Sportsnet World Plus-More Live Coverage</title>
     <desc lang="en">Sportsnet World Plus carries live Sportsnet World games only and will be dark outside scheduled games. Broadcast schedules are managed by Rogers Sportsnet and subject to change without notice.</desc>
   </programme>
@@ -7149,6 +7159,10 @@ Istodobno na DAZN-u (UTC): 20:00 Panathinaikos vs. Brighton (DAZN 1); 20:00 Ajax
     <desc lang="en">Sportsnet World Plus carries live Sportsnet World games only and will be dark outside scheduled games. Broadcast schedules are managed by Rogers Sportsnet and subject to change without notice.</desc>
   </programme>
   <programme start="20261217230000 +0000" stop="20261218030000 +0000" channel="CA| SPORTSNET WORLD EXTRA 4">
+    <title lang="en">Sportsnet World Plus-More Live Coverage</title>
+    <desc lang="en">Sportsnet World Plus carries live Sportsnet World games only and will be dark outside scheduled games. Broadcast schedules are managed by Rogers Sportsnet and subject to change without notice.</desc>
+  </programme>
+  <programme start="20261218030000 +0000" stop="20261218070000 +0000" channel="CA| SPORTSNET WORLD EXTRA 4">
     <title lang="en">Sportsnet World Plus-More Live Coverage</title>
     <desc lang="en">Sportsnet World Plus carries live Sportsnet World games only and will be dark outside scheduled games. Broadcast schedules are managed by Rogers Sportsnet and subject to change without notice.</desc>
   </programme>
