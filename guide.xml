@@ -94,14 +94,6 @@
     <display-name>CA| DAZN 11 HD</display-name>
     <display-name>DAZN CA 11</display-name>
   </channel>
-  <channel id="CA| DAZN 12 HD">
-    <display-name>CA| DAZN 12 HD</display-name>
-    <display-name>DAZN CA 12</display-name>
-  </channel>
-  <channel id="CA| DAZN 13 HD">
-    <display-name>CA| DAZN 13 HD</display-name>
-    <display-name>DAZN CA 13</display-name>
-  </channel>
   <channel id="CA| SPORTSNET WORLD EXTRA 1">
     <display-name>CA| SPORTSNET WORLD EXTRA 1</display-name>
     <display-name>Sportsnet World Plus 1</display-name>
@@ -5077,25 +5069,25 @@
   </programme>
   <programme start="20261225000000 +0000" stop="20261225010000 +0000" channel="US| BEIN SPORTS 2 HD">
     <title lang="en">European Le Mans Series Motor Racing</title>
-    <desc lang="en">Barcelona.(n)</desc>
+    <desc lang="en">Barcelona.</desc>
     <category lang="en">Sports related</category>
     <category lang="en">Auto racing</category>
   </programme>
   <programme start="20261225010000 +0000" stop="20261225020000 +0000" channel="US| BEIN SPORTS 2 HD">
     <title lang="en">Rowing</title>
-    <desc lang="en">Shanghai Sprints: Day 2, Morning Session.(n)</desc>
+    <desc lang="en">Shanghai Sprints: Day 2, Morning Session.</desc>
     <category lang="en">Sports event</category>
     <category lang="en">Boat racing</category>
   </programme>
   <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="US| BEIN SPORTS 2 HD">
     <title lang="en">2026 FIBA 3x3 AmeriCup</title>
-    <desc lang="en">Women's: Colombia vs. Cuba.(n)</desc>
+    <desc lang="en">Women's: Colombia vs. Cuba.</desc>
     <category lang="en">Sports event</category>
     <category lang="en">Basketball</category>
   </programme>
   <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="US| BEIN SPORTS 2 HD">
     <title lang="en">FIBA 3x3 AmeriCup 2026</title>
-    <desc lang="en">Women's Final: Canada vs. United States.(n)</desc>
+    <desc lang="en">Women's Final: Canada vs. United States.</desc>
     <category lang="en">Sports event</category>
     <category lang="en">Basketball</category>
   </programme>
@@ -5106,7 +5098,7 @@
   </programme>
   <programme start="20261225060000 +0000" stop="20261225070000 +0000" channel="US| BEIN SPORTS 2 HD">
     <title lang="en">ONE Vault</title>
-    <desc lang="en">Volume 17.(n)</desc>
+    <desc lang="en">Volume 17.</desc>
     <category lang="en">Mixed martial arts</category>
     <category lang="en">Martial arts</category>
   </programme>
@@ -5177,7 +5169,7 @@
   </programme>
   <programme start="20261225140000 +0000" stop="20261225150000 +0000" channel="US| BEIN SPORTS 2 HD">
     <title lang="en">2026 Commonwealth Games Highlights</title>
-    <desc lang="en">Day 10.(n)</desc>
+    <desc lang="en">Day 10.</desc>
     <category lang="en">Multi-sport event</category>
     <category lang="en">Sports related</category>
   </programme>
@@ -5188,49 +5180,49 @@
   </programme>
   <programme start="20261225153000 +0000" stop="20261225160000 +0000" channel="US| BEIN SPORTS 2 HD">
     <title lang="en">Canoe Highlights</title>
-    <desc lang="en">Super Cup.(n)</desc>
+    <desc lang="en">Super Cup.</desc>
     <category lang="en">Canoe</category>
     <category lang="en">Sports related</category>
   </programme>
   <programme start="20261225160000 +0000" stop="20261225163000 +0000" channel="US| BEIN SPORTS 2 HD">
     <title lang="en">T100 Triathlon World Tour</title>
-    <desc lang="en">San Francisco.(n)</desc>
+    <desc lang="en">San Francisco.</desc>
     <category lang="en">Triathlon</category>
     <category lang="en">Sports related</category>
   </programme>
   <programme start="20261225163000 +0000" stop="20261225170000 +0000" channel="US| BEIN SPORTS 2 HD">
     <title lang="en">T100 Triathlon World Tour</title>
-    <desc lang="en">Vancouver.(n)</desc>
+    <desc lang="en">Vancouver.</desc>
     <category lang="en">Triathlon</category>
     <category lang="en">Sports related</category>
   </programme>
   <programme start="20261225170000 +0000" stop="20261225190000 +0000" channel="US| BEIN SPORTS 2 HD">
     <title lang="en">Canoe Highlights</title>
-    <desc lang="en">Canada: ICF Canoe Sprint World Cup.(n)</desc>
+    <desc lang="en">Canada: ICF Canoe Sprint World Cup.</desc>
     <category lang="en">Canoe</category>
     <category lang="en">Sports related</category>
   </programme>
   <programme start="20261225190000 +0000" stop="20261225200000 +0000" channel="US| BEIN SPORTS 2 HD">
     <title lang="en">2026 Commonwealth Games</title>
-    <desc lang="en">Men's Boxing - +90kg.(n)</desc>
+    <desc lang="en">Men's Boxing - +90kg.</desc>
     <category lang="en">Sports event</category>
     <category lang="en">Multi-sport event</category>
   </programme>
   <programme start="20261225200000 +0000" stop="20261225210000 +0000" channel="US| BEIN SPORTS 2 HD">
     <title lang="en">2026 Commonwealth Games</title>
-    <desc lang="en">Women's Boxing, 75kg.(n)</desc>
+    <desc lang="en">Women's Boxing, 75kg.</desc>
     <category lang="en">Sports event</category>
     <category lang="en">Multi-sport event</category>
   </programme>
   <programme start="20261225210000 +0000" stop="20261225230000 +0000" channel="US| BEIN SPORTS 2 HD">
     <title lang="en">Canoeing</title>
-    <desc lang="en">ICF Slalom World Championships, Day 6.(n)</desc>
+    <desc lang="en">ICF Slalom World Championships, Day 6.</desc>
     <category lang="en">Sports event</category>
     <category lang="en">Boat racing</category>
   </programme>
   <programme start="20261225230000 +0000" stop="20261226000000 +0000" channel="US| BEIN SPORTS 2 HD">
     <title lang="en">2026 Commonwealth Games</title>
-    <desc lang="en">Men's Judo 100+kg.(n)</desc>
+    <desc lang="en">Men's Judo 100+kg.</desc>
     <category lang="en">Sports related</category>
     <category lang="en">Judo</category>
   </programme>
@@ -5279,20 +5271,27 @@ Istodobno na DAZN-u (UTC): 13:00 Good Morning Football (DAZN 4); 14:00 Jake Paul
     <title lang="en">Premier League - Mauritania: FC Tevragh-Zeina vs. Kaedi FC</title>
     <desc lang="en">Watch Soccer action as Kaédi takes on Tevragh-Zeïne
 
-Istodobno na DAZN-u (UTC): 17:00 The Aftermath (DAZN 5); 20:00 Chelsea vs. Aston Villa (DAZN 2); 20:00 NFL Live (DAZN 3); 21:00 Garcia vs. Teofimo: Launch Press Conference (DAZN 4); 21:00 Detroit Mercy @ Michigan (DAZN 5); 22:00 NFL Fantasy Live (DAZN 4)</desc>
+Istodobno na DAZN-u (UTC): 17:00 The Aftermath (DAZN 5); 20:00 Chelsea vs. Aston Villa (DAZN 2); 20:00 NFL Live (DAZN 3); 20:00 Athletic Club vs. Real Betis (DAZN 4); 21:00 Garcia vs. Teofimo: Launch Press Conference (DAZN 5); 21:00 Detroit Mercy @ Michigan (DAZN 6); 22:00 NFL Fantasy Live (DAZN 5)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261221230000 +0000" stop="20261222023000 +0000" channel="CA| DAZN 1 HD">
     <title lang="en">NCAA Men's Basketball: Cal Baptist @ Purdue</title>
     <desc lang="en">Watch Basketball action as Purdue takes on California Baptist
 
-Istodobno na DAZN-u (UTC): 21:00 Detroit Mercy @ Michigan (DAZN 5); 22:00 NFL Fantasy Live (DAZN 4); 00:00 Alabama vs. Iowa (DAZN 2); 00:30 Estrella vs. RCA (DAZN 3); 01:00 Manningcast | MNF with Peyton &amp; Eli: Patriots @ Chiefs (DAZN 4); 01:00 MNF Playbook | Patriots @ Chiefs (DAZN 5); 01:15 Patriots @ Chiefs (DAZN 6); 01:15 Patriots @ Chiefs (In French) (DAZN 7)</desc>
+Istodobno na DAZN-u (UTC): 21:00 Detroit Mercy @ Michigan (DAZN 6); 22:00 NFL Fantasy Live (DAZN 5); 00:00 Alabama vs. Iowa (DAZN 2); 00:30 Estrella vs. RCA (DAZN 3); 01:00 Manningcast | MNF with Peyton &amp; Eli: Patriots @ Chiefs (DAZN 4); 01:00 MNF Playbook | Patriots @ Chiefs (DAZN 5); 01:15 Patriots @ Chiefs (DAZN 6); 01:15 Patriots @ Chiefs (In French) (DAZN 7)</desc>
     <category lang="en">Basketball</category>
   </programme>
-  <programme start="20261222100000 +0000" stop="20261222121500 +0000" channel="CA| DAZN 1 HD">
+  <programme start="20261222041500 +0000" stop="20261222053000 +0000" channel="CA| DAZN 1 HD">
+    <title lang="en">NFL GameDay Final</title>
+    <sub-title lang="en">NFL Game Pass</sub-title>
+    <desc lang="en">Wrap up the latest action with NFL GameDay Final as the panel review the key highlights and post-game reaction.
+
+Istodobno na DAZN-u (UTC): 01:00 Manningcast | MNF with Peyton &amp; Eli: Patriots @ Chiefs (DAZN 4); 01:00 MNF Playbook | Patriots @ Chiefs (DAZN 5); 01:15 Patriots @ Chiefs (DAZN 6); 01:15 Patriots @ Chiefs (In French) (DAZN 7)</desc>
+    <category lang="en">Football</category>
+  </programme>
+  <programme start="20261222100000 +0000" stop="20261222123000 +0000" channel="CA| DAZN 1 HD">
     <title lang="en">Higher League - Ethiopia: Sululta vs. Dire Dawa</title>
-    <desc lang="en">Watch Soccer action as Dire Dawa Kenema takes on Sululta Ketema
-(Kraj procijenjen.)</desc>
+    <desc lang="en">Watch Soccer action as Dire Dawa Kenema takes on Sululta Ketema</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261222123000 +0000" stop="20261222144500 +0000" channel="CA| DAZN 1 HD">
@@ -5348,7 +5347,7 @@ Istodobno na DAZN-u (UTC): 23:30 Providence @ Villanova (DAZN 2); 03:00 Western 
     <desc lang="en">Watch Soccer action as Inter Star takes on Le Messager Ngozi
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:00 Gombessa Sport vs. Ngazi Sport (DAZN 2); 12:15 Riyadi Abbasiyah vs. Al Ansar (DAZN 3); 12:30 KS Korabi vs. FK Kukësi (DAZN 4); 12:30 KF Laçi vs. KF Skënderbeu (DAZN 5); 14:00 Jake Paul vs. Doumbe: Weigh-In (DAZN 6); 14:00 DFC8 vs. Pius Njawe (DAZN 7)</desc>
+Istodobno na DAZN-u (UTC): 12:00 Gombessa Sport vs. Ngazi Sport (DAZN 2); 12:15 Riyadi Abbasiyah vs. Al Ansar (DAZN 3); 12:30 KF Tirana vs. AF Elbasani (DAZN 4); 12:30 KS Korabi vs. FK Kukësi (DAZN 5); 12:30 KF Laçi vs. KF Skënderbeu (DAZN 6); 14:00 Jake Paul vs. Doumbe: Weigh-In (DAZN 7); 14:00 DFC8 vs. Pius Njawe (DAZN 8)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261223153000 +0000" stop="20261223174500 +0000" channel="CA| DAZN 1 HD">
@@ -5356,7 +5355,7 @@ Istodobno na DAZN-u (UTC): 12:00 Gombessa Sport vs. Ngazi Sport (DAZN 2); 12:15 
     <desc lang="en">Watch Soccer action as Réal du Faso takes on Sporting Cascades
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 14:00 DFC8 vs. Pius Njawe (DAZN 7); 15:30 US Comoé vs. RC Kadiogo (DAZN 2); 15:30 US Forces Armées vs. Rahimo FC (DAZN 3); 15:30 Vitesse FC vs. Salitas FC (DAZN 4); 15:30 ASF Bobo vs. AS Maaya (DAZN 5); 15:30 Majestic FC vs. ASFA Yennenga (DAZN 6); 16:00 USFAS vs. Réal Bamako (DAZN 8); 17:00 Legia Warszawa vs. Strasbourg (DAZN 7); 17:00 Galatasaray vs. KK Cibona (DAZN 9); 17:30 KF Vllaznia vs. Vora FK (DAZN 10); 17:30 Bnei Herzliya vs. Joventut (DAZN 11); 17:30 KF Tirana vs. AF Elbasani (DAZN 12); 17:30 Porto vs. Bonn (DAZN 13)</desc>
+Istodobno na DAZN-u (UTC): 14:00 DFC8 vs. Pius Njawe (DAZN 8); 15:30 US Forces Armées vs. Rahimo FC (DAZN 2); 15:30 Vitesse FC vs. Salitas FC (DAZN 3); 15:30 ASF Bobo vs. AS Maaya (DAZN 4); 15:30 Majestic FC vs. ASFA Yennenga (DAZN 5); 16:00 USFAS vs. Réal Bamako (DAZN 6); 17:00 Legia Warszawa vs. Strasbourg (DAZN 7); 17:00 Galatasaray vs. KK Cibona (DAZN 8); 17:30 KF Vllaznia vs. Vora FK (DAZN 9); 17:30 Bnei Herzliya vs. Joventut (DAZN 10); 17:30 Porto vs. Bonn (DAZN 11)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261223190000 +0000" stop="20261223211500 +0000" channel="CA| DAZN 1 HD">
@@ -5364,7 +5363,7 @@ Istodobno na DAZN-u (UTC): 14:00 DFC8 vs. Pius Njawe (DAZN 7); 15:30 US Comoé v
     <desc lang="en">Watch Basketball action as Rasta Vechta takes on Spartak Subotica
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 17:00 Legia Warszawa vs. Strasbourg (DAZN 7); 17:00 Galatasaray vs. KK Cibona (DAZN 9); 17:30 KF Vllaznia vs. Vora FK (DAZN 10); 17:30 Bnei Herzliya vs. Joventut (DAZN 11); 17:30 KF Tirana vs. AF Elbasani (DAZN 12); 17:30 Porto vs. Bonn (DAZN 13); 19:00 Cholet vs. Hapoel Holon (DAZN 2); 19:30 BK Pardubice vs. Reggiana (DAZN 3); 19:30 Malaga vs. Juventus (DAZN 4)</desc>
+Istodobno na DAZN-u (UTC): 17:00 Legia Warszawa vs. Strasbourg (DAZN 7); 17:00 Galatasaray vs. KK Cibona (DAZN 8); 17:30 KF Vllaznia vs. Vora FK (DAZN 9); 17:30 Bnei Herzliya vs. Joventut (DAZN 10); 17:30 Porto vs. Bonn (DAZN 11); 19:00 Cholet vs. Hapoel Holon (DAZN 2); 19:30 BK Pardubice vs. Reggiana (DAZN 3); 19:30 Malaga vs. Juventus (DAZN 4)</desc>
     <category lang="en">Basketball</category>
   </programme>
   <programme start="20261223230000 +0000" stop="20261224011500 +0000" channel="CA| DAZN 1 HD">
@@ -5375,20 +5374,26 @@ Istodobno na DAZN-u (UTC): 17:00 Legia Warszawa vs. Strasbourg (DAZN 7); 17:00 G
 Istodobno na DAZN-u (UTC): 01:00 Final: 2nd Leg | Somos La Unión vs. San Ramón (DAZN 2); 01:00 St. John's @ Seton Hall (DAZN 3)</desc>
     <category lang="en">Basketball</category>
   </programme>
+  <programme start="20261224124000 +0000" stop="20261224145500 +0000" channel="CA| DAZN 1 HD">
+    <title lang="en">First Division League - Oman: Muscat vs. Al Taliya</title>
+    <desc lang="en">Watch Soccer action as Muscat takes on Al Taliya
+(Kraj procijenjen.)</desc>
+    <category lang="en">Soccer</category>
+  </programme>
   <programme start="20261224153000 +0000" stop="20261224174500 +0000" channel="CA| DAZN 1 HD">
     <title lang="en">Ligue 1 - Burkina Faso: AS Sonabel vs. AS Douanes</title>
     <desc lang="en">Watch Soccer action as SONABEL takes on Douanes
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 15:30 CFFEB vs. FocuSport FC (DAZN 2); 17:30 FC Dinamo vs. KF Tirana (DAZN 3); 17:30 KF Teuta vs. KF Egnatia (DAZN 4)</desc>
+Istodobno na DAZN-u (UTC): 15:30 US Comoé vs. RC Kadiogo (DAZN 2); 15:30 CFFEB vs. FocuSport FC (DAZN 3); 17:30 FC Dinamo vs. KF Tirana (DAZN 4); 17:30 KF Teuta vs. KF Egnatia (DAZN 5)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20261224180000 +0000" stop="20261224210000 +0000" channel="CA| DAZN 1 HD">
+  <programme start="20261224190000 +0000" stop="20261224220000 +0000" channel="CA| DAZN 1 HD">
     <title lang="en">Most Valuable Promotions: Jake Paul vs. Doumbe</title>
     <desc lang="en">Most Valuable Promotions arrives in Dubai for an explosive Christmas Eve event, as Jake Paul (12-2) ends a one year layoff to face MMA star Cedric Doumbe (1-0) in an eight-round cruiserweight showdown on DAZN PPV.
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 17:30 FC Dinamo vs. KF Tirana (DAZN 3); 17:30 KF Teuta vs. KF Egnatia (DAZN 4)</desc>
+Istodobno na DAZN-u (UTC): 17:30 FC Dinamo vs. KF Tirana (DAZN 4); 17:30 KF Teuta vs. KF Egnatia (DAZN 5)</desc>
     <category lang="en">Boxing</category>
   </programme>
   <programme start="20261225011500 +0000" stop="20261225044500 +0000" channel="CA| DAZN 1 HD">
@@ -5454,15 +5459,14 @@ Istodobno na DAZN-u (UTC): 15:00 Melka Nono vs. Menge (DAZN 1); 17:00 ASC Police
     <title lang="en">Premier League: Chelsea vs. Aston Villa</title>
     <desc lang="en">Watch the Premier League through Fubo Sports.
 
-Istodobno na DAZN-u (UTC): 17:00 The Aftermath (DAZN 5); 19:50 FC Tevragh-Zeina vs. Kaedi FC (DAZN 1); 20:00 NFL Live (DAZN 3); 21:00 Garcia vs. Teofimo: Launch Press Conference (DAZN 4); 21:00 Detroit Mercy @ Michigan (DAZN 5); 22:00 NFL Fantasy Live (DAZN 4)</desc>
+Istodobno na DAZN-u (UTC): 17:00 The Aftermath (DAZN 5); 19:50 FC Tevragh-Zeina vs. Kaedi FC (DAZN 1); 20:00 NFL Live (DAZN 3); 20:00 Athletic Club vs. Real Betis (DAZN 4); 21:00 Garcia vs. Teofimo: Launch Press Conference (DAZN 5); 21:00 Detroit Mercy @ Michigan (DAZN 6); 22:00 NFL Fantasy Live (DAZN 5)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20261222000000 +0000" stop="20261222021500 +0000" channel="CA| DAZN 2 HD">
+  <programme start="20261222000000 +0000" stop="20261222033000 +0000" channel="CA| DAZN 2 HD">
     <title lang="en">NCAA Men's Basketball: Alabama vs. Iowa</title>
     <desc lang="en">Watch Basketball action as Iowa takes on Alabama
-(Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 21:00 Detroit Mercy @ Michigan (DAZN 5); 23:00 Cal Baptist @ Purdue (DAZN 1); 00:30 Estrella vs. RCA (DAZN 3); 01:00 Manningcast | MNF with Peyton &amp; Eli: Patriots @ Chiefs (DAZN 4); 01:00 MNF Playbook | Patriots @ Chiefs (DAZN 5); 01:15 Patriots @ Chiefs (DAZN 6); 01:15 Patriots @ Chiefs (In French) (DAZN 7)</desc>
+Istodobno na DAZN-u (UTC): 21:00 Detroit Mercy @ Michigan (DAZN 6); 23:00 Cal Baptist @ Purdue (DAZN 1); 00:30 Estrella vs. RCA (DAZN 3); 01:00 Manningcast | MNF with Peyton &amp; Eli: Patriots @ Chiefs (DAZN 4); 01:00 MNF Playbook | Patriots @ Chiefs (DAZN 5); 01:15 Patriots @ Chiefs (DAZN 6); 01:15 Patriots @ Chiefs (In French) (DAZN 7)</desc>
     <category lang="en">Basketball</category>
   </programme>
   <programme start="20261222123000 +0000" stop="20261222144500 +0000" channel="CA| DAZN 2 HD">
@@ -5518,15 +5522,15 @@ Istodobno na DAZN-u (UTC): 01:30 Creighton @ Xavier (DAZN 1)</desc>
     <desc lang="en">Watch Soccer action as Ngazi Sport FC takes on Gombessa Sport
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:00 Inter Star vs. Le Messager (DAZN 1); 12:15 Riyadi Abbasiyah vs. Al Ansar (DAZN 3); 12:30 KS Korabi vs. FK Kukësi (DAZN 4); 12:30 KF Laçi vs. KF Skënderbeu (DAZN 5); 14:00 Jake Paul vs. Doumbe: Weigh-In (DAZN 6); 14:00 DFC8 vs. Pius Njawe (DAZN 7)</desc>
+Istodobno na DAZN-u (UTC): 12:00 Inter Star vs. Le Messager (DAZN 1); 12:15 Riyadi Abbasiyah vs. Al Ansar (DAZN 3); 12:30 KF Tirana vs. AF Elbasani (DAZN 4); 12:30 KS Korabi vs. FK Kukësi (DAZN 5); 12:30 KF Laçi vs. KF Skënderbeu (DAZN 6); 14:00 Jake Paul vs. Doumbe: Weigh-In (DAZN 7); 14:00 DFC8 vs. Pius Njawe (DAZN 8)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261223153000 +0000" stop="20261223174500 +0000" channel="CA| DAZN 2 HD">
-    <title lang="en">Ligue 1 - Burkina Faso: US Comoé vs. RC Kadiogo</title>
-    <desc lang="en">Watch Soccer action as USCO takes on RCK
+    <title lang="en">Ligue 1 - Burkina Faso: US Forces Armées vs. Rahimo FC</title>
+    <desc lang="en">Watch Soccer action as USFA takes on Rahimo
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 14:00 DFC8 vs. Pius Njawe (DAZN 7); 15:30 Réal du Faso vs. Sporting Cascades (DAZN 1); 15:30 US Forces Armées vs. Rahimo FC (DAZN 3); 15:30 Vitesse FC vs. Salitas FC (DAZN 4); 15:30 ASF Bobo vs. AS Maaya (DAZN 5); 15:30 Majestic FC vs. ASFA Yennenga (DAZN 6); 16:00 USFAS vs. Réal Bamako (DAZN 8); 17:00 Legia Warszawa vs. Strasbourg (DAZN 7); 17:00 Galatasaray vs. KK Cibona (DAZN 9); 17:30 KF Vllaznia vs. Vora FK (DAZN 10); 17:30 Bnei Herzliya vs. Joventut (DAZN 11); 17:30 KF Tirana vs. AF Elbasani (DAZN 12); 17:30 Porto vs. Bonn (DAZN 13)</desc>
+Istodobno na DAZN-u (UTC): 14:00 DFC8 vs. Pius Njawe (DAZN 8); 15:30 Réal du Faso vs. Sporting Cascades (DAZN 1); 15:30 Vitesse FC vs. Salitas FC (DAZN 3); 15:30 ASF Bobo vs. AS Maaya (DAZN 4); 15:30 Majestic FC vs. ASFA Yennenga (DAZN 5); 16:00 USFAS vs. Réal Bamako (DAZN 6); 17:00 Legia Warszawa vs. Strasbourg (DAZN 7); 17:00 Galatasaray vs. KK Cibona (DAZN 8); 17:30 KF Vllaznia vs. Vora FK (DAZN 9); 17:30 Bnei Herzliya vs. Joventut (DAZN 10); 17:30 Porto vs. Bonn (DAZN 11)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261223190000 +0000" stop="20261223211500 +0000" channel="CA| DAZN 2 HD">
@@ -5534,7 +5538,7 @@ Istodobno na DAZN-u (UTC): 14:00 DFC8 vs. Pius Njawe (DAZN 7); 15:30 Réal du Fa
     <desc lang="en">Watch Basketball action as Cholet takes on Hapoel Holon
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 17:00 Legia Warszawa vs. Strasbourg (DAZN 7); 17:00 Galatasaray vs. KK Cibona (DAZN 9); 17:30 KF Vllaznia vs. Vora FK (DAZN 10); 17:30 Bnei Herzliya vs. Joventut (DAZN 11); 17:30 KF Tirana vs. AF Elbasani (DAZN 12); 17:30 Porto vs. Bonn (DAZN 13); 19:00 Rasta Vechta vs. Spartak Subotica (DAZN 1); 19:30 BK Pardubice vs. Reggiana (DAZN 3); 19:30 Malaga vs. Juventus (DAZN 4)</desc>
+Istodobno na DAZN-u (UTC): 17:00 Legia Warszawa vs. Strasbourg (DAZN 7); 17:00 Galatasaray vs. KK Cibona (DAZN 8); 17:30 KF Vllaznia vs. Vora FK (DAZN 9); 17:30 Bnei Herzliya vs. Joventut (DAZN 10); 17:30 Porto vs. Bonn (DAZN 11); 19:00 Rasta Vechta vs. Spartak Subotica (DAZN 1); 19:30 BK Pardubice vs. Reggiana (DAZN 3); 19:30 Malaga vs. Juventus (DAZN 4)</desc>
     <category lang="en">Basketball</category>
   </programme>
   <programme start="20261224010000 +0000" stop="20261224031500 +0000" channel="CA| DAZN 2 HD">
@@ -5546,11 +5550,11 @@ Istodobno na DAZN-u (UTC): 23:00 Marquette @ Butler (DAZN 1); 01:00 St. John's @
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261224153000 +0000" stop="20261224174500 +0000" channel="CA| DAZN 2 HD">
-    <title lang="en">Ligue 1 - Burkina Faso: CFFEB vs. FocuSport FC</title>
-    <desc lang="en">Watch Soccer action as Focusport FC takes on CFFEB
+    <title lang="en">Ligue 1 - Burkina Faso: US Comoé vs. RC Kadiogo</title>
+    <desc lang="en">Watch Soccer action as USCO takes on RCK
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 15:30 AS Sonabel vs. AS Douanes (DAZN 1); 17:30 FC Dinamo vs. KF Tirana (DAZN 3); 17:30 KF Teuta vs. KF Egnatia (DAZN 4)</desc>
+Istodobno na DAZN-u (UTC): 15:30 AS Sonabel vs. AS Douanes (DAZN 1); 15:30 CFFEB vs. FocuSport FC (DAZN 3); 17:30 FC Dinamo vs. KF Tirana (DAZN 4); 17:30 KF Teuta vs. KF Egnatia (DAZN 5)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261225124500 +0000" stop="20261225150000 +0000" channel="CA| DAZN 2 HD">
@@ -5611,13 +5615,12 @@ Istodobno na DAZN-u (UTC): 15:00 Melka Nono vs. Menge (DAZN 1); 16:30 TMT FA vs.
     <sub-title lang="en">NFL Game Pass</sub-title>
     <desc lang="en">Action from the 2026 Season on NFL Game Pass on DAZN.
 
-Istodobno na DAZN-u (UTC): 17:00 The Aftermath (DAZN 5); 19:50 FC Tevragh-Zeina vs. Kaedi FC (DAZN 1); 20:00 Chelsea vs. Aston Villa (DAZN 2); 21:00 Garcia vs. Teofimo: Launch Press Conference (DAZN 4); 21:00 Detroit Mercy @ Michigan (DAZN 5); 22:00 NFL Fantasy Live (DAZN 4)</desc>
+Istodobno na DAZN-u (UTC): 17:00 The Aftermath (DAZN 5); 19:50 FC Tevragh-Zeina vs. Kaedi FC (DAZN 1); 20:00 Chelsea vs. Aston Villa (DAZN 2); 20:00 Athletic Club vs. Real Betis (DAZN 4); 21:00 Garcia vs. Teofimo: Launch Press Conference (DAZN 5); 21:00 Detroit Mercy @ Michigan (DAZN 6); 22:00 NFL Fantasy Live (DAZN 5)</desc>
     <category lang="en">Football</category>
   </programme>
-  <programme start="20261222003000 +0000" stop="20261222024500 +0000" channel="CA| DAZN 3 HD">
+  <programme start="20261222003000 +0000" stop="20261222030000 +0000" channel="CA| DAZN 3 HD">
     <title lang="en">Division di Honor - Aruba: Estrella vs. RCA</title>
     <desc lang="en">Watch Soccer action as Estrella takes on Racing Club Aruba
-(Kraj procijenjen.)
 
 Istodobno na DAZN-u (UTC): 23:00 Cal Baptist @ Purdue (DAZN 1); 00:00 Alabama vs. Iowa (DAZN 2); 01:00 Manningcast | MNF with Peyton &amp; Eli: Patriots @ Chiefs (DAZN 4); 01:00 MNF Playbook | Patriots @ Chiefs (DAZN 5); 01:15 Patriots @ Chiefs (DAZN 6); 01:15 Patriots @ Chiefs (In French) (DAZN 7)</desc>
     <category lang="en">Soccer</category>
@@ -5643,15 +5646,15 @@ Istodobno na DAZN-u (UTC): 15:00 Purdue-Fort Wayne @ Wisconsin (DAZN 1); 15:00 Y
     <desc lang="en">Watch Soccer action as Riyadi Abbasiya takes on Al Ansar
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:00 Inter Star vs. Le Messager (DAZN 1); 12:00 Gombessa Sport vs. Ngazi Sport (DAZN 2); 12:30 KS Korabi vs. FK Kukësi (DAZN 4); 12:30 KF Laçi vs. KF Skënderbeu (DAZN 5); 14:00 Jake Paul vs. Doumbe: Weigh-In (DAZN 6); 14:00 DFC8 vs. Pius Njawe (DAZN 7)</desc>
+Istodobno na DAZN-u (UTC): 12:00 Inter Star vs. Le Messager (DAZN 1); 12:00 Gombessa Sport vs. Ngazi Sport (DAZN 2); 12:30 KF Tirana vs. AF Elbasani (DAZN 4); 12:30 KS Korabi vs. FK Kukësi (DAZN 5); 12:30 KF Laçi vs. KF Skënderbeu (DAZN 6); 14:00 Jake Paul vs. Doumbe: Weigh-In (DAZN 7); 14:00 DFC8 vs. Pius Njawe (DAZN 8)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261223153000 +0000" stop="20261223174500 +0000" channel="CA| DAZN 3 HD">
-    <title lang="en">Ligue 1 - Burkina Faso: US Forces Armées vs. Rahimo FC</title>
-    <desc lang="en">Watch Soccer action as USFA takes on Rahimo
+    <title lang="en">Ligue 1 - Burkina Faso: Vitesse FC vs. Salitas FC</title>
+    <desc lang="en">Watch Soccer action as Salitas takes on Vitesse
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 14:00 DFC8 vs. Pius Njawe (DAZN 7); 15:30 Réal du Faso vs. Sporting Cascades (DAZN 1); 15:30 US Comoé vs. RC Kadiogo (DAZN 2); 15:30 Vitesse FC vs. Salitas FC (DAZN 4); 15:30 ASF Bobo vs. AS Maaya (DAZN 5); 15:30 Majestic FC vs. ASFA Yennenga (DAZN 6); 16:00 USFAS vs. Réal Bamako (DAZN 8); 17:00 Legia Warszawa vs. Strasbourg (DAZN 7); 17:00 Galatasaray vs. KK Cibona (DAZN 9); 17:30 KF Vllaznia vs. Vora FK (DAZN 10); 17:30 Bnei Herzliya vs. Joventut (DAZN 11); 17:30 KF Tirana vs. AF Elbasani (DAZN 12); 17:30 Porto vs. Bonn (DAZN 13)</desc>
+Istodobno na DAZN-u (UTC): 14:00 DFC8 vs. Pius Njawe (DAZN 8); 15:30 Réal du Faso vs. Sporting Cascades (DAZN 1); 15:30 US Forces Armées vs. Rahimo FC (DAZN 2); 15:30 ASF Bobo vs. AS Maaya (DAZN 4); 15:30 Majestic FC vs. ASFA Yennenga (DAZN 5); 16:00 USFAS vs. Réal Bamako (DAZN 6); 17:00 Legia Warszawa vs. Strasbourg (DAZN 7); 17:00 Galatasaray vs. KK Cibona (DAZN 8); 17:30 KF Vllaznia vs. Vora FK (DAZN 9); 17:30 Bnei Herzliya vs. Joventut (DAZN 10); 17:30 Porto vs. Bonn (DAZN 11)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261223193000 +0000" stop="20261223214500 +0000" channel="CA| DAZN 3 HD">
@@ -5659,7 +5662,7 @@ Istodobno na DAZN-u (UTC): 14:00 DFC8 vs. Pius Njawe (DAZN 7); 15:30 Réal du Fa
     <desc lang="en">Watch Basketball action as BK Pardubice takes on Reggiana
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 17:30 KF Vllaznia vs. Vora FK (DAZN 10); 17:30 Bnei Herzliya vs. Joventut (DAZN 11); 17:30 KF Tirana vs. AF Elbasani (DAZN 12); 17:30 Porto vs. Bonn (DAZN 13); 19:00 Rasta Vechta vs. Spartak Subotica (DAZN 1); 19:00 Cholet vs. Hapoel Holon (DAZN 2); 19:30 Malaga vs. Juventus (DAZN 4)</desc>
+Istodobno na DAZN-u (UTC): 17:30 KF Vllaznia vs. Vora FK (DAZN 9); 17:30 Bnei Herzliya vs. Joventut (DAZN 10); 17:30 Porto vs. Bonn (DAZN 11); 19:00 Rasta Vechta vs. Spartak Subotica (DAZN 1); 19:00 Cholet vs. Hapoel Holon (DAZN 2); 19:30 Malaga vs. Juventus (DAZN 4)</desc>
     <category lang="en">Basketball</category>
   </programme>
   <programme start="20261224010000 +0000" stop="20261224031500 +0000" channel="CA| DAZN 3 HD">
@@ -5670,12 +5673,12 @@ Istodobno na DAZN-u (UTC): 17:30 KF Vllaznia vs. Vora FK (DAZN 10); 17:30 Bnei H
 Istodobno na DAZN-u (UTC): 23:00 Marquette @ Butler (DAZN 1); 01:00 Final: 2nd Leg | Somos La Unión vs. San Ramón (DAZN 2)</desc>
     <category lang="en">Basketball</category>
   </programme>
-  <programme start="20261224173000 +0000" stop="20261224194500 +0000" channel="CA| DAZN 3 HD">
-    <title lang="en">Superliga - Albania : FC Dinamo vs. KF Tirana</title>
-    <desc lang="en">Watch Soccer action as Tirana takes on Dinamo City
+  <programme start="20261224153000 +0000" stop="20261224174500 +0000" channel="CA| DAZN 3 HD">
+    <title lang="en">Ligue 1 - Burkina Faso: CFFEB vs. FocuSport FC</title>
+    <desc lang="en">Watch Soccer action as Focusport FC takes on CFFEB
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 15:30 AS Sonabel vs. AS Douanes (DAZN 1); 15:30 CFFEB vs. FocuSport FC (DAZN 2); 17:30 KF Teuta vs. KF Egnatia (DAZN 4); 18:00 Jake Paul vs. Doumbe (DAZN 1)</desc>
+Istodobno na DAZN-u (UTC): 15:30 AS Sonabel vs. AS Douanes (DAZN 1); 15:30 US Comoé vs. RC Kadiogo (DAZN 2); 17:30 FC Dinamo vs. KF Tirana (DAZN 4); 17:30 KF Teuta vs. KF Egnatia (DAZN 5)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261225124500 +0000" stop="20261225150000 +0000" channel="CA| DAZN 3 HD">
@@ -5708,27 +5711,19 @@ Istodobno na DAZN-u (UTC): 11:00 Dirçəliş FK vs. Araz-Naxçıvan PFK (DAZN 2)
 Istodobno na DAZN-u (UTC): 15:00 Melka Nono vs. Menge (DAZN 1); 16:30 TMT FA vs. Colley Stars FC (DAZN 2); 17:00 ASC Police vs. ASC SNIM (DAZN 3); 17:00 The Aftermath (DAZN 5)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20261221210000 +0000" stop="20261221214154 +0000" channel="CA| DAZN 4 HD">
-    <title lang="en">Golden Boy Promotions: Garcia vs. Teofimo: Launch Press Conference</title>
-    <desc lang="en">Ryan Garcia and Teofimo Lopez face the media ahead of their must-watch showdown in February, 2027.
-
-Istodobno na DAZN-u (UTC): 19:50 FC Tevragh-Zeina vs. Kaedi FC (DAZN 1); 20:00 Chelsea vs. Aston Villa (DAZN 2); 20:00 NFL Live (DAZN 3); 21:00 Detroit Mercy @ Michigan (DAZN 5)</desc>
-    <category lang="en">Boxing</category>
-  </programme>
-  <programme start="20261221220000 +0000" stop="20261221231500 +0000" channel="CA| DAZN 4 HD">
-    <title lang="en">NFL Fantasy Live</title>
-    <sub-title lang="en">NFL Game Pass</sub-title>
-    <desc lang="en">Join the panel on NFL Fantasy Live for all the latest expert advice and projections.
-
-Istodobno na DAZN-u (UTC): 19:50 FC Tevragh-Zeina vs. Kaedi FC (DAZN 1); 20:00 Chelsea vs. Aston Villa (DAZN 2); 20:00 NFL Live (DAZN 3); 21:00 Detroit Mercy @ Michigan (DAZN 5); 23:00 Cal Baptist @ Purdue (DAZN 1)</desc>
-    <category lang="en">Football</category>
-  </programme>
-  <programme start="20261222010000 +0000" stop="20261222043000 +0000" channel="CA| DAZN 4 HD">
-    <title lang="en">NFL Game Pass: Manningcast | MNF with Peyton &amp; Eli: Patriots @ Chiefs</title>
-    <desc lang="en">Monday Night Football With Peyton &amp; Eli (Manningcast) (CANADA)
+  <programme start="20261221200000 +0000" stop="20261221221500 +0000" channel="CA| DAZN 4 HD">
+    <title lang="en">LALIGA EA Sports: Athletic Club vs. Real Betis</title>
+    <desc lang="en">Watch the latest LALIGA EA Sports highlights, by enjoying the best of the Matchday 17 game between Athletic Club and Real Betis
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 23:00 Cal Baptist @ Purdue (DAZN 1); 00:00 Alabama vs. Iowa (DAZN 2); 00:30 Estrella vs. RCA (DAZN 3); 01:00 MNF Playbook | Patriots @ Chiefs (DAZN 5); 01:15 Patriots @ Chiefs (DAZN 6); 01:15 Patriots @ Chiefs (In French) (DAZN 7)</desc>
+Istodobno na DAZN-u (UTC): 17:00 The Aftermath (DAZN 5); 19:50 FC Tevragh-Zeina vs. Kaedi FC (DAZN 1); 20:00 Chelsea vs. Aston Villa (DAZN 2); 20:00 NFL Live (DAZN 3); 21:00 Garcia vs. Teofimo: Launch Press Conference (DAZN 5); 21:00 Detroit Mercy @ Michigan (DAZN 6); 22:00 NFL Fantasy Live (DAZN 5)</desc>
+    <category lang="en">Soccer</category>
+  </programme>
+  <programme start="20261222010000 +0000" stop="20261222042734 +0000" channel="CA| DAZN 4 HD">
+    <title lang="en">NFL Game Pass: Manningcast | MNF with Peyton &amp; Eli: Patriots @ Chiefs</title>
+    <desc lang="en">Monday Night Football With Peyton &amp; Eli (Manningcast) (CANADA)
+
+Istodobno na DAZN-u (UTC): 23:00 Cal Baptist @ Purdue (DAZN 1); 00:00 Alabama vs. Iowa (DAZN 2); 00:30 Estrella vs. RCA (DAZN 3); 01:00 MNF Playbook | Patriots @ Chiefs (DAZN 5); 01:15 Patriots @ Chiefs (DAZN 6); 01:15 Patriots @ Chiefs (In French) (DAZN 7); 04:15 NFL GameDay Final (DAZN 1)</desc>
     <category lang="en">Football</category>
   </programme>
   <programme start="20261222140000 +0000" stop="20261222161500 +0000" channel="CA| DAZN 4 HD">
@@ -5748,19 +5743,19 @@ Istodobno na DAZN-u (UTC): 15:00 Purdue-Fort Wayne @ Wisconsin (DAZN 1); 15:00 Y
     <category lang="en">Basketball</category>
   </programme>
   <programme start="20261223123000 +0000" stop="20261223144500 +0000" channel="CA| DAZN 4 HD">
-    <title lang="en">1st Division - Albania: KS Korabi vs. FK Kukësi</title>
-    <desc lang="en">Watch Soccer action as Korabi Peshkopi takes on Kukësi
+    <title lang="en">Superliga - Albania : KF Tirana vs. AF Elbasani</title>
+    <desc lang="en">Watch Soccer action as Partizani Tirana takes on AF Elbasani
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:00 Inter Star vs. Le Messager (DAZN 1); 12:00 Gombessa Sport vs. Ngazi Sport (DAZN 2); 12:15 Riyadi Abbasiyah vs. Al Ansar (DAZN 3); 12:30 KF Laçi vs. KF Skënderbeu (DAZN 5); 14:00 Jake Paul vs. Doumbe: Weigh-In (DAZN 6); 14:00 DFC8 vs. Pius Njawe (DAZN 7)</desc>
+Istodobno na DAZN-u (UTC): 12:00 Inter Star vs. Le Messager (DAZN 1); 12:00 Gombessa Sport vs. Ngazi Sport (DAZN 2); 12:15 Riyadi Abbasiyah vs. Al Ansar (DAZN 3); 12:30 KS Korabi vs. FK Kukësi (DAZN 5); 12:30 KF Laçi vs. KF Skënderbeu (DAZN 6); 14:00 Jake Paul vs. Doumbe: Weigh-In (DAZN 7); 14:00 DFC8 vs. Pius Njawe (DAZN 8)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261223153000 +0000" stop="20261223174500 +0000" channel="CA| DAZN 4 HD">
-    <title lang="en">Ligue 1 - Burkina Faso: Vitesse FC vs. Salitas FC</title>
-    <desc lang="en">Watch Soccer action as Salitas takes on Vitesse
+    <title lang="en">Ligue 1 - Burkina Faso: ASF Bobo vs. AS Maaya</title>
+    <desc lang="en">Watch Soccer action as AS Maaya takes on ASFB
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 14:00 DFC8 vs. Pius Njawe (DAZN 7); 15:30 Réal du Faso vs. Sporting Cascades (DAZN 1); 15:30 US Comoé vs. RC Kadiogo (DAZN 2); 15:30 US Forces Armées vs. Rahimo FC (DAZN 3); 15:30 ASF Bobo vs. AS Maaya (DAZN 5); 15:30 Majestic FC vs. ASFA Yennenga (DAZN 6); 16:00 USFAS vs. Réal Bamako (DAZN 8); 17:00 Legia Warszawa vs. Strasbourg (DAZN 7); 17:00 Galatasaray vs. KK Cibona (DAZN 9); 17:30 KF Vllaznia vs. Vora FK (DAZN 10); 17:30 Bnei Herzliya vs. Joventut (DAZN 11); 17:30 KF Tirana vs. AF Elbasani (DAZN 12); 17:30 Porto vs. Bonn (DAZN 13)</desc>
+Istodobno na DAZN-u (UTC): 14:00 DFC8 vs. Pius Njawe (DAZN 8); 15:30 Réal du Faso vs. Sporting Cascades (DAZN 1); 15:30 US Forces Armées vs. Rahimo FC (DAZN 2); 15:30 Vitesse FC vs. Salitas FC (DAZN 3); 15:30 Majestic FC vs. ASFA Yennenga (DAZN 5); 16:00 USFAS vs. Réal Bamako (DAZN 6); 17:00 Legia Warszawa vs. Strasbourg (DAZN 7); 17:00 Galatasaray vs. KK Cibona (DAZN 8); 17:30 KF Vllaznia vs. Vora FK (DAZN 9); 17:30 Bnei Herzliya vs. Joventut (DAZN 10); 17:30 Porto vs. Bonn (DAZN 11)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261223193000 +0000" stop="20261223214500 +0000" channel="CA| DAZN 4 HD">
@@ -5768,15 +5763,15 @@ Istodobno na DAZN-u (UTC): 14:00 DFC8 vs. Pius Njawe (DAZN 7); 15:30 Réal du Fa
     <desc lang="en">Watch Basketball action as Juventus takes on Malaga
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 17:30 KF Vllaznia vs. Vora FK (DAZN 10); 17:30 Bnei Herzliya vs. Joventut (DAZN 11); 17:30 KF Tirana vs. AF Elbasani (DAZN 12); 17:30 Porto vs. Bonn (DAZN 13); 19:00 Rasta Vechta vs. Spartak Subotica (DAZN 1); 19:00 Cholet vs. Hapoel Holon (DAZN 2); 19:30 BK Pardubice vs. Reggiana (DAZN 3)</desc>
+Istodobno na DAZN-u (UTC): 17:30 KF Vllaznia vs. Vora FK (DAZN 9); 17:30 Bnei Herzliya vs. Joventut (DAZN 10); 17:30 Porto vs. Bonn (DAZN 11); 19:00 Rasta Vechta vs. Spartak Subotica (DAZN 1); 19:00 Cholet vs. Hapoel Holon (DAZN 2); 19:30 BK Pardubice vs. Reggiana (DAZN 3)</desc>
     <category lang="en">Basketball</category>
   </programme>
   <programme start="20261224173000 +0000" stop="20261224194500 +0000" channel="CA| DAZN 4 HD">
-    <title lang="en">Superliga - Albania : KF Teuta vs. KF Egnatia</title>
-    <desc lang="en">Watch Soccer action as KF Teuta takes on Egnatia Rrogozhinë
+    <title lang="en">Superliga - Albania : FC Dinamo vs. KF Tirana</title>
+    <desc lang="en">Watch Soccer action as Tirana takes on Dinamo City
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 15:30 AS Sonabel vs. AS Douanes (DAZN 1); 15:30 CFFEB vs. FocuSport FC (DAZN 2); 17:30 FC Dinamo vs. KF Tirana (DAZN 3); 18:00 Jake Paul vs. Doumbe (DAZN 1)</desc>
+Istodobno na DAZN-u (UTC): 15:30 AS Sonabel vs. AS Douanes (DAZN 1); 15:30 US Comoé vs. RC Kadiogo (DAZN 2); 15:30 CFFEB vs. FocuSport FC (DAZN 3); 17:30 KF Teuta vs. KF Egnatia (DAZN 5); 19:00 Jake Paul vs. Doumbe (DAZN 1)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261225125000 +0000" stop="20261225150500 +0000" channel="CA| DAZN 4 HD">
@@ -5792,22 +5787,29 @@ Istodobno na DAZN-u (UTC): 12:30 Ministry of Education Cup (DAZN 1); 12:45 Al Sh
     <sub-title lang="en">NFL Game Pass</sub-title>
     <desc lang="en">Action from the 2026 Season on NFL Game Pass on DAZN.
 
-Istodobno na DAZN-u (UTC): 15:00 Melka Nono vs. Menge (DAZN 1); 16:30 TMT FA vs. Colley Stars FC (DAZN 2); 17:00 ASC Police vs. ASC SNIM (DAZN 3); 17:00 Wolfsburg vs. Union Berlin (DAZN 4); 19:50 FC Tevragh-Zeina vs. Kaedi FC (DAZN 1); 20:00 Chelsea vs. Aston Villa (DAZN 2); 20:00 NFL Live (DAZN 3)</desc>
+Istodobno na DAZN-u (UTC): 15:00 Melka Nono vs. Menge (DAZN 1); 16:30 TMT FA vs. Colley Stars FC (DAZN 2); 17:00 ASC Police vs. ASC SNIM (DAZN 3); 17:00 Wolfsburg vs. Union Berlin (DAZN 4); 19:50 FC Tevragh-Zeina vs. Kaedi FC (DAZN 1); 20:00 Chelsea vs. Aston Villa (DAZN 2); 20:00 NFL Live (DAZN 3); 20:00 Athletic Club vs. Real Betis (DAZN 4)</desc>
     <category lang="en">Football</category>
   </programme>
-  <programme start="20261221210000 +0000" stop="20261222003000 +0000" channel="CA| DAZN 5 HD">
-    <title lang="en">NCAA Men's Basketball: Detroit Mercy @ Michigan</title>
-    <desc lang="en">Watch Basketball action as Michigan takes on Detroit Mercy
+  <programme start="20261221210000 +0000" stop="20261221214154 +0000" channel="CA| DAZN 5 HD">
+    <title lang="en">Golden Boy Promotions: Garcia vs. Teofimo: Launch Press Conference</title>
+    <desc lang="en">Ryan Garcia and Teofimo Lopez face the media ahead of their must-watch showdown in February, 2027.
 
-Istodobno na DAZN-u (UTC): 19:50 FC Tevragh-Zeina vs. Kaedi FC (DAZN 1); 20:00 Chelsea vs. Aston Villa (DAZN 2); 20:00 NFL Live (DAZN 3); 21:00 Garcia vs. Teofimo: Launch Press Conference (DAZN 4); 22:00 NFL Fantasy Live (DAZN 4); 23:00 Cal Baptist @ Purdue (DAZN 1); 00:00 Alabama vs. Iowa (DAZN 2)</desc>
-    <category lang="en">Basketball</category>
+Istodobno na DAZN-u (UTC): 19:50 FC Tevragh-Zeina vs. Kaedi FC (DAZN 1); 20:00 Chelsea vs. Aston Villa (DAZN 2); 20:00 NFL Live (DAZN 3); 20:00 Athletic Club vs. Real Betis (DAZN 4); 21:00 Detroit Mercy @ Michigan (DAZN 6)</desc>
+    <category lang="en">Boxing</category>
   </programme>
-  <programme start="20261222010000 +0000" stop="20261222043000 +0000" channel="CA| DAZN 5 HD">
+  <programme start="20261221220000 +0000" stop="20261221231500 +0000" channel="CA| DAZN 5 HD">
+    <title lang="en">NFL Fantasy Live</title>
+    <sub-title lang="en">NFL Game Pass</sub-title>
+    <desc lang="en">Join the panel on NFL Fantasy Live for all the latest expert advice and projections.
+
+Istodobno na DAZN-u (UTC): 19:50 FC Tevragh-Zeina vs. Kaedi FC (DAZN 1); 20:00 Chelsea vs. Aston Villa (DAZN 2); 20:00 NFL Live (DAZN 3); 20:00 Athletic Club vs. Real Betis (DAZN 4); 21:00 Detroit Mercy @ Michigan (DAZN 6); 23:00 Cal Baptist @ Purdue (DAZN 1)</desc>
+    <category lang="en">Football</category>
+  </programme>
+  <programme start="20261222010000 +0000" stop="20261222045410 +0000" channel="CA| DAZN 5 HD">
     <title lang="en">NFL Game Pass: MNF Playbook | Patriots @ Chiefs</title>
     <desc lang="en">Monday Night Football: Playbook (CANADA)
-(Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 23:00 Cal Baptist @ Purdue (DAZN 1); 00:00 Alabama vs. Iowa (DAZN 2); 00:30 Estrella vs. RCA (DAZN 3); 01:00 Manningcast | MNF with Peyton &amp; Eli: Patriots @ Chiefs (DAZN 4); 01:15 Patriots @ Chiefs (DAZN 6); 01:15 Patriots @ Chiefs (In French) (DAZN 7)</desc>
+Istodobno na DAZN-u (UTC): 23:00 Cal Baptist @ Purdue (DAZN 1); 00:00 Alabama vs. Iowa (DAZN 2); 00:30 Estrella vs. RCA (DAZN 3); 01:00 Manningcast | MNF with Peyton &amp; Eli: Patriots @ Chiefs (DAZN 4); 01:15 Patriots @ Chiefs (DAZN 6); 01:15 Patriots @ Chiefs (In French) (DAZN 7); 04:15 NFL GameDay Final (DAZN 1)</desc>
     <category lang="en">Football</category>
   </programme>
   <programme start="20261222183000 +0000" stop="20261222204500 +0000" channel="CA| DAZN 5 HD">
@@ -5819,27 +5821,41 @@ Istodobno na DAZN-u (UTC): 17:00 Nanterre 92 vs. Trabzonspor Basketbol (DAZN 3);
     <category lang="en">Basketball</category>
   </programme>
   <programme start="20261223123000 +0000" stop="20261223144500 +0000" channel="CA| DAZN 5 HD">
-    <title lang="en">Superliga - Albania : KF Laçi vs. KF Skënderbeu</title>
-    <desc lang="en">Watch Soccer action as Laçi takes on Skënderbeu Korçë
+    <title lang="en">1st Division - Albania: KS Korabi vs. FK Kukësi</title>
+    <desc lang="en">Watch Soccer action as Korabi Peshkopi takes on Kukësi
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:00 Inter Star vs. Le Messager (DAZN 1); 12:00 Gombessa Sport vs. Ngazi Sport (DAZN 2); 12:15 Riyadi Abbasiyah vs. Al Ansar (DAZN 3); 12:30 KS Korabi vs. FK Kukësi (DAZN 4); 14:00 Jake Paul vs. Doumbe: Weigh-In (DAZN 6); 14:00 DFC8 vs. Pius Njawe (DAZN 7)</desc>
+Istodobno na DAZN-u (UTC): 12:00 Inter Star vs. Le Messager (DAZN 1); 12:00 Gombessa Sport vs. Ngazi Sport (DAZN 2); 12:15 Riyadi Abbasiyah vs. Al Ansar (DAZN 3); 12:30 KF Tirana vs. AF Elbasani (DAZN 4); 12:30 KF Laçi vs. KF Skënderbeu (DAZN 6); 14:00 Jake Paul vs. Doumbe: Weigh-In (DAZN 7); 14:00 DFC8 vs. Pius Njawe (DAZN 8)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261223153000 +0000" stop="20261223174500 +0000" channel="CA| DAZN 5 HD">
-    <title lang="en">Ligue 1 - Burkina Faso: ASF Bobo vs. AS Maaya</title>
-    <desc lang="en">Watch Soccer action as AS Maaya takes on ASFB
+    <title lang="en">Ligue 1 - Burkina Faso: Majestic FC vs. ASFA Yennenga</title>
+    <desc lang="en">Watch Soccer action as Majestic takes on ASFA-Yennenga
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 14:00 DFC8 vs. Pius Njawe (DAZN 7); 15:30 Réal du Faso vs. Sporting Cascades (DAZN 1); 15:30 US Comoé vs. RC Kadiogo (DAZN 2); 15:30 US Forces Armées vs. Rahimo FC (DAZN 3); 15:30 Vitesse FC vs. Salitas FC (DAZN 4); 15:30 Majestic FC vs. ASFA Yennenga (DAZN 6); 16:00 USFAS vs. Réal Bamako (DAZN 8); 17:00 Legia Warszawa vs. Strasbourg (DAZN 7); 17:00 Galatasaray vs. KK Cibona (DAZN 9); 17:30 KF Vllaznia vs. Vora FK (DAZN 10); 17:30 Bnei Herzliya vs. Joventut (DAZN 11); 17:30 KF Tirana vs. AF Elbasani (DAZN 12); 17:30 Porto vs. Bonn (DAZN 13)</desc>
+Istodobno na DAZN-u (UTC): 14:00 DFC8 vs. Pius Njawe (DAZN 8); 15:30 Réal du Faso vs. Sporting Cascades (DAZN 1); 15:30 US Forces Armées vs. Rahimo FC (DAZN 2); 15:30 Vitesse FC vs. Salitas FC (DAZN 3); 15:30 ASF Bobo vs. AS Maaya (DAZN 4); 16:00 USFAS vs. Réal Bamako (DAZN 6); 17:00 Legia Warszawa vs. Strasbourg (DAZN 7); 17:00 Galatasaray vs. KK Cibona (DAZN 8); 17:30 KF Vllaznia vs. Vora FK (DAZN 9); 17:30 Bnei Herzliya vs. Joventut (DAZN 10); 17:30 Porto vs. Bonn (DAZN 11)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20261222011500 +0000" stop="20261222044500 +0000" channel="CA| DAZN 6 HD">
-    <title lang="en">NFL Game Pass: Patriots @ Chiefs</title>
-    <desc lang="en">The Kansas City Chiefs takes on The New England Patriots in NFL 26/27 action that promises fireworks. Can the Chiefs maintain their powerful offense, or will the Patriots find a way to control the game? This showdown features two sides hungry for victory. Witness every thrilling moment unfold live!
+  <programme start="20261224173000 +0000" stop="20261224194500 +0000" channel="CA| DAZN 5 HD">
+    <title lang="en">Superliga - Albania : KF Teuta vs. KF Egnatia</title>
+    <desc lang="en">Watch Soccer action as KF Teuta takes on Egnatia Rrogozhinë
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 23:00 Cal Baptist @ Purdue (DAZN 1); 00:00 Alabama vs. Iowa (DAZN 2); 00:30 Estrella vs. RCA (DAZN 3); 01:00 Manningcast | MNF with Peyton &amp; Eli: Patriots @ Chiefs (DAZN 4); 01:00 MNF Playbook | Patriots @ Chiefs (DAZN 5); 01:15 Patriots @ Chiefs (In French) (DAZN 7)</desc>
+Istodobno na DAZN-u (UTC): 15:30 AS Sonabel vs. AS Douanes (DAZN 1); 15:30 US Comoé vs. RC Kadiogo (DAZN 2); 15:30 CFFEB vs. FocuSport FC (DAZN 3); 17:30 FC Dinamo vs. KF Tirana (DAZN 4); 19:00 Jake Paul vs. Doumbe (DAZN 1)</desc>
+    <category lang="en">Soccer</category>
+  </programme>
+  <programme start="20261221210000 +0000" stop="20261222003000 +0000" channel="CA| DAZN 6 HD">
+    <title lang="en">NCAA Men's Basketball: Detroit Mercy @ Michigan</title>
+    <desc lang="en">Watch Basketball action as Michigan takes on Detroit Mercy
+
+Istodobno na DAZN-u (UTC): 19:50 FC Tevragh-Zeina vs. Kaedi FC (DAZN 1); 20:00 Chelsea vs. Aston Villa (DAZN 2); 20:00 NFL Live (DAZN 3); 20:00 Athletic Club vs. Real Betis (DAZN 4); 21:00 Garcia vs. Teofimo: Launch Press Conference (DAZN 5); 22:00 NFL Fantasy Live (DAZN 5); 23:00 Cal Baptist @ Purdue (DAZN 1); 00:00 Alabama vs. Iowa (DAZN 2)</desc>
+    <category lang="en">Basketball</category>
+  </programme>
+  <programme start="20261222011500 +0000" stop="20261222042434 +0000" channel="CA| DAZN 6 HD">
+    <title lang="en">NFL Game Pass: Patriots @ Chiefs</title>
+    <desc lang="en">The Kansas City Chiefs takes on The New England Patriots in NFL 26/27 action that promises fireworks. Can the Chiefs maintain their powerful offense, or will the Patriots find a way to control the game? This showdown features two sides hungry for victory. Witness every thrilling moment unfold live!
+
+Istodobno na DAZN-u (UTC): 23:00 Cal Baptist @ Purdue (DAZN 1); 00:00 Alabama vs. Iowa (DAZN 2); 00:30 Estrella vs. RCA (DAZN 3); 01:00 Manningcast | MNF with Peyton &amp; Eli: Patriots @ Chiefs (DAZN 4); 01:00 MNF Playbook | Patriots @ Chiefs (DAZN 5); 01:15 Patriots @ Chiefs (In French) (DAZN 7); 04:15 NFL GameDay Final (DAZN 1)</desc>
     <category lang="en">Football</category>
   </programme>
   <programme start="20261222183000 +0000" stop="20261222204500 +0000" channel="CA| DAZN 6 HD">
@@ -5850,28 +5866,27 @@ Istodobno na DAZN-u (UTC): 23:00 Cal Baptist @ Purdue (DAZN 1); 00:00 Alabama vs
 Istodobno na DAZN-u (UTC): 17:00 Nanterre 92 vs. Trabzonspor Basketbol (DAZN 3); 17:00 Sabah vs. Vilnius Rytas (DAZN 4); 17:30 Bamberg vs. Peristeri (DAZN 1); 17:30 Varese vs. UCAM Murcia (DAZN 2); 18:30 Antwerp Giants vs. AEK (DAZN 5); 19:00 Berlin vs. SK Slavia Prague (DAZN 7); 19:00 Bilbao vs. Igokea (DAZN 8); 20:00 Final | Inter vs. Lazio (DAZN 1)</desc>
     <category lang="en">Basketball</category>
   </programme>
-  <programme start="20261223140000 +0000" stop="20261223150000 +0000" channel="CA| DAZN 6 HD">
-    <title lang="en">Most Valuable Promotions: Jake Paul vs. Doumbe: Weigh-In</title>
-    <desc lang="en">Jake Paul and Cedric Doumbe step on the scales on the eve of their fight, which is the main event on the Most Valuable Promotions show at Coca Cola Arena in Dubai.
+  <programme start="20261223123000 +0000" stop="20261223144500 +0000" channel="CA| DAZN 6 HD">
+    <title lang="en">Superliga - Albania : KF Laçi vs. KF Skënderbeu</title>
+    <desc lang="en">Watch Soccer action as Laçi takes on Skënderbeu Korçë
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:00 Inter Star vs. Le Messager (DAZN 1); 12:00 Gombessa Sport vs. Ngazi Sport (DAZN 2); 12:15 Riyadi Abbasiyah vs. Al Ansar (DAZN 3); 12:30 KS Korabi vs. FK Kukësi (DAZN 4); 12:30 KF Laçi vs. KF Skënderbeu (DAZN 5); 14:00 DFC8 vs. Pius Njawe (DAZN 7)</desc>
-    <category lang="en">Boxing</category>
-  </programme>
-  <programme start="20261223153000 +0000" stop="20261223174500 +0000" channel="CA| DAZN 6 HD">
-    <title lang="en">Ligue 1 - Burkina Faso: Majestic FC vs. ASFA Yennenga</title>
-    <desc lang="en">Watch Soccer action as Majestic takes on ASFA-Yennenga
-(Kraj procijenjen.)
-
-Istodobno na DAZN-u (UTC): 14:00 DFC8 vs. Pius Njawe (DAZN 7); 15:30 Réal du Faso vs. Sporting Cascades (DAZN 1); 15:30 US Comoé vs. RC Kadiogo (DAZN 2); 15:30 US Forces Armées vs. Rahimo FC (DAZN 3); 15:30 Vitesse FC vs. Salitas FC (DAZN 4); 15:30 ASF Bobo vs. AS Maaya (DAZN 5); 16:00 USFAS vs. Réal Bamako (DAZN 8); 17:00 Legia Warszawa vs. Strasbourg (DAZN 7); 17:00 Galatasaray vs. KK Cibona (DAZN 9); 17:30 KF Vllaznia vs. Vora FK (DAZN 10); 17:30 Bnei Herzliya vs. Joventut (DAZN 11); 17:30 KF Tirana vs. AF Elbasani (DAZN 12); 17:30 Porto vs. Bonn (DAZN 13)</desc>
+Istodobno na DAZN-u (UTC): 12:00 Inter Star vs. Le Messager (DAZN 1); 12:00 Gombessa Sport vs. Ngazi Sport (DAZN 2); 12:15 Riyadi Abbasiyah vs. Al Ansar (DAZN 3); 12:30 KF Tirana vs. AF Elbasani (DAZN 4); 12:30 KS Korabi vs. FK Kukësi (DAZN 5); 14:00 Jake Paul vs. Doumbe: Weigh-In (DAZN 7); 14:00 DFC8 vs. Pius Njawe (DAZN 8)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20261222011500 +0000" stop="20261222044500 +0000" channel="CA| DAZN 7 HD">
-    <title lang="en">NFL Game Pass: Patriots @ Chiefs (In French)</title>
-    <desc lang="en">The Kansas City Chiefs takes on The New England Patriots in NFL 26/27 action that promises fireworks. Can the Chiefs maintain their powerful offense, or will the Patriots find a way to control the game? This showdown features two sides hungry for victory. Witness every thrilling moment unfold live!
+  <programme start="20261223160000 +0000" stop="20261223181500 +0000" channel="CA| DAZN 6 HD">
+    <title lang="en">Première Division - Mali: USFAS vs. Réal Bamako</title>
+    <desc lang="en">Watch Soccer action as USFAS Bamako takes on Réal Bamako
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 23:00 Cal Baptist @ Purdue (DAZN 1); 00:00 Alabama vs. Iowa (DAZN 2); 00:30 Estrella vs. RCA (DAZN 3); 01:00 Manningcast | MNF with Peyton &amp; Eli: Patriots @ Chiefs (DAZN 4); 01:00 MNF Playbook | Patriots @ Chiefs (DAZN 5); 01:15 Patriots @ Chiefs (DAZN 6)</desc>
+Istodobno na DAZN-u (UTC): 14:00 DFC8 vs. Pius Njawe (DAZN 8); 15:30 Réal du Faso vs. Sporting Cascades (DAZN 1); 15:30 US Forces Armées vs. Rahimo FC (DAZN 2); 15:30 Vitesse FC vs. Salitas FC (DAZN 3); 15:30 ASF Bobo vs. AS Maaya (DAZN 4); 15:30 Majestic FC vs. ASFA Yennenga (DAZN 5); 17:00 Legia Warszawa vs. Strasbourg (DAZN 7); 17:00 Galatasaray vs. KK Cibona (DAZN 8); 17:30 KF Vllaznia vs. Vora FK (DAZN 9); 17:30 Bnei Herzliya vs. Joventut (DAZN 10); 17:30 Porto vs. Bonn (DAZN 11)</desc>
+    <category lang="en">Soccer</category>
+  </programme>
+  <programme start="20261222011500 +0000" stop="20261222042541 +0000" channel="CA| DAZN 7 HD">
+    <title lang="en">NFL Game Pass: Patriots @ Chiefs (In French)</title>
+    <desc lang="en">The Kansas City Chiefs takes on The New England Patriots in NFL 26/27 action that promises fireworks. Can the Chiefs maintain their powerful offense, or will the Patriots find a way to control the game? This showdown features two sides hungry for victory. Witness every thrilling moment unfold live!
+
+Istodobno na DAZN-u (UTC): 23:00 Cal Baptist @ Purdue (DAZN 1); 00:00 Alabama vs. Iowa (DAZN 2); 00:30 Estrella vs. RCA (DAZN 3); 01:00 Manningcast | MNF with Peyton &amp; Eli: Patriots @ Chiefs (DAZN 4); 01:00 MNF Playbook | Patriots @ Chiefs (DAZN 5); 01:15 Patriots @ Chiefs (DAZN 6); 04:15 NFL GameDay Final (DAZN 1)</desc>
     <category lang="en">Football</category>
   </programme>
   <programme start="20261222190000 +0000" stop="20261222211500 +0000" channel="CA| DAZN 7 HD">
@@ -5882,20 +5897,20 @@ Istodobno na DAZN-u (UTC): 23:00 Cal Baptist @ Purdue (DAZN 1); 00:00 Alabama vs
 Istodobno na DAZN-u (UTC): 17:00 Nanterre 92 vs. Trabzonspor Basketbol (DAZN 3); 17:00 Sabah vs. Vilnius Rytas (DAZN 4); 17:30 Bamberg vs. Peristeri (DAZN 1); 17:30 Varese vs. UCAM Murcia (DAZN 2); 18:30 Antwerp Giants vs. AEK (DAZN 5); 18:30 Salon Vilpas Vikings vs. Szombathely (DAZN 6); 19:00 Bilbao vs. Igokea (DAZN 8); 20:00 Final | Inter vs. Lazio (DAZN 1); 21:00 Mississippi Valley State @ Ohio State (DAZN 2)</desc>
     <category lang="en">Basketball</category>
   </programme>
-  <programme start="20261223140000 +0000" stop="20261223161500 +0000" channel="CA| DAZN 7 HD">
-    <title lang="en">Ligue de Bangui - Central African Republic: DFC8 vs. Pius Njawe</title>
-    <desc lang="en">Watch Soccer action as Pius Njawe takes on DFC8
+  <programme start="20261223140000 +0000" stop="20261223150000 +0000" channel="CA| DAZN 7 HD">
+    <title lang="en">Most Valuable Promotions: Jake Paul vs. Doumbe: Weigh-In</title>
+    <desc lang="en">Jake Paul and Cedric Doumbe step on the scales on the eve of their fight, which is the main event on the Most Valuable Promotions show at Coca Cola Arena in Dubai.
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:00 Inter Star vs. Le Messager (DAZN 1); 12:00 Gombessa Sport vs. Ngazi Sport (DAZN 2); 12:15 Riyadi Abbasiyah vs. Al Ansar (DAZN 3); 12:30 KS Korabi vs. FK Kukësi (DAZN 4); 12:30 KF Laçi vs. KF Skënderbeu (DAZN 5); 14:00 Jake Paul vs. Doumbe: Weigh-In (DAZN 6); 15:30 Réal du Faso vs. Sporting Cascades (DAZN 1); 15:30 US Comoé vs. RC Kadiogo (DAZN 2); 15:30 US Forces Armées vs. Rahimo FC (DAZN 3); 15:30 Vitesse FC vs. Salitas FC (DAZN 4); 15:30 ASF Bobo vs. AS Maaya (DAZN 5); 15:30 Majestic FC vs. ASFA Yennenga (DAZN 6); 16:00 USFAS vs. Réal Bamako (DAZN 8)</desc>
-    <category lang="en">Soccer</category>
+Istodobno na DAZN-u (UTC): 12:00 Inter Star vs. Le Messager (DAZN 1); 12:00 Gombessa Sport vs. Ngazi Sport (DAZN 2); 12:15 Riyadi Abbasiyah vs. Al Ansar (DAZN 3); 12:30 KF Tirana vs. AF Elbasani (DAZN 4); 12:30 KS Korabi vs. FK Kukësi (DAZN 5); 12:30 KF Laçi vs. KF Skënderbeu (DAZN 6); 14:00 DFC8 vs. Pius Njawe (DAZN 8)</desc>
+    <category lang="en">Boxing</category>
   </programme>
   <programme start="20261223170000 +0000" stop="20261223191500 +0000" channel="CA| DAZN 7 HD">
     <title lang="en">Basketball Champions League: Legia Warszawa vs. Strasbourg</title>
     <desc lang="en">Watch Basketball action as Strasbourg takes on Legia Warszawa
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 15:30 Réal du Faso vs. Sporting Cascades (DAZN 1); 15:30 US Comoé vs. RC Kadiogo (DAZN 2); 15:30 US Forces Armées vs. Rahimo FC (DAZN 3); 15:30 Vitesse FC vs. Salitas FC (DAZN 4); 15:30 ASF Bobo vs. AS Maaya (DAZN 5); 15:30 Majestic FC vs. ASFA Yennenga (DAZN 6); 16:00 USFAS vs. Réal Bamako (DAZN 8); 17:00 Galatasaray vs. KK Cibona (DAZN 9); 17:30 KF Vllaznia vs. Vora FK (DAZN 10); 17:30 Bnei Herzliya vs. Joventut (DAZN 11); 17:30 KF Tirana vs. AF Elbasani (DAZN 12); 17:30 Porto vs. Bonn (DAZN 13); 19:00 Rasta Vechta vs. Spartak Subotica (DAZN 1); 19:00 Cholet vs. Hapoel Holon (DAZN 2)</desc>
+Istodobno na DAZN-u (UTC): 15:30 Réal du Faso vs. Sporting Cascades (DAZN 1); 15:30 US Forces Armées vs. Rahimo FC (DAZN 2); 15:30 Vitesse FC vs. Salitas FC (DAZN 3); 15:30 ASF Bobo vs. AS Maaya (DAZN 4); 15:30 Majestic FC vs. ASFA Yennenga (DAZN 5); 16:00 USFAS vs. Réal Bamako (DAZN 6); 17:00 Galatasaray vs. KK Cibona (DAZN 8); 17:30 KF Vllaznia vs. Vora FK (DAZN 9); 17:30 Bnei Herzliya vs. Joventut (DAZN 10); 17:30 Porto vs. Bonn (DAZN 11); 19:00 Rasta Vechta vs. Spartak Subotica (DAZN 1); 19:00 Cholet vs. Hapoel Holon (DAZN 2)</desc>
     <category lang="en">Basketball</category>
   </programme>
   <programme start="20261222190000 +0000" stop="20261222211500 +0000" channel="CA| DAZN 8 HD">
@@ -5906,52 +5921,44 @@ Istodobno na DAZN-u (UTC): 15:30 Réal du Faso vs. Sporting Cascades (DAZN 1); 1
 Istodobno na DAZN-u (UTC): 17:00 Nanterre 92 vs. Trabzonspor Basketbol (DAZN 3); 17:00 Sabah vs. Vilnius Rytas (DAZN 4); 17:30 Bamberg vs. Peristeri (DAZN 1); 17:30 Varese vs. UCAM Murcia (DAZN 2); 18:30 Antwerp Giants vs. AEK (DAZN 5); 18:30 Salon Vilpas Vikings vs. Szombathely (DAZN 6); 19:00 Berlin vs. SK Slavia Prague (DAZN 7); 20:00 Final | Inter vs. Lazio (DAZN 1); 21:00 Mississippi Valley State @ Ohio State (DAZN 2)</desc>
     <category lang="en">Basketball</category>
   </programme>
-  <programme start="20261223160000 +0000" stop="20261223181500 +0000" channel="CA| DAZN 8 HD">
-    <title lang="en">Première Division - Mali: USFAS vs. Réal Bamako</title>
-    <desc lang="en">Watch Soccer action as USFAS Bamako takes on Réal Bamako
+  <programme start="20261223140000 +0000" stop="20261223161500 +0000" channel="CA| DAZN 8 HD">
+    <title lang="en">Ligue de Bangui - Central African Republic: DFC8 vs. Pius Njawe</title>
+    <desc lang="en">Watch Soccer action as Pius Njawe takes on DFC8
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 14:00 DFC8 vs. Pius Njawe (DAZN 7); 15:30 Réal du Faso vs. Sporting Cascades (DAZN 1); 15:30 US Comoé vs. RC Kadiogo (DAZN 2); 15:30 US Forces Armées vs. Rahimo FC (DAZN 3); 15:30 Vitesse FC vs. Salitas FC (DAZN 4); 15:30 ASF Bobo vs. AS Maaya (DAZN 5); 15:30 Majestic FC vs. ASFA Yennenga (DAZN 6); 17:00 Legia Warszawa vs. Strasbourg (DAZN 7); 17:00 Galatasaray vs. KK Cibona (DAZN 9); 17:30 KF Vllaznia vs. Vora FK (DAZN 10); 17:30 Bnei Herzliya vs. Joventut (DAZN 11); 17:30 KF Tirana vs. AF Elbasani (DAZN 12); 17:30 Porto vs. Bonn (DAZN 13)</desc>
+Istodobno na DAZN-u (UTC): 12:00 Inter Star vs. Le Messager (DAZN 1); 12:00 Gombessa Sport vs. Ngazi Sport (DAZN 2); 12:15 Riyadi Abbasiyah vs. Al Ansar (DAZN 3); 12:30 KF Tirana vs. AF Elbasani (DAZN 4); 12:30 KS Korabi vs. FK Kukësi (DAZN 5); 12:30 KF Laçi vs. KF Skënderbeu (DAZN 6); 14:00 Jake Paul vs. Doumbe: Weigh-In (DAZN 7); 15:30 Réal du Faso vs. Sporting Cascades (DAZN 1); 15:30 US Forces Armées vs. Rahimo FC (DAZN 2); 15:30 Vitesse FC vs. Salitas FC (DAZN 3); 15:30 ASF Bobo vs. AS Maaya (DAZN 4); 15:30 Majestic FC vs. ASFA Yennenga (DAZN 5); 16:00 USFAS vs. Réal Bamako (DAZN 6)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20261223170000 +0000" stop="20261223191500 +0000" channel="CA| DAZN 9 HD">
+  <programme start="20261223170000 +0000" stop="20261223191500 +0000" channel="CA| DAZN 8 HD">
     <title lang="en">Basketball Champions League: Galatasaray vs. KK Cibona</title>
     <desc lang="en">Watch Basketball action as KK Cibona takes on Galatasaray
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 15:30 Réal du Faso vs. Sporting Cascades (DAZN 1); 15:30 US Comoé vs. RC Kadiogo (DAZN 2); 15:30 US Forces Armées vs. Rahimo FC (DAZN 3); 15:30 Vitesse FC vs. Salitas FC (DAZN 4); 15:30 ASF Bobo vs. AS Maaya (DAZN 5); 15:30 Majestic FC vs. ASFA Yennenga (DAZN 6); 16:00 USFAS vs. Réal Bamako (DAZN 8); 17:00 Legia Warszawa vs. Strasbourg (DAZN 7); 17:30 KF Vllaznia vs. Vora FK (DAZN 10); 17:30 Bnei Herzliya vs. Joventut (DAZN 11); 17:30 KF Tirana vs. AF Elbasani (DAZN 12); 17:30 Porto vs. Bonn (DAZN 13); 19:00 Rasta Vechta vs. Spartak Subotica (DAZN 1); 19:00 Cholet vs. Hapoel Holon (DAZN 2)</desc>
+Istodobno na DAZN-u (UTC): 15:30 Réal du Faso vs. Sporting Cascades (DAZN 1); 15:30 US Forces Armées vs. Rahimo FC (DAZN 2); 15:30 Vitesse FC vs. Salitas FC (DAZN 3); 15:30 ASF Bobo vs. AS Maaya (DAZN 4); 15:30 Majestic FC vs. ASFA Yennenga (DAZN 5); 16:00 USFAS vs. Réal Bamako (DAZN 6); 17:00 Legia Warszawa vs. Strasbourg (DAZN 7); 17:30 KF Vllaznia vs. Vora FK (DAZN 9); 17:30 Bnei Herzliya vs. Joventut (DAZN 10); 17:30 Porto vs. Bonn (DAZN 11); 19:00 Rasta Vechta vs. Spartak Subotica (DAZN 1); 19:00 Cholet vs. Hapoel Holon (DAZN 2)</desc>
     <category lang="en">Basketball</category>
   </programme>
-  <programme start="20261223173000 +0000" stop="20261223194500 +0000" channel="CA| DAZN 10 HD">
+  <programme start="20261223173000 +0000" stop="20261223194500 +0000" channel="CA| DAZN 9 HD">
     <title lang="en">Superliga - Albania : KF Vllaznia vs. Vora FK</title>
     <desc lang="en">Watch Soccer action as Vllaznia Shkodër takes on Vora
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 15:30 Réal du Faso vs. Sporting Cascades (DAZN 1); 15:30 US Comoé vs. RC Kadiogo (DAZN 2); 15:30 US Forces Armées vs. Rahimo FC (DAZN 3); 15:30 Vitesse FC vs. Salitas FC (DAZN 4); 15:30 ASF Bobo vs. AS Maaya (DAZN 5); 15:30 Majestic FC vs. ASFA Yennenga (DAZN 6); 16:00 USFAS vs. Réal Bamako (DAZN 8); 17:00 Legia Warszawa vs. Strasbourg (DAZN 7); 17:00 Galatasaray vs. KK Cibona (DAZN 9); 17:30 Bnei Herzliya vs. Joventut (DAZN 11); 17:30 KF Tirana vs. AF Elbasani (DAZN 12); 17:30 Porto vs. Bonn (DAZN 13); 19:00 Rasta Vechta vs. Spartak Subotica (DAZN 1); 19:00 Cholet vs. Hapoel Holon (DAZN 2); 19:30 BK Pardubice vs. Reggiana (DAZN 3); 19:30 Malaga vs. Juventus (DAZN 4)</desc>
+Istodobno na DAZN-u (UTC): 15:30 Réal du Faso vs. Sporting Cascades (DAZN 1); 15:30 US Forces Armées vs. Rahimo FC (DAZN 2); 15:30 Vitesse FC vs. Salitas FC (DAZN 3); 15:30 ASF Bobo vs. AS Maaya (DAZN 4); 15:30 Majestic FC vs. ASFA Yennenga (DAZN 5); 16:00 USFAS vs. Réal Bamako (DAZN 6); 17:00 Legia Warszawa vs. Strasbourg (DAZN 7); 17:00 Galatasaray vs. KK Cibona (DAZN 8); 17:30 Bnei Herzliya vs. Joventut (DAZN 10); 17:30 Porto vs. Bonn (DAZN 11); 19:00 Rasta Vechta vs. Spartak Subotica (DAZN 1); 19:00 Cholet vs. Hapoel Holon (DAZN 2); 19:30 BK Pardubice vs. Reggiana (DAZN 3); 19:30 Malaga vs. Juventus (DAZN 4)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20261223173000 +0000" stop="20261223194500 +0000" channel="CA| DAZN 11 HD">
+  <programme start="20261223173000 +0000" stop="20261223194500 +0000" channel="CA| DAZN 10 HD">
     <title lang="en">Basketball Champions League: Bnei Herzliya vs. Joventut</title>
     <desc lang="en">Watch Basketball action as Joventut takes on Bnei Herzliya
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 15:30 Réal du Faso vs. Sporting Cascades (DAZN 1); 15:30 US Comoé vs. RC Kadiogo (DAZN 2); 15:30 US Forces Armées vs. Rahimo FC (DAZN 3); 15:30 Vitesse FC vs. Salitas FC (DAZN 4); 15:30 ASF Bobo vs. AS Maaya (DAZN 5); 15:30 Majestic FC vs. ASFA Yennenga (DAZN 6); 16:00 USFAS vs. Réal Bamako (DAZN 8); 17:00 Legia Warszawa vs. Strasbourg (DAZN 7); 17:00 Galatasaray vs. KK Cibona (DAZN 9); 17:30 KF Vllaznia vs. Vora FK (DAZN 10); 17:30 KF Tirana vs. AF Elbasani (DAZN 12); 17:30 Porto vs. Bonn (DAZN 13); 19:00 Rasta Vechta vs. Spartak Subotica (DAZN 1); 19:00 Cholet vs. Hapoel Holon (DAZN 2); 19:30 BK Pardubice vs. Reggiana (DAZN 3); 19:30 Malaga vs. Juventus (DAZN 4)</desc>
+Istodobno na DAZN-u (UTC): 15:30 Réal du Faso vs. Sporting Cascades (DAZN 1); 15:30 US Forces Armées vs. Rahimo FC (DAZN 2); 15:30 Vitesse FC vs. Salitas FC (DAZN 3); 15:30 ASF Bobo vs. AS Maaya (DAZN 4); 15:30 Majestic FC vs. ASFA Yennenga (DAZN 5); 16:00 USFAS vs. Réal Bamako (DAZN 6); 17:00 Legia Warszawa vs. Strasbourg (DAZN 7); 17:00 Galatasaray vs. KK Cibona (DAZN 8); 17:30 KF Vllaznia vs. Vora FK (DAZN 9); 17:30 Porto vs. Bonn (DAZN 11); 19:00 Rasta Vechta vs. Spartak Subotica (DAZN 1); 19:00 Cholet vs. Hapoel Holon (DAZN 2); 19:30 BK Pardubice vs. Reggiana (DAZN 3); 19:30 Malaga vs. Juventus (DAZN 4)</desc>
     <category lang="en">Basketball</category>
   </programme>
-  <programme start="20261223173000 +0000" stop="20261223194500 +0000" channel="CA| DAZN 12 HD">
-    <title lang="en">Superliga - Albania : KF Tirana vs. AF Elbasani</title>
-    <desc lang="en">Watch Soccer action as Partizani Tirana takes on AF Elbasani
-(Kraj procijenjen.)
-
-Istodobno na DAZN-u (UTC): 15:30 Réal du Faso vs. Sporting Cascades (DAZN 1); 15:30 US Comoé vs. RC Kadiogo (DAZN 2); 15:30 US Forces Armées vs. Rahimo FC (DAZN 3); 15:30 Vitesse FC vs. Salitas FC (DAZN 4); 15:30 ASF Bobo vs. AS Maaya (DAZN 5); 15:30 Majestic FC vs. ASFA Yennenga (DAZN 6); 16:00 USFAS vs. Réal Bamako (DAZN 8); 17:00 Legia Warszawa vs. Strasbourg (DAZN 7); 17:00 Galatasaray vs. KK Cibona (DAZN 9); 17:30 KF Vllaznia vs. Vora FK (DAZN 10); 17:30 Bnei Herzliya vs. Joventut (DAZN 11); 17:30 Porto vs. Bonn (DAZN 13); 19:00 Rasta Vechta vs. Spartak Subotica (DAZN 1); 19:00 Cholet vs. Hapoel Holon (DAZN 2); 19:30 BK Pardubice vs. Reggiana (DAZN 3); 19:30 Malaga vs. Juventus (DAZN 4)</desc>
-    <category lang="en">Soccer</category>
-  </programme>
-  <programme start="20261223173000 +0000" stop="20261223194500 +0000" channel="CA| DAZN 13 HD">
+  <programme start="20261223173000 +0000" stop="20261223194500 +0000" channel="CA| DAZN 11 HD">
     <title lang="en">Basketball Champions League: Porto vs. Bonn</title>
     <desc lang="en">Watch Basketball action as Porto takes on Bonn
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 15:30 Réal du Faso vs. Sporting Cascades (DAZN 1); 15:30 US Comoé vs. RC Kadiogo (DAZN 2); 15:30 US Forces Armées vs. Rahimo FC (DAZN 3); 15:30 Vitesse FC vs. Salitas FC (DAZN 4); 15:30 ASF Bobo vs. AS Maaya (DAZN 5); 15:30 Majestic FC vs. ASFA Yennenga (DAZN 6); 16:00 USFAS vs. Réal Bamako (DAZN 8); 17:00 Legia Warszawa vs. Strasbourg (DAZN 7); 17:00 Galatasaray vs. KK Cibona (DAZN 9); 17:30 KF Vllaznia vs. Vora FK (DAZN 10); 17:30 Bnei Herzliya vs. Joventut (DAZN 11); 17:30 KF Tirana vs. AF Elbasani (DAZN 12); 19:00 Rasta Vechta vs. Spartak Subotica (DAZN 1); 19:00 Cholet vs. Hapoel Holon (DAZN 2); 19:30 BK Pardubice vs. Reggiana (DAZN 3); 19:30 Malaga vs. Juventus (DAZN 4)</desc>
+Istodobno na DAZN-u (UTC): 15:30 Réal du Faso vs. Sporting Cascades (DAZN 1); 15:30 US Forces Armées vs. Rahimo FC (DAZN 2); 15:30 Vitesse FC vs. Salitas FC (DAZN 3); 15:30 ASF Bobo vs. AS Maaya (DAZN 4); 15:30 Majestic FC vs. ASFA Yennenga (DAZN 5); 16:00 USFAS vs. Réal Bamako (DAZN 6); 17:00 Legia Warszawa vs. Strasbourg (DAZN 7); 17:00 Galatasaray vs. KK Cibona (DAZN 8); 17:30 KF Vllaznia vs. Vora FK (DAZN 9); 17:30 Bnei Herzliya vs. Joventut (DAZN 10); 19:00 Rasta Vechta vs. Spartak Subotica (DAZN 1); 19:00 Cholet vs. Hapoel Holon (DAZN 2); 19:30 BK Pardubice vs. Reggiana (DAZN 3); 19:30 Malaga vs. Juventus (DAZN 4)</desc>
     <category lang="en">Basketball</category>
   </programme>
   <programme start="20261221220000 +0000" stop="20261222030000 +0000" channel="CA| SPORTSNET WORLD EXTRA 1">
