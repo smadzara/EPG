@@ -4992,7 +4992,7 @@
   </programme>
   <programme start="20270103020000 +0000" stop="20270103030000 +0000" channel="US| BEIN SPORTS 2 HD">
     <title lang="en">Climbing</title>
-    <desc lang="en">IFSC World Series: Guiyang, Speed Mixed Relay Final.(n)</desc>
+    <desc lang="en">IFSC World Series: Guiyang, Speed Mixed Relay Final.</desc>
     <category lang="en">Sports event</category>
     <category lang="en">Sport climbing</category>
   </programme>
@@ -5007,7 +5007,7 @@
   </programme>
   <programme start="20270103063000 +0000" stop="20270103083000 +0000" channel="US| BEIN SPORTS 2 HD">
     <title lang="en">Fútbol Ligue 1</title>
-    <desc lang="en">AS Monaco vs. OGC Nice.(n)</desc>
+    <desc lang="en">AS Monaco vs. OGC Nice.</desc>
     <category lang="en">Sports event</category>
     <category lang="en">Soccer</category>
   </programme>
@@ -5068,7 +5068,7 @@
   </programme>
   <programme start="20270103135000 +0000" stop="20270103160000 +0000" channel="US| BEIN SPORTS 2 HD">
     <title lang="en">French Ligue 1 Soccer</title>
-    <desc lang="en">Le Mans FC vs. Olympique Lyonnais.(n)</desc>
+    <desc lang="en">Le Mans FC vs. Olympique Lyonnais.</desc>
     <category lang="en">Sports event</category>
     <category lang="en">Soccer</category>
   </programme>
@@ -5079,7 +5079,7 @@
   </programme>
   <programme start="20270103160500 +0000" stop="20270103181500 +0000" channel="US| BEIN SPORTS 2 HD">
     <title lang="en">French Ligue 1 Soccer</title>
-    <desc lang="en">Lille OSC vs. RC Strasbourg Alsace.(n)</desc>
+    <desc lang="en">Lille OSC vs. RC Strasbourg Alsace.</desc>
     <category lang="en">Sports event</category>
     <category lang="en">Soccer</category>
   </programme>
@@ -5100,7 +5100,7 @@
   </programme>
   <programme start="20270103193500 +0000" stop="20270103214500 +0000" channel="US| BEIN SPORTS 2 HD">
     <title lang="en">French Ligue 1 Soccer</title>
-    <desc lang="en">RC Lens vs. Paris Saint-Germain.(n)</desc>
+    <desc lang="en">RC Lens vs. Paris Saint-Germain.</desc>
     <category lang="en">Sports event</category>
     <category lang="en">Soccer</category>
   </programme>
@@ -5111,7 +5111,7 @@
   </programme>
   <programme start="20270103220000 +0000" stop="20270104000000 +0000" channel="US| BEIN SPORTS 2 HD">
     <title lang="en">French Ligue 1 Soccer</title>
-    <desc lang="en">Le Mans FC vs. Olympique Lyonnais.(n)</desc>
+    <desc lang="en">Le Mans FC vs. Olympique Lyonnais.</desc>
     <category lang="en">Sports event</category>
     <category lang="en">Soccer</category>
   </programme>
@@ -5171,10 +5171,9 @@ Istodobno na DAZN-u (UTC): 23:00 USC @ Purdue (DAZN 3); 23:00 St. John's @ Provi
     <desc lang="en">Watch Soccer action as Batu Ketema takes on Menge Belashangul</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20261231100000 +0000" stop="20261231121500 +0000" channel="CA| DAZN 1 HD">
+  <programme start="20261231100000 +0000" stop="20261231123000 +0000" channel="CA| DAZN 1 HD">
     <title lang="en">Higher League - Ethiopia: Lideta Kefle Ketema vs. Addis Ketema Kefle Ketema</title>
-    <desc lang="en">Watch Soccer action as Addis Ketema SC takes on Lideta Kefleketema
-(Kraj procijenjen.)</desc>
+    <desc lang="en">Watch Soccer action as Addis Ketema SC takes on Lideta Kefleketema</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261231123000 +0000" stop="20261231144500 +0000" channel="CA| DAZN 1 HD">
@@ -5215,27 +5214,36 @@ Istodobno na DAZN-u (UTC): 22:00 UConn @ Xavier (DAZN 2); 01:15 Ravens @ Bengals
 (Kraj procijenjen.)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20270101123000 +0000" stop="20270101163000 +0000" channel="CA| DAZN 1 HD">
-    <title lang="en">Mishref bin Shannan Cup</title>
-    <sub-title lang="en">Riyadh Season Horse Racing</sub-title>
-    <desc lang="en">Don't miss any of the Riyadh Season Horse Racing action on DAZN.
+  <programme start="20270101123000 +0000" stop="20270101144500 +0000" channel="CA| DAZN 1 HD">
+    <title lang="en">Sky Bet Championship: Millwall vs. Wolves</title>
+    <desc lang="en">Watch Soccer action as Wolverhampton Wanderers takes on Millwall
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:30 Millwall vs. Wolves (DAZN 2); 12:30 Sululta Kefle Ketema vs. Mekele 70 Enderta (DAZN 3); 12:30 Dessie Ketema vs. Debre Berhan Ketema (DAZN 4); 15:00 Yeka Kefle Ketema vs. Arba Minch Ketema (DAZN 2); 15:00 Wrexham vs. Bolton (DAZN 3); 16:00 Leicester Riders vs. Liverpool (DAZN 4); 16:15 Mighty Blackpool FC vs. Diamond Stars FC (DAZN 5)</desc>
-    <category lang="en">Horse Racing</category>
+Istodobno na DAZN-u (UTC): 12:30 Sululta Kefle Ketema vs. Mekele 70 Enderta (DAZN 2); 12:30 Dessie Ketema vs. Debre Berhan Ketema (DAZN 3); 13:15 Mishref bin Shannan Cup (DAZN 4)</desc>
+    <category lang="en">Soccer</category>
+  </programme>
+  <programme start="20270101150000 +0000" stop="20270101171500 +0000" channel="CA| DAZN 1 HD">
+    <title lang="en">Higher League - Ethiopia: Yeka Kefle Ketema vs. Arba Minch Ketema</title>
+    <desc lang="en">Watch Soccer action as Arba Minch Kenema takes on Yeka Sub-city
+(Kraj procijenjen.)
+
+Istodobno na DAZN-u (UTC): 13:15 Mishref bin Shannan Cup (DAZN 4); 15:00 Wrexham vs. Bolton (DAZN 2); 16:00 Leicester Riders vs. Liverpool (DAZN 3); 16:15 Mighty Blackpool FC vs. Diamond Stars FC (DAZN 5)</desc>
+    <category lang="en">Soccer</category>
   </programme>
   <programme start="20270101173000 +0000" stop="20270101194500 +0000" channel="CA| DAZN 1 HD">
     <title lang="en">Premier League - Mauritania: Nouakchott Kings vs. FC Tevragh-Zeina</title>
     <desc lang="en">Watch Soccer action as Tevragh-Zeïne takes on Nouakchott King's
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 16:00 Leicester Riders vs. Liverpool (DAZN 4); 16:15 Mighty Blackpool FC vs. Diamond Stars FC (DAZN 5); 17:30 Burnley vs. Sheffield United (DAZN 2)</desc>
+Istodobno na DAZN-u (UTC): 16:00 Leicester Riders vs. Liverpool (DAZN 3); 16:15 Mighty Blackpool FC vs. Diamond Stars FC (DAZN 5); 17:30 Burnley vs. Sheffield United (DAZN 2); 19:00 Iowa @ Michigan State (DAZN 3)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20270101200000 +0000" stop="20270101221500 +0000" channel="CA| DAZN 1 HD">
     <title lang="en">Premier League: Leeds vs. Everton</title>
     <desc lang="en">Watch the Premier League through Fubo Sports.
-(Kraj procijenjen.)</desc>
+(Kraj procijenjen.)
+
+Istodobno na DAZN-u (UTC): 19:00 Iowa @ Michigan State (DAZN 3); 21:00 Oregon @ Penn State (DAZN 2)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20270101223000 +0000" stop="20270102004500 +0000" channel="CA| DAZN 1 HD">
@@ -5243,15 +5251,13 @@ Istodobno na DAZN-u (UTC): 16:00 Leicester Riders vs. Liverpool (DAZN 4); 16:15 
     <desc lang="en">Watch Soccer action as Guyana Defence Force takes on Slingerz
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 00:00 Police Force FC vs. Point Fortin Civic FC (DAZN 2)</desc>
+Istodobno na DAZN-u (UTC): 21:00 Oregon @ Penn State (DAZN 2)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20270102010000 +0000" stop="20270102031500 +0000" channel="CA| DAZN 1 HD">
     <title lang="en">GFF Men's Super 16 Cup - Guyana: Final | Police Force FC vs. Western Tigers FC</title>
     <desc lang="en">Watch Soccer action as Western Tigers takes on Guyana Police Force
-(Kraj procijenjen.)
-
-Istodobno na DAZN-u (UTC): 00:00 Police Force FC vs. Point Fortin Civic FC (DAZN 2)</desc>
+(Kraj procijenjen.)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20270102113000 +0000" stop="20270102134500 +0000" channel="CA| DAZN 1 HD">
@@ -5259,7 +5265,7 @@ Istodobno na DAZN-u (UTC): 00:00 Police Force FC vs. Point Fortin Civic FC (DAZN
     <desc lang="en">Cagliari steps up against Genoa in what promises to be a fiercely competitive Serie A encounter. Both sides will be eager to secure three vital points as the season progresses. Can either team seize control and claim victory? Tune in to witness every thrilling moment unfold!
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Brighton vs. Man United (DAZN 3); 12:30 Ministry of Sports Cup (DAZN 4); 12:30 Karonga United vs. Silver Strikers (DAZN 5); 12:30 Blue Eagles vs. Kamuzu Barracks FC (DAZN 6); 12:30 Mighty Mukuru Wanderers vs. Civil Service United (DAZN 7); 12:30 Fenerbahçe vs. Galatasaray (DAZN 8); 12:45 Al Wahda vs. Nizwa (DAZN 9); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 10); 12:50 Emirates Club vs. Forte Virtus (DAZN 11); 12:50 Al Dhaid vs. Al Orooba (DAZN 12); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 13); 13:00 Kitwe United vs. Forest Rangers; 13:00 Wealdstone vs. Aldershot</desc>
+Istodobno na DAZN-u (UTC): 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Brighton vs. Man United (DAZN 3); 12:30 Karonga United vs. Silver Strikers (DAZN 4); 12:30 Blue Eagles vs. Kamuzu Barracks FC (DAZN 5); 12:30 Mighty Mukuru Wanderers vs. Civil Service United (DAZN 6); 12:30 Fenerbahçe vs. Galatasaray (DAZN 7); 12:45 Al Wahda vs. Nizwa (DAZN 8); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 9); 12:50 Emirates Club vs. Forte Virtus (DAZN 10); 12:50 Al Dhaid vs. Al Orooba (DAZN 11); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 12); 13:00 Kitwe United vs. Forest Rangers (DAZN 13); 13:00 Wealdstone vs. Aldershot; 13:15 Ministry of Sports Cup</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20270102140000 +0000" stop="20270102161500 +0000" channel="CA| DAZN 1 HD">
@@ -5267,7 +5273,7 @@ Istodobno na DAZN-u (UTC): 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Br
     <desc lang="en">Venezia visits Torino in a Serie A clash where both sides will push for valuable points. The home squad looks to build momentum, while the visitors aim to climb the table with a strong performance. Can either side seize control and secure the win? Tune in for all the action!
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Brighton vs. Man United (DAZN 3); 12:30 Ministry of Sports Cup (DAZN 4); 12:30 Karonga United vs. Silver Strikers (DAZN 5); 12:30 Blue Eagles vs. Kamuzu Barracks FC (DAZN 6); 12:30 Mighty Mukuru Wanderers vs. Civil Service United (DAZN 7); 12:30 Fenerbahçe vs. Galatasaray (DAZN 8); 12:45 Al Wahda vs. Nizwa (DAZN 9); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 10); 12:50 Emirates Club vs. Forte Virtus (DAZN 11); 12:50 Al Dhaid vs. Al Orooba (DAZN 12); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 13); 13:00 Kitwe United vs. Forest Rangers; 13:00 Wealdstone vs. Aldershot; 14:00 Fiorentina vs. Lazio; 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 5); 15:00 Liverpool vs. Coventry (DAZN 6); 15:00 Sunderland vs. Hull (DAZN 7); 15:00 Arsenal vs. Ipswich (DAZN 8)</desc>
+Istodobno na DAZN-u (UTC): 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Brighton vs. Man United (DAZN 3); 12:30 Karonga United vs. Silver Strikers (DAZN 4); 12:30 Blue Eagles vs. Kamuzu Barracks FC (DAZN 5); 12:30 Mighty Mukuru Wanderers vs. Civil Service United (DAZN 6); 12:30 Fenerbahçe vs. Galatasaray (DAZN 7); 12:45 Al Wahda vs. Nizwa (DAZN 8); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 9); 12:50 Emirates Club vs. Forte Virtus (DAZN 10); 12:50 Al Dhaid vs. Al Orooba (DAZN 11); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 12); 13:00 Kitwe United vs. Forest Rangers (DAZN 13); 13:00 Wealdstone vs. Aldershot; 13:15 Ministry of Sports Cup; 14:00 Fiorentina vs. Lazio; 14:30 Raja Aït Iazza (ARAFF) vs. RS Berkane (RSB); 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 4); 15:00 Liverpool vs. Coventry (DAZN 5); 15:00 Sunderland vs. Hull (DAZN 6)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20270102161500 +0000" stop="20270102183000 +0000" channel="CA| DAZN 1 HD">
@@ -5275,7 +5281,7 @@ Istodobno na DAZN-u (UTC): 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Br
     <desc lang="en">Watch Soccer action as Star Sport Academy takes on Bhantal
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:30 Ministry of Sports Cup (DAZN 4); 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 5); 15:00 Liverpool vs. Coventry (DAZN 6); 15:00 Sunderland vs. Hull (DAZN 7); 15:00 Arsenal vs. Ipswich (DAZN 8); 15:00 Worthing vs. Kidderminster (DAZN 9); 15:00 Fylde vs. Boreham Wood; 15:00 Jeunesse Club vs. ASC Kara; 15:00 Carlisle vs. Solihull Moors; 15:00 Tamworth vs. Gateshead; 15:00 Türk Telekom vs. Bahçeşehir Koleji; 15:00 Dagenham &amp; Redbridge vs. Chelmsford; 15:00 Forest Green vs. Barrow; 15:00 Woking vs. Scunthorpe; 15:00 FC Halifax Town vs. Southend; 15:00 Boston vs. Eastleigh; 15:00 Altrincham vs. Yeovil; 15:00 Hornchurch vs. Hartlepool; 15:00 Sutton vs. Harrogate</desc>
+Istodobno na DAZN-u (UTC): 13:15 Ministry of Sports Cup; 14:30 Raja Aït Iazza (ARAFF) vs. RS Berkane (RSB); 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 4); 15:00 Liverpool vs. Coventry (DAZN 5); 15:00 Sunderland vs. Hull (DAZN 6); 15:00 Arsenal vs. Ipswich (DAZN 7); 15:00 Worthing vs. Kidderminster (DAZN 8); 15:00 Fylde vs. Boreham Wood; 15:00 Jeunesse Club vs. ASC Kara; 15:00 Carlisle vs. Solihull Moors; 15:00 Tamworth vs. Gateshead; 15:00 Türk Telekom vs. Bahçeşehir Koleji; 15:00 Dagenham &amp; Redbridge vs. Chelmsford; 15:00 Forest Green vs. Barrow; 15:00 Woking vs. Scunthorpe; 15:00 FC Halifax Town vs. Southend; 15:00 Boston vs. Eastleigh; 15:00 Altrincham vs. Yeovil; 15:00 Hornchurch vs. Hartlepool</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20270102183000 +0000" stop="20270102204500 +0000" channel="CA| DAZN 1 HD">
@@ -5283,7 +5289,7 @@ Istodobno na DAZN-u (UTC): 12:30 Ministry of Sports Cup (DAZN 4); 15:00 Nottingh
     <desc lang="en">Watch Basketball action as Bilbao takes on Malaga
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 17:00 Roma vs. Frosinone (DAZN 4); 17:00 Purdue @ Rutgers (DAZN 12); 17:00 Iowa @ Ohio State (DAZN 13); 17:00 Obradoiro vs. Valencia; 17:30 Bournemouth vs. Aston Villa (DAZN 3); 18:00 London Lions vs. Sheffield Sharks (DAZN 5); 18:00 Springers United SC vs. Federal United FC (DAZN 6); 18:00 Surrey 89ers v Cheshire Phoenix (DAZN 7); 19:00 PVV vs. Inter Moengotapoe (DAZN 2); 19:00 Michigan @ Washington (DAZN 8); 19:00 Indiana @ USC (DAZN 9); 19:00 Penn State @ Oregon (DAZN 10); 19:00 St. George's Colts vs. YMSC (DAZN 11); 19:45 Monza vs. Milan (DAZN 3); 20:00 Real Mobay AFC vs. Frazsiers Whip FC (DAZN 4); 20:00 Real Madrid vs. Tenerife (DAZN 12)</desc>
+Istodobno na DAZN-u (UTC): 17:00 Roma vs. Frosinone (DAZN 11); 17:00 Purdue @ Rutgers (DAZN 12); 17:00 Iowa @ Ohio State (DAZN 13); 17:00 Obradoiro vs. Valencia; 17:00 Xavier @ Seton Hall; 17:00 Cincinnati @ Texas Tech; 17:30 Bournemouth vs. Aston Villa (DAZN 3); 18:00 London Lions vs. Sheffield Sharks (DAZN 4); 18:00 Springers United SC vs. Federal United FC (DAZN 5); 18:00 Surrey 89ers v Cheshire Phoenix (DAZN 6); 19:00 PVV vs. Inter Moengotapoe (DAZN 2); 19:00 DePaul @ Providence (DAZN 7); 19:00 Michigan @ Washington (DAZN 8); 19:00 Indiana @ USC (DAZN 9); 19:00 Penn State @ Oregon (DAZN 10); 19:00 St. George's Colts vs. YMSC; 19:45 Monza vs. Milan (DAZN 3); 20:00 Real Mobay AFC vs. Frazsiers Whip FC (DAZN 11); 20:00 Real Madrid vs. Tenerife (DAZN 12)</desc>
     <category lang="en">Basketball</category>
   </programme>
   <programme start="20270102204500 +0000" stop="20270102230000 +0000" channel="CA| DAZN 1 HD">
@@ -5291,7 +5297,7 @@ Istodobno na DAZN-u (UTC): 17:00 Roma vs. Frosinone (DAZN 4); 17:00 Purdue @ Rut
     <desc lang="en">Watch Basketball action as Michigan State takes on Nebraska
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 19:00 PVV vs. Inter Moengotapoe (DAZN 2); 19:00 Michigan @ Washington (DAZN 8); 19:00 Indiana @ USC (DAZN 9); 19:00 Penn State @ Oregon (DAZN 10); 19:00 St. George's Colts vs. YMSC (DAZN 11); 19:45 Monza vs. Milan (DAZN 3); 20:00 Real Mobay AFC vs. Frazsiers Whip FC (DAZN 4); 20:00 Real Madrid vs. Tenerife (DAZN 12); 21:00 San Juan Jabloteh vs. La Horquetta Rangers (DAZN 5); 21:30 Commanders @ Jaguars (DAZN 2); 21:30 Commanders @ Jaguars (in French) (DAZN 6); 21:30 Leo Victor vs. Flora (DAZN 7); 22:00 Eagles FC vs. Club Sando FC (DAZN 3)</desc>
+Istodobno na DAZN-u (UTC): 19:00 PVV vs. Inter Moengotapoe (DAZN 2); 19:00 DePaul @ Providence (DAZN 7); 19:00 Michigan @ Washington (DAZN 8); 19:00 Indiana @ USC (DAZN 9); 19:00 Penn State @ Oregon (DAZN 10); 19:00 St. George's Colts vs. YMSC; 19:45 Monza vs. Milan (DAZN 3); 20:00 Real Mobay AFC vs. Frazsiers Whip FC (DAZN 11); 20:00 Real Madrid vs. Tenerife (DAZN 12); 21:00 Maryland @ Ohio State (DAZN 4); 21:00 Queen’s Park Cricket Club FC vs. Morvant Caledonia United (DAZN 5); 21:00 Eagles FC vs. Police Force FC (DAZN 6); 21:30 Commanders @ Jaguars (DAZN 2); 21:30 Commanders @ Jaguars (in French) (DAZN 7); 21:30 Leo Victor vs. Flora (DAZN 8)</desc>
     <category lang="en">Basketball</category>
   </programme>
   <programme start="20270102230000 +0000" stop="20270103011500 +0000" channel="CA| DAZN 1 HD">
@@ -5299,7 +5305,7 @@ Istodobno na DAZN-u (UTC): 19:00 PVV vs. Inter Moengotapoe (DAZN 2); 19:00 Michi
     <desc lang="en">Watch Basketball action as UCLA takes on Maryland
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 21:00 San Juan Jabloteh vs. La Horquetta Rangers (DAZN 5); 21:30 Commanders @ Jaguars (DAZN 2); 21:30 Commanders @ Jaguars (in French) (DAZN 6); 21:30 Leo Victor vs. Flora (DAZN 7); 22:00 Eagles FC vs. Club Sando FC (DAZN 3); 00:00 Somerset Trojans vs. Devonshire Cougars (DAZN 4); 00:00 Voorwaarts vs. Notch (DAZN 5); 01:00 Chiefs @ Chargers (DAZN 2); 01:00 Chiefs @ Chargers (in French) (DAZN 3); 01:00 Nebraska @ UCLA (DAZN 6); 01:00 Wisconsin @ Illinois (DAZN 7); 01:00 UTEP @ New Mexico (DAZN 8)</desc>
+Istodobno na DAZN-u (UTC): 21:00 Maryland @ Ohio State (DAZN 4); 21:00 Queen’s Park Cricket Club FC vs. Morvant Caledonia United (DAZN 5); 21:00 Eagles FC vs. Police Force FC (DAZN 6); 21:30 Commanders @ Jaguars (DAZN 2); 21:30 Commanders @ Jaguars (in French) (DAZN 7); 21:30 Leo Victor vs. Flora (DAZN 8); 23:00 Indiana @ Minnesota (DAZN 3); 23:00 San Juan Jabloteh vs. La Horquetta Rangers (DAZN 9); 23:00 Central FC vs. Point Fortin Civic (DAZN 10); 00:00 Somerset Trojans vs. Devonshire Cougars (DAZN 4); 00:00 Voorwaarts vs. Notch (DAZN 5); 01:00 Chiefs @ Chargers (DAZN 2); 01:00 Chiefs @ Chargers (in French) (DAZN 6); 01:00 Nebraska @ UCLA (DAZN 7); 01:00 Wisconsin @ Illinois (DAZN 8); 01:00 UTEP @ New Mexico (DAZN 11)</desc>
     <category lang="en">Basketball</category>
   </programme>
   <programme start="20270103110000 +0000" stop="20270103131500 +0000" channel="CA| DAZN 1 HD">
@@ -5419,19 +5425,19 @@ Istodobno na DAZN-u (UTC): 00:00 UConn @ Butler (DAZN 1); 01:15 Ravens @ Bengals
     <category lang="en">Football</category>
   </programme>
   <programme start="20270101123000 +0000" stop="20270101144500 +0000" channel="CA| DAZN 2 HD">
-    <title lang="en">Sky Bet Championship: Millwall vs. Wolves</title>
-    <desc lang="en">Watch Soccer action as Wolverhampton Wanderers takes on Millwall
+    <title lang="en">Higher League - Ethiopia: Sululta Kefle Ketema vs. Mekele 70 Enderta</title>
+    <desc lang="en">Watch Soccer action as Sululta Ketema takes on Mekelle 70 Enderta
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:30 Mishref bin Shannan Cup (DAZN 1); 12:30 Sululta Kefle Ketema vs. Mekele 70 Enderta (DAZN 3); 12:30 Dessie Ketema vs. Debre Berhan Ketema (DAZN 4)</desc>
+Istodobno na DAZN-u (UTC): 12:30 Millwall vs. Wolves (DAZN 1); 12:30 Dessie Ketema vs. Debre Berhan Ketema (DAZN 3); 13:15 Mishref bin Shannan Cup (DAZN 4)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20270101150000 +0000" stop="20270101171500 +0000" channel="CA| DAZN 2 HD">
-    <title lang="en">Higher League - Ethiopia: Yeka Kefle Ketema vs. Arba Minch Ketema</title>
-    <desc lang="en">Watch Soccer action as Arba Minch Kenema takes on Yeka Sub-city
+    <title lang="en">Sky Bet Championship: Wrexham vs. Bolton</title>
+    <desc lang="en">Watch Soccer action as Bolton Wanderers takes on Wrexham
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:30 Mishref bin Shannan Cup (DAZN 1); 15:00 Wrexham vs. Bolton (DAZN 3); 16:00 Leicester Riders vs. Liverpool (DAZN 4); 16:15 Mighty Blackpool FC vs. Diamond Stars FC (DAZN 5)</desc>
+Istodobno na DAZN-u (UTC): 13:15 Mishref bin Shannan Cup (DAZN 4); 15:00 Yeka Kefle Ketema vs. Arba Minch Ketema (DAZN 1); 16:00 Leicester Riders vs. Liverpool (DAZN 3); 16:15 Mighty Blackpool FC vs. Diamond Stars FC (DAZN 5)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20270101173000 +0000" stop="20270101194500 +0000" channel="CA| DAZN 2 HD">
@@ -5439,23 +5445,23 @@ Istodobno na DAZN-u (UTC): 12:30 Mishref bin Shannan Cup (DAZN 1); 15:00 Wrexham
     <desc lang="en">Watch Soccer action as Burnley takes on Sheffield United
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 16:00 Leicester Riders vs. Liverpool (DAZN 4); 16:15 Mighty Blackpool FC vs. Diamond Stars FC (DAZN 5); 17:30 Nouakchott Kings vs. FC Tevragh-Zeina (DAZN 1)</desc>
+Istodobno na DAZN-u (UTC): 16:00 Leicester Riders vs. Liverpool (DAZN 3); 16:15 Mighty Blackpool FC vs. Diamond Stars FC (DAZN 5); 17:30 Nouakchott Kings vs. FC Tevragh-Zeina (DAZN 1); 19:00 Iowa @ Michigan State (DAZN 3)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20270102000000 +0000" stop="20270102021500 +0000" channel="CA| DAZN 2 HD">
-    <title lang="en">TT Premier League - Trinidad and Tobago: Police Force FC vs. Point Fortin Civic FC</title>
-    <desc lang="en">Watch Soccer action as Police Force takes on Point Fortin Civic
+  <programme start="20270101210000 +0000" stop="20270101231500 +0000" channel="CA| DAZN 2 HD">
+    <title lang="en">NCAA Women's Basketball: Oregon @ Penn State</title>
+    <desc lang="en">Watch Basketball action as Oregon takes on Penn State
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 22:30 3rd-Place Match | Slingerz FC vs. Defence Force FC (DAZN 1); 01:00 Final | Police Force FC vs. Western Tigers FC (DAZN 1)</desc>
-    <category lang="en">Soccer</category>
+Istodobno na DAZN-u (UTC): 19:00 Iowa @ Michigan State (DAZN 3); 20:00 Leeds vs. Everton (DAZN 1); 22:30 3rd-Place Match | Slingerz FC vs. Defence Force FC (DAZN 1)</desc>
+    <category lang="en">Basketball</category>
   </programme>
   <programme start="20270102121000 +0000" stop="20270102151000 +0000" channel="CA| DAZN 2 HD">
     <title lang="en">RWS Muay Thai: RWS: Thananchai vs. Ferreira</title>
     <desc lang="en">The Rajadamnern Stadium plays host to the latest round of RWS action.
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 11:30 Cagliari vs. Genoa (DAZN 1); 12:30 Brighton vs. Man United (DAZN 3); 12:30 Ministry of Sports Cup (DAZN 4); 12:30 Karonga United vs. Silver Strikers (DAZN 5); 12:30 Blue Eagles vs. Kamuzu Barracks FC (DAZN 6); 12:30 Mighty Mukuru Wanderers vs. Civil Service United (DAZN 7); 12:30 Fenerbahçe vs. Galatasaray (DAZN 8); 12:45 Al Wahda vs. Nizwa (DAZN 9); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 10); 12:50 Emirates Club vs. Forte Virtus (DAZN 11); 12:50 Al Dhaid vs. Al Orooba (DAZN 12); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 13); 13:00 Kitwe United vs. Forest Rangers; 13:00 Wealdstone vs. Aldershot; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio; 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 5); 15:00 Liverpool vs. Coventry (DAZN 6); 15:00 Sunderland vs. Hull (DAZN 7)</desc>
+Istodobno na DAZN-u (UTC): 11:30 Cagliari vs. Genoa (DAZN 1); 12:30 Brighton vs. Man United (DAZN 3); 12:30 Karonga United vs. Silver Strikers (DAZN 4); 12:30 Blue Eagles vs. Kamuzu Barracks FC (DAZN 5); 12:30 Mighty Mukuru Wanderers vs. Civil Service United (DAZN 6); 12:30 Fenerbahçe vs. Galatasaray (DAZN 7); 12:45 Al Wahda vs. Nizwa (DAZN 8); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 9); 12:50 Emirates Club vs. Forte Virtus (DAZN 10); 12:50 Al Dhaid vs. Al Orooba (DAZN 11); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 12); 13:00 Kitwe United vs. Forest Rangers (DAZN 13); 13:00 Wealdstone vs. Aldershot; 13:15 Ministry of Sports Cup; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio; 14:30 Raja Aït Iazza (ARAFF) vs. RS Berkane (RSB); 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 4); 15:00 Liverpool vs. Coventry (DAZN 5)</desc>
     <category lang="en">MMA</category>
   </programme>
   <programme start="20270102160000 +0000" stop="20270102181500 +0000" channel="CA| DAZN 2 HD">
@@ -5463,7 +5469,7 @@ Istodobno na DAZN-u (UTC): 11:30 Cagliari vs. Genoa (DAZN 1); 12:30 Brighton vs.
     <desc lang="en">Watch Basketball action as Olimpia Milano takes on Varese
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:30 Ministry of Sports Cup (DAZN 4); 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio; 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 5); 15:00 Liverpool vs. Coventry (DAZN 6); 15:00 Sunderland vs. Hull (DAZN 7); 15:00 Arsenal vs. Ipswich (DAZN 8); 15:00 Worthing vs. Kidderminster (DAZN 9); 15:00 Fylde vs. Boreham Wood; 15:00 Jeunesse Club vs. ASC Kara; 15:00 Carlisle vs. Solihull Moors; 15:00 Tamworth vs. Gateshead; 15:00 Türk Telekom vs. Bahçeşehir Koleji; 15:00 Dagenham &amp; Redbridge vs. Chelmsford; 15:00 Forest Green vs. Barrow; 15:00 Woking vs. Scunthorpe; 15:00 FC Halifax Town vs. Southend; 15:00 Boston vs. Eastleigh; 15:00 Altrincham vs. Yeovil</desc>
+Istodobno na DAZN-u (UTC): 13:15 Ministry of Sports Cup; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio; 14:30 Raja Aït Iazza (ARAFF) vs. RS Berkane (RSB); 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 4); 15:00 Liverpool vs. Coventry (DAZN 5); 15:00 Sunderland vs. Hull (DAZN 6); 15:00 Arsenal vs. Ipswich (DAZN 7); 15:00 Worthing vs. Kidderminster (DAZN 8); 15:00 Fylde vs. Boreham Wood; 15:00 Jeunesse Club vs. ASC Kara; 15:00 Carlisle vs. Solihull Moors; 15:00 Tamworth vs. Gateshead; 15:00 Türk Telekom vs. Bahçeşehir Koleji; 15:00 Dagenham &amp; Redbridge vs. Chelmsford; 15:00 Forest Green vs. Barrow; 15:00 Woking vs. Scunthorpe; 15:00 FC Halifax Town vs. Southend; 15:00 Boston vs. Eastleigh</desc>
     <category lang="en">Basketball</category>
   </programme>
   <programme start="20270102190000 +0000" stop="20270102211500 +0000" channel="CA| DAZN 2 HD">
@@ -5471,7 +5477,7 @@ Istodobno na DAZN-u (UTC): 12:30 Ministry of Sports Cup (DAZN 4); 14:00 Torino v
     <desc lang="en">Watch Soccer action as Inter Moengotapoe takes on PVV
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 17:00 Roma vs. Frosinone (DAZN 4); 17:00 Purdue @ Rutgers (DAZN 12); 17:00 Iowa @ Ohio State (DAZN 13); 17:00 Obradoiro vs. Valencia; 17:30 Bournemouth vs. Aston Villa (DAZN 3); 18:00 London Lions vs. Sheffield Sharks (DAZN 5); 18:00 Springers United SC vs. Federal United FC (DAZN 6); 18:00 Surrey 89ers v Cheshire Phoenix (DAZN 7); 18:30 Malaga vs. Bilbao (DAZN 1); 19:00 Michigan @ Washington (DAZN 8); 19:00 Indiana @ USC (DAZN 9); 19:00 Penn State @ Oregon (DAZN 10); 19:00 St. George's Colts vs. YMSC (DAZN 11); 19:45 Monza vs. Milan (DAZN 3); 20:00 Real Mobay AFC vs. Frazsiers Whip FC (DAZN 4); 20:00 Real Madrid vs. Tenerife (DAZN 12); 20:45 Nebraska @ Michigan State (DAZN 1); 21:00 San Juan Jabloteh vs. La Horquetta Rangers (DAZN 5)</desc>
+Istodobno na DAZN-u (UTC): 17:00 Roma vs. Frosinone (DAZN 11); 17:00 Purdue @ Rutgers (DAZN 12); 17:00 Iowa @ Ohio State (DAZN 13); 17:00 Obradoiro vs. Valencia; 17:00 Xavier @ Seton Hall; 17:00 Cincinnati @ Texas Tech; 17:30 Bournemouth vs. Aston Villa (DAZN 3); 18:00 London Lions vs. Sheffield Sharks (DAZN 4); 18:00 Springers United SC vs. Federal United FC (DAZN 5); 18:00 Surrey 89ers v Cheshire Phoenix (DAZN 6); 18:30 Malaga vs. Bilbao (DAZN 1); 19:00 DePaul @ Providence (DAZN 7); 19:00 Michigan @ Washington (DAZN 8); 19:00 Indiana @ USC (DAZN 9); 19:00 Penn State @ Oregon (DAZN 10); 19:00 St. George's Colts vs. YMSC; 19:45 Monza vs. Milan (DAZN 3); 20:00 Real Mobay AFC vs. Frazsiers Whip FC (DAZN 11); 20:00 Real Madrid vs. Tenerife (DAZN 12); 20:45 Nebraska @ Michigan State (DAZN 1)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20270102213000 +0000" stop="20270103010000 +0000" channel="CA| DAZN 2 HD">
@@ -5479,7 +5485,7 @@ Istodobno na DAZN-u (UTC): 17:00 Roma vs. Frosinone (DAZN 4); 17:00 Purdue @ Rut
     <desc lang="en">The Jacksonville Jaguars is up against The Washington Commanders in NFL 26/27 action. Can the Jaguars protect their home field, or will the Commanders claim victory on the road? This conference matchup could shape playoff hopes as both sides battle for crucial positioning. Tune in to witness every electrifying moment!
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 19:45 Monza vs. Milan (DAZN 3); 20:00 Real Mobay AFC vs. Frazsiers Whip FC (DAZN 4); 20:00 Real Madrid vs. Tenerife (DAZN 12); 20:45 Nebraska @ Michigan State (DAZN 1); 21:00 San Juan Jabloteh vs. La Horquetta Rangers (DAZN 5); 21:30 Commanders @ Jaguars (in French) (DAZN 6); 21:30 Leo Victor vs. Flora (DAZN 7); 22:00 Eagles FC vs. Club Sando FC (DAZN 3); 23:00 Maryland @ UCLA (DAZN 1); 00:00 Somerset Trojans vs. Devonshire Cougars (DAZN 4); 00:00 Voorwaarts vs. Notch (DAZN 5)</desc>
+Istodobno na DAZN-u (UTC): 19:45 Monza vs. Milan (DAZN 3); 20:00 Real Mobay AFC vs. Frazsiers Whip FC (DAZN 11); 20:00 Real Madrid vs. Tenerife (DAZN 12); 20:45 Nebraska @ Michigan State (DAZN 1); 21:00 Maryland @ Ohio State (DAZN 4); 21:00 Queen’s Park Cricket Club FC vs. Morvant Caledonia United (DAZN 5); 21:00 Eagles FC vs. Police Force FC (DAZN 6); 21:30 Commanders @ Jaguars (in French) (DAZN 7); 21:30 Leo Victor vs. Flora (DAZN 8); 23:00 Maryland @ UCLA (DAZN 1); 23:00 Indiana @ Minnesota (DAZN 3); 23:00 San Juan Jabloteh vs. La Horquetta Rangers (DAZN 9); 23:00 Central FC vs. Point Fortin Civic (DAZN 10); 00:00 Somerset Trojans vs. Devonshire Cougars (DAZN 4); 00:00 Voorwaarts vs. Notch (DAZN 5)</desc>
     <category lang="en">Football</category>
   </programme>
   <programme start="20270103010000 +0000" stop="20270103043000 +0000" channel="CA| DAZN 2 HD">
@@ -5487,7 +5493,7 @@ Istodobno na DAZN-u (UTC): 19:45 Monza vs. Milan (DAZN 3); 20:00 Real Mobay AFC 
     <desc lang="en">The Kansas City Chiefs readies to challenge The Los Angeles Chargers in a crucial NFL 26/27 showdown. Can the Chiefs maintain their momentum, or will the Chargers defend their ground successfully? Expect hard-hitting action and strategic plays throughout this riveting divisional clash. Witness every touchdown live!
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 23:00 Maryland @ UCLA (DAZN 1); 00:00 Somerset Trojans vs. Devonshire Cougars (DAZN 4); 00:00 Voorwaarts vs. Notch (DAZN 5); 01:00 Chiefs @ Chargers (in French) (DAZN 3); 01:00 Nebraska @ UCLA (DAZN 6); 01:00 Wisconsin @ Illinois (DAZN 7); 01:00 UTEP @ New Mexico (DAZN 8)</desc>
+Istodobno na DAZN-u (UTC): 23:00 Maryland @ UCLA (DAZN 1); 23:00 Indiana @ Minnesota (DAZN 3); 23:00 San Juan Jabloteh vs. La Horquetta Rangers (DAZN 9); 23:00 Central FC vs. Point Fortin Civic (DAZN 10); 00:00 Somerset Trojans vs. Devonshire Cougars (DAZN 4); 00:00 Voorwaarts vs. Notch (DAZN 5); 01:00 Chiefs @ Chargers (in French) (DAZN 6); 01:00 Nebraska @ UCLA (DAZN 7); 01:00 Wisconsin @ Illinois (DAZN 8); 01:00 UTEP @ New Mexico (DAZN 11)</desc>
     <category lang="en">Football</category>
   </programme>
   <programme start="20270103110000 +0000" stop="20270103131500 +0000" channel="CA| DAZN 2 HD">
@@ -5582,27 +5588,35 @@ Istodobno na DAZN-u (UTC): 00:00 UConn @ Butler (DAZN 1); 01:15 Ravens @ Bengals
     <category lang="en">Football</category>
   </programme>
   <programme start="20270101123000 +0000" stop="20270101144500 +0000" channel="CA| DAZN 3 HD">
-    <title lang="en">Higher League - Ethiopia: Sululta Kefle Ketema vs. Mekele 70 Enderta</title>
-    <desc lang="en">Watch Soccer action as Sululta Ketema takes on Mekelle 70 Enderta
+    <title lang="en">Higher League - Ethiopia: Dessie Ketema vs. Debre Berhan Ketema</title>
+    <desc lang="en">Watch Soccer action as Dessie City takes on Debre Berhan City
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:30 Mishref bin Shannan Cup (DAZN 1); 12:30 Millwall vs. Wolves (DAZN 2); 12:30 Dessie Ketema vs. Debre Berhan Ketema (DAZN 4)</desc>
+Istodobno na DAZN-u (UTC): 12:30 Millwall vs. Wolves (DAZN 1); 12:30 Sululta Kefle Ketema vs. Mekele 70 Enderta (DAZN 2); 13:15 Mishref bin Shannan Cup (DAZN 4)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20270101150000 +0000" stop="20270101171500 +0000" channel="CA| DAZN 3 HD">
-    <title lang="en">Sky Bet Championship: Wrexham vs. Bolton</title>
-    <desc lang="en">Watch Soccer action as Bolton Wanderers takes on Wrexham
+  <programme start="20270101160000 +0000" stop="20270101181500 +0000" channel="CA| DAZN 3 HD">
+    <title lang="en">Super League Basketball: Leicester Riders vs. Liverpool</title>
+    <desc lang="en">Watch Basketball action as Leicester Riders takes on Liverpool
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:30 Mishref bin Shannan Cup (DAZN 1); 15:00 Yeka Kefle Ketema vs. Arba Minch Ketema (DAZN 2); 16:00 Leicester Riders vs. Liverpool (DAZN 4); 16:15 Mighty Blackpool FC vs. Diamond Stars FC (DAZN 5)</desc>
-    <category lang="en">Soccer</category>
+Istodobno na DAZN-u (UTC): 13:15 Mishref bin Shannan Cup (DAZN 4); 15:00 Yeka Kefle Ketema vs. Arba Minch Ketema (DAZN 1); 15:00 Wrexham vs. Bolton (DAZN 2); 16:15 Mighty Blackpool FC vs. Diamond Stars FC (DAZN 5); 17:30 Nouakchott Kings vs. FC Tevragh-Zeina (DAZN 1); 17:30 Burnley vs. Sheffield United (DAZN 2)</desc>
+    <category lang="en">Basketball</category>
+  </programme>
+  <programme start="20270101190000 +0000" stop="20270101211500 +0000" channel="CA| DAZN 3 HD">
+    <title lang="en">NCAA Women's Basketball: Iowa @ Michigan State</title>
+    <desc lang="en">Watch Basketball action as Iowa takes on Michigan State
+(Kraj procijenjen.)
+
+Istodobno na DAZN-u (UTC): 17:30 Nouakchott Kings vs. FC Tevragh-Zeina (DAZN 1); 17:30 Burnley vs. Sheffield United (DAZN 2); 20:00 Leeds vs. Everton (DAZN 1); 21:00 Oregon @ Penn State (DAZN 2)</desc>
+    <category lang="en">Basketball</category>
   </programme>
   <programme start="20270102123000 +0000" stop="20270102144500 +0000" channel="CA| DAZN 3 HD">
     <title lang="en">Premier League: Brighton vs. Man United</title>
     <desc lang="en">Watch the Premier League through Fubo Sports.
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 11:30 Cagliari vs. Genoa (DAZN 1); 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Ministry of Sports Cup (DAZN 4); 12:30 Karonga United vs. Silver Strikers (DAZN 5); 12:30 Blue Eagles vs. Kamuzu Barracks FC (DAZN 6); 12:30 Mighty Mukuru Wanderers vs. Civil Service United (DAZN 7); 12:30 Fenerbahçe vs. Galatasaray (DAZN 8); 12:45 Al Wahda vs. Nizwa (DAZN 9); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 10); 12:50 Emirates Club vs. Forte Virtus (DAZN 11); 12:50 Al Dhaid vs. Al Orooba (DAZN 12); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 13); 13:00 Kitwe United vs. Forest Rangers; 13:00 Wealdstone vs. Aldershot; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio</desc>
+Istodobno na DAZN-u (UTC): 11:30 Cagliari vs. Genoa (DAZN 1); 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Karonga United vs. Silver Strikers (DAZN 4); 12:30 Blue Eagles vs. Kamuzu Barracks FC (DAZN 5); 12:30 Mighty Mukuru Wanderers vs. Civil Service United (DAZN 6); 12:30 Fenerbahçe vs. Galatasaray (DAZN 7); 12:45 Al Wahda vs. Nizwa (DAZN 8); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 9); 12:50 Emirates Club vs. Forte Virtus (DAZN 10); 12:50 Al Dhaid vs. Al Orooba (DAZN 11); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 12); 13:00 Kitwe United vs. Forest Rangers (DAZN 13); 13:00 Wealdstone vs. Aldershot; 13:15 Ministry of Sports Cup; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio; 14:30 Raja Aït Iazza (ARAFF) vs. RS Berkane (RSB)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20270102150000 +0000" stop="20270102171500 +0000" channel="CA| DAZN 3 HD">
@@ -5610,7 +5624,7 @@ Istodobno na DAZN-u (UTC): 11:30 Cagliari vs. Genoa (DAZN 1); 12:10 RWS: Thananc
     <desc lang="en">Watch the Premier League through Fubo Sports.
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Ministry of Sports Cup (DAZN 4); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 10); 12:50 Emirates Club vs. Forte Virtus (DAZN 11); 12:50 Al Dhaid vs. Al Orooba (DAZN 12); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 13); 13:00 Kitwe United vs. Forest Rangers; 13:00 Wealdstone vs. Aldershot; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio; 15:00 Brentford vs. Crystal Palace (DAZN 5); 15:00 Liverpool vs. Coventry (DAZN 6); 15:00 Sunderland vs. Hull (DAZN 7); 15:00 Arsenal vs. Ipswich (DAZN 8); 15:00 Worthing vs. Kidderminster (DAZN 9); 15:00 Fylde vs. Boreham Wood; 15:00 Jeunesse Club vs. ASC Kara; 15:00 Carlisle vs. Solihull Moors; 15:00 Tamworth vs. Gateshead; 15:00 Türk Telekom vs. Bahçeşehir Koleji</desc>
+Istodobno na DAZN-u (UTC): 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 9); 12:50 Emirates Club vs. Forte Virtus (DAZN 10); 12:50 Al Dhaid vs. Al Orooba (DAZN 11); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 12); 13:00 Kitwe United vs. Forest Rangers (DAZN 13); 13:00 Wealdstone vs. Aldershot; 13:15 Ministry of Sports Cup; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio; 14:30 Raja Aït Iazza (ARAFF) vs. RS Berkane (RSB); 15:00 Brentford vs. Crystal Palace (DAZN 4); 15:00 Liverpool vs. Coventry (DAZN 5); 15:00 Sunderland vs. Hull (DAZN 6); 15:00 Arsenal vs. Ipswich (DAZN 7); 15:00 Worthing vs. Kidderminster (DAZN 8); 15:00 Fylde vs. Boreham Wood; 15:00 Jeunesse Club vs. ASC Kara; 15:00 Carlisle vs. Solihull Moors; 15:00 Tamworth vs. Gateshead</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20270102173000 +0000" stop="20270102194500 +0000" channel="CA| DAZN 3 HD">
@@ -5618,7 +5632,7 @@ Istodobno na DAZN-u (UTC): 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Mi
     <desc lang="en">Watch the Premier League through Fubo Sports.
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 16:00 Olimpia Milano vs. Varese (DAZN 2); 16:15 Star Sport Academy vs. Bhantal FC (DAZN 1); 16:15 Kamboi Eagles FC vs. East End Lions FC (DAZN 10); 16:15 Ports Authority FC vs. Bo Rangers FC (DAZN 11); 17:00 Roma vs. Frosinone (DAZN 4); 17:00 Purdue @ Rutgers (DAZN 12); 17:00 Iowa @ Ohio State (DAZN 13); 17:00 Obradoiro vs. Valencia; 18:00 London Lions vs. Sheffield Sharks (DAZN 5); 18:00 Springers United SC vs. Federal United FC (DAZN 6); 18:00 Surrey 89ers v Cheshire Phoenix (DAZN 7); 18:30 Malaga vs. Bilbao (DAZN 1); 19:00 PVV vs. Inter Moengotapoe (DAZN 2); 19:00 Michigan @ Washington (DAZN 8); 19:00 Indiana @ USC (DAZN 9); 19:00 Penn State @ Oregon (DAZN 10); 19:00 St. George's Colts vs. YMSC (DAZN 11)</desc>
+Istodobno na DAZN-u (UTC): 16:00 Olimpia Milano vs. Varese (DAZN 2); 16:15 Star Sport Academy vs. Bhantal FC (DAZN 1); 16:15 Kamboi Eagles FC vs. East End Lions FC (DAZN 9); 16:15 Ports Authority FC vs. Bo Rangers FC (DAZN 10); 17:00 Roma vs. Frosinone (DAZN 11); 17:00 Purdue @ Rutgers (DAZN 12); 17:00 Iowa @ Ohio State (DAZN 13); 17:00 Obradoiro vs. Valencia; 17:00 Xavier @ Seton Hall; 17:00 Cincinnati @ Texas Tech; 18:00 London Lions vs. Sheffield Sharks (DAZN 4); 18:00 Springers United SC vs. Federal United FC (DAZN 5); 18:00 Surrey 89ers v Cheshire Phoenix (DAZN 6); 18:30 Malaga vs. Bilbao (DAZN 1); 19:00 PVV vs. Inter Moengotapoe (DAZN 2); 19:00 DePaul @ Providence (DAZN 7); 19:00 Michigan @ Washington (DAZN 8); 19:00 Indiana @ USC (DAZN 9); 19:00 Penn State @ Oregon (DAZN 10); 19:00 St. George's Colts vs. YMSC</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20270102194500 +0000" stop="20270102220000 +0000" channel="CA| DAZN 3 HD">
@@ -5626,24 +5640,16 @@ Istodobno na DAZN-u (UTC): 16:00 Olimpia Milano vs. Varese (DAZN 2); 16:15 Star 
     <desc lang="en">Milan readies to challenge Monza in a Serie A clash featuring two sides eager to claim all three points. Both clubs will look to control the game and create scoring chances. Can Milan break through the defense, or will Monza find a way to secure victory? Tune in for this compelling showdown!
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 18:00 London Lions vs. Sheffield Sharks (DAZN 5); 18:00 Springers United SC vs. Federal United FC (DAZN 6); 18:00 Surrey 89ers v Cheshire Phoenix (DAZN 7); 18:30 Malaga vs. Bilbao (DAZN 1); 19:00 PVV vs. Inter Moengotapoe (DAZN 2); 19:00 Michigan @ Washington (DAZN 8); 19:00 Indiana @ USC (DAZN 9); 19:00 Penn State @ Oregon (DAZN 10); 19:00 St. George's Colts vs. YMSC (DAZN 11); 20:00 Real Mobay AFC vs. Frazsiers Whip FC (DAZN 4); 20:00 Real Madrid vs. Tenerife (DAZN 12); 20:45 Nebraska @ Michigan State (DAZN 1); 21:00 San Juan Jabloteh vs. La Horquetta Rangers (DAZN 5); 21:30 Commanders @ Jaguars (DAZN 2); 21:30 Commanders @ Jaguars (in French) (DAZN 6); 21:30 Leo Victor vs. Flora (DAZN 7)</desc>
+Istodobno na DAZN-u (UTC): 18:00 London Lions vs. Sheffield Sharks (DAZN 4); 18:00 Springers United SC vs. Federal United FC (DAZN 5); 18:00 Surrey 89ers v Cheshire Phoenix (DAZN 6); 18:30 Malaga vs. Bilbao (DAZN 1); 19:00 PVV vs. Inter Moengotapoe (DAZN 2); 19:00 DePaul @ Providence (DAZN 7); 19:00 Michigan @ Washington (DAZN 8); 19:00 Indiana @ USC (DAZN 9); 19:00 Penn State @ Oregon (DAZN 10); 19:00 St. George's Colts vs. YMSC; 20:00 Real Mobay AFC vs. Frazsiers Whip FC (DAZN 11); 20:00 Real Madrid vs. Tenerife (DAZN 12); 20:45 Nebraska @ Michigan State (DAZN 1); 21:00 Maryland @ Ohio State (DAZN 4); 21:00 Queen’s Park Cricket Club FC vs. Morvant Caledonia United (DAZN 5); 21:00 Eagles FC vs. Police Force FC (DAZN 6); 21:30 Commanders @ Jaguars (DAZN 2); 21:30 Commanders @ Jaguars (in French) (DAZN 7); 21:30 Leo Victor vs. Flora (DAZN 8)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20270102220000 +0000" stop="20270103001500 +0000" channel="CA| DAZN 3 HD">
-    <title lang="en">TT Premier League - Trinidad and Tobago: Eagles FC vs. Club Sando FC</title>
-    <desc lang="en">Watch Soccer action as Eagles FC takes on Club Sando
+  <programme start="20270102230000 +0000" stop="20270103011500 +0000" channel="CA| DAZN 3 HD">
+    <title lang="en">NCAA Women's Basketball: Indiana @ Minnesota</title>
+    <desc lang="en">Watch Basketball action as Indiana takes on Minnesota
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 20:00 Real Mobay AFC vs. Frazsiers Whip FC (DAZN 4); 20:00 Real Madrid vs. Tenerife (DAZN 12); 20:45 Nebraska @ Michigan State (DAZN 1); 21:00 San Juan Jabloteh vs. La Horquetta Rangers (DAZN 5); 21:30 Commanders @ Jaguars (DAZN 2); 21:30 Commanders @ Jaguars (in French) (DAZN 6); 21:30 Leo Victor vs. Flora (DAZN 7); 23:00 Maryland @ UCLA (DAZN 1); 00:00 Somerset Trojans vs. Devonshire Cougars (DAZN 4); 00:00 Voorwaarts vs. Notch (DAZN 5)</desc>
-    <category lang="en">Soccer</category>
-  </programme>
-  <programme start="20270103010000 +0000" stop="20270103043000 +0000" channel="CA| DAZN 3 HD">
-    <title lang="en">NFL Game Pass: Chiefs @ Chargers (in French)</title>
-    <desc lang="en">The Kansas City Chiefs readies to challenge The Los Angeles Chargers in a crucial NFL 26/27 showdown. Can the Chiefs maintain their momentum, or will the Chargers defend their ground successfully? Expect hard-hitting action and strategic plays throughout this riveting divisional clash. Witness every touchdown live!
-(Kraj procijenjen.)
-
-Istodobno na DAZN-u (UTC): 23:00 Maryland @ UCLA (DAZN 1); 00:00 Somerset Trojans vs. Devonshire Cougars (DAZN 4); 00:00 Voorwaarts vs. Notch (DAZN 5); 01:00 Chiefs @ Chargers (DAZN 2); 01:00 Nebraska @ UCLA (DAZN 6); 01:00 Wisconsin @ Illinois (DAZN 7); 01:00 UTEP @ New Mexico (DAZN 8)</desc>
-    <category lang="en">Football</category>
+Istodobno na DAZN-u (UTC): 21:00 Maryland @ Ohio State (DAZN 4); 21:00 Queen’s Park Cricket Club FC vs. Morvant Caledonia United (DAZN 5); 21:00 Eagles FC vs. Police Force FC (DAZN 6); 21:30 Commanders @ Jaguars (DAZN 2); 21:30 Commanders @ Jaguars (in French) (DAZN 7); 21:30 Leo Victor vs. Flora (DAZN 8); 23:00 Maryland @ UCLA (DAZN 1); 23:00 San Juan Jabloteh vs. La Horquetta Rangers (DAZN 9); 23:00 Central FC vs. Point Fortin Civic (DAZN 10); 00:00 Somerset Trojans vs. Devonshire Cougars (DAZN 4); 00:00 Voorwaarts vs. Notch (DAZN 5); 01:00 Chiefs @ Chargers (DAZN 2); 01:00 Chiefs @ Chargers (in French) (DAZN 6); 01:00 Nebraska @ UCLA (DAZN 7); 01:00 Wisconsin @ Illinois (DAZN 8); 01:00 UTEP @ New Mexico (DAZN 11)</desc>
+    <category lang="en">Basketball</category>
   </programme>
   <programme start="20270103110000 +0000" stop="20270103131500 +0000" channel="CA| DAZN 3 HD">
     <title lang="en">Liga Endesa: Breogán vs. UCAM Murcia</title>
@@ -5713,53 +5719,53 @@ Istodobno na DAZN-u (UTC): 17:00 Toledo @ Michigan (DAZN 5); 18:30 Girona vs. An
 Istodobno na DAZN-u (UTC): 21:00 Oliveirense vs. Portimonense (DAZN 5); 21:00 Oregon @ Ohio State; 22:00 NFL Fantasy Live (DAZN 1); 23:00 NFL Live (DAZN 2); 23:00 USC @ Purdue (DAZN 3); 01:00 Xavier @ Georgetown (DAZN 1); 01:00 Colorado State @ Wisconsin (DAZN 2)</desc>
     <category lang="en">Basketball</category>
   </programme>
-  <programme start="20270101123000 +0000" stop="20270101144500 +0000" channel="CA| DAZN 4 HD">
-    <title lang="en">Higher League - Ethiopia: Dessie Ketema vs. Debre Berhan Ketema</title>
-    <desc lang="en">Watch Soccer action as Dessie City takes on Debre Berhan City
-(Kraj procijenjen.)
-
-Istodobno na DAZN-u (UTC): 12:30 Mishref bin Shannan Cup (DAZN 1); 12:30 Millwall vs. Wolves (DAZN 2); 12:30 Sululta Kefle Ketema vs. Mekele 70 Enderta (DAZN 3)</desc>
-    <category lang="en">Soccer</category>
-  </programme>
-  <programme start="20270101160000 +0000" stop="20270101181500 +0000" channel="CA| DAZN 4 HD">
-    <title lang="en">Super League Basketball: Leicester Riders vs. Liverpool</title>
-    <desc lang="en">Watch Basketball action as Leicester Riders takes on Liverpool
-(Kraj procijenjen.)
-
-Istodobno na DAZN-u (UTC): 12:30 Mishref bin Shannan Cup (DAZN 1); 15:00 Yeka Kefle Ketema vs. Arba Minch Ketema (DAZN 2); 15:00 Wrexham vs. Bolton (DAZN 3); 16:15 Mighty Blackpool FC vs. Diamond Stars FC (DAZN 5); 17:30 Nouakchott Kings vs. FC Tevragh-Zeina (DAZN 1); 17:30 Burnley vs. Sheffield United (DAZN 2)</desc>
-    <category lang="en">Basketball</category>
-  </programme>
-  <programme start="20270102123000 +0000" stop="20270102163000 +0000" channel="CA| DAZN 4 HD">
-    <title lang="en">Ministry of Sports Cup</title>
+  <programme start="20270101131500 +0000" stop="20270101171500 +0000" channel="CA| DAZN 4 HD">
+    <title lang="en">Mishref bin Shannan Cup</title>
     <sub-title lang="en">Riyadh Season Horse Racing</sub-title>
     <desc lang="en">Don't miss any of the Riyadh Season Horse Racing action on DAZN.
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 11:30 Cagliari vs. Genoa (DAZN 1); 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Brighton vs. Man United (DAZN 3); 12:30 Karonga United vs. Silver Strikers (DAZN 5); 12:30 Blue Eagles vs. Kamuzu Barracks FC (DAZN 6); 12:30 Mighty Mukuru Wanderers vs. Civil Service United (DAZN 7); 12:30 Fenerbahçe vs. Galatasaray (DAZN 8); 12:45 Al Wahda vs. Nizwa (DAZN 9); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 10); 12:50 Emirates Club vs. Forte Virtus (DAZN 11); 12:50 Al Dhaid vs. Al Orooba (DAZN 12); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 13); 13:00 Kitwe United vs. Forest Rangers; 13:00 Wealdstone vs. Aldershot; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio; 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 5); 15:00 Liverpool vs. Coventry (DAZN 6); 15:00 Sunderland vs. Hull (DAZN 7)</desc>
+Istodobno na DAZN-u (UTC): 12:30 Millwall vs. Wolves (DAZN 1); 12:30 Sululta Kefle Ketema vs. Mekele 70 Enderta (DAZN 2); 12:30 Dessie Ketema vs. Debre Berhan Ketema (DAZN 3); 15:00 Yeka Kefle Ketema vs. Arba Minch Ketema (DAZN 1); 15:00 Wrexham vs. Bolton (DAZN 2); 16:00 Leicester Riders vs. Liverpool (DAZN 3); 16:15 Mighty Blackpool FC vs. Diamond Stars FC (DAZN 5)</desc>
     <category lang="en">Horse Racing</category>
   </programme>
-  <programme start="20270102170000 +0000" stop="20270102191500 +0000" channel="CA| DAZN 4 HD">
-    <title lang="en">Lega Serie A: Roma vs. Frosinone</title>
-    <desc lang="en">Frosinone readies to challenge Roma in this Serie A 26/27 encounter. The visitors aim to secure valuable points while the home side looks to strengthen their league position. Can Frosinone find a way through, or will Roma control the match? Tune in for what promises to be an intense battle!
+  <programme start="20270102123000 +0000" stop="20270102144500 +0000" channel="CA| DAZN 4 HD">
+    <title lang="en">FDH Bank Premiership - Malawi: Karonga United vs. Silver Strikers</title>
+    <desc lang="en">Watch Soccer action as Silver Strikers takes on Karonga United
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 5); 15:00 Liverpool vs. Coventry (DAZN 6); 15:00 Sunderland vs. Hull (DAZN 7); 15:00 Arsenal vs. Ipswich (DAZN 8); 15:00 Worthing vs. Kidderminster (DAZN 9); 15:00 Fylde vs. Boreham Wood; 15:00 Jeunesse Club vs. ASC Kara; 15:00 Carlisle vs. Solihull Moors; 15:00 Tamworth vs. Gateshead; 15:00 Türk Telekom vs. Bahçeşehir Koleji; 15:00 Dagenham &amp; Redbridge vs. Chelmsford; 15:00 Forest Green vs. Barrow; 15:00 Woking vs. Scunthorpe; 15:00 FC Halifax Town vs. Southend; 15:00 Boston vs. Eastleigh; 15:00 Altrincham vs. Yeovil; 15:00 Hornchurch vs. Hartlepool; 15:00 Sutton vs. Harrogate; 16:00 Olimpia Milano vs. Varese (DAZN 2)</desc>
+Istodobno na DAZN-u (UTC): 11:30 Cagliari vs. Genoa (DAZN 1); 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Brighton vs. Man United (DAZN 3); 12:30 Blue Eagles vs. Kamuzu Barracks FC (DAZN 5); 12:30 Mighty Mukuru Wanderers vs. Civil Service United (DAZN 6); 12:30 Fenerbahçe vs. Galatasaray (DAZN 7); 12:45 Al Wahda vs. Nizwa (DAZN 8); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 9); 12:50 Emirates Club vs. Forte Virtus (DAZN 10); 12:50 Al Dhaid vs. Al Orooba (DAZN 11); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 12); 13:00 Kitwe United vs. Forest Rangers (DAZN 13); 13:00 Wealdstone vs. Aldershot; 13:15 Ministry of Sports Cup; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio; 14:30 Raja Aït Iazza (ARAFF) vs. RS Berkane (RSB)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20270102200000 +0000" stop="20270102221500 +0000" channel="CA| DAZN 4 HD">
-    <title lang="en">Jamaica Women's Premier League: Real Mobay AFC vs. Frazsiers Whip FC</title>
-    <desc lang="en">Watch Soccer action as Real Mobay takes on Frazsiers Whip
+  <programme start="20270102150000 +0000" stop="20270102171500 +0000" channel="CA| DAZN 4 HD">
+    <title lang="en">Premier League: Brentford vs. Crystal Palace</title>
+    <desc lang="en">Watch the Premier League through Fubo Sports.
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 18:00 London Lions vs. Sheffield Sharks (DAZN 5); 18:00 Springers United SC vs. Federal United FC (DAZN 6); 18:00 Surrey 89ers v Cheshire Phoenix (DAZN 7); 18:30 Malaga vs. Bilbao (DAZN 1); 19:00 PVV vs. Inter Moengotapoe (DAZN 2); 19:00 Michigan @ Washington (DAZN 8); 19:00 Indiana @ USC (DAZN 9); 19:00 Penn State @ Oregon (DAZN 10); 19:00 St. George's Colts vs. YMSC (DAZN 11); 19:45 Monza vs. Milan (DAZN 3); 20:00 Real Madrid vs. Tenerife (DAZN 12); 20:45 Nebraska @ Michigan State (DAZN 1); 21:00 San Juan Jabloteh vs. La Horquetta Rangers (DAZN 5); 21:30 Commanders @ Jaguars (DAZN 2); 21:30 Commanders @ Jaguars (in French) (DAZN 6); 21:30 Leo Victor vs. Flora (DAZN 7); 22:00 Eagles FC vs. Club Sando FC (DAZN 3)</desc>
+Istodobno na DAZN-u (UTC): 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 9); 12:50 Emirates Club vs. Forte Virtus (DAZN 10); 12:50 Al Dhaid vs. Al Orooba (DAZN 11); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 12); 13:00 Kitwe United vs. Forest Rangers (DAZN 13); 13:00 Wealdstone vs. Aldershot; 13:15 Ministry of Sports Cup; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio; 14:30 Raja Aït Iazza (ARAFF) vs. RS Berkane (RSB); 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Liverpool vs. Coventry (DAZN 5); 15:00 Sunderland vs. Hull (DAZN 6); 15:00 Arsenal vs. Ipswich (DAZN 7); 15:00 Worthing vs. Kidderminster (DAZN 8); 15:00 Fylde vs. Boreham Wood; 15:00 Jeunesse Club vs. ASC Kara; 15:00 Carlisle vs. Solihull Moors; 15:00 Tamworth vs. Gateshead</desc>
     <category lang="en">Soccer</category>
+  </programme>
+  <programme start="20270102180000 +0000" stop="20270102201500 +0000" channel="CA| DAZN 4 HD">
+    <title lang="en">Super League Basketball: London Lions vs. Sheffield Sharks</title>
+    <desc lang="en">Watch Basketball action as London Lions takes on Sheffield Sharks
+(Kraj procijenjen.)
+
+Istodobno na DAZN-u (UTC): 16:00 Olimpia Milano vs. Varese (DAZN 2); 16:15 Star Sport Academy vs. Bhantal FC (DAZN 1); 16:15 Kamboi Eagles FC vs. East End Lions FC (DAZN 9); 16:15 Ports Authority FC vs. Bo Rangers FC (DAZN 10); 17:00 Roma vs. Frosinone (DAZN 11); 17:00 Purdue @ Rutgers (DAZN 12); 17:00 Iowa @ Ohio State (DAZN 13); 17:00 Obradoiro vs. Valencia; 17:00 Xavier @ Seton Hall; 17:00 Cincinnati @ Texas Tech; 17:30 Bournemouth vs. Aston Villa (DAZN 3); 18:00 Springers United SC vs. Federal United FC (DAZN 5); 18:00 Surrey 89ers v Cheshire Phoenix (DAZN 6); 18:30 Malaga vs. Bilbao (DAZN 1); 19:00 PVV vs. Inter Moengotapoe (DAZN 2); 19:00 DePaul @ Providence (DAZN 7); 19:00 Michigan @ Washington (DAZN 8); 19:00 Indiana @ USC (DAZN 9); 19:00 Penn State @ Oregon (DAZN 10); 19:00 St. George's Colts vs. YMSC</desc>
+    <category lang="en">Basketball</category>
+  </programme>
+  <programme start="20270102210000 +0000" stop="20270102231500 +0000" channel="CA| DAZN 4 HD">
+    <title lang="en">NCAA Women's Basketball: Maryland @ Ohio State</title>
+    <desc lang="en">Watch Basketball action as Maryland takes on Ohio State
+(Kraj procijenjen.)
+
+Istodobno na DAZN-u (UTC): 19:00 PVV vs. Inter Moengotapoe (DAZN 2); 19:00 DePaul @ Providence (DAZN 7); 19:00 Michigan @ Washington (DAZN 8); 19:00 Indiana @ USC (DAZN 9); 19:00 Penn State @ Oregon (DAZN 10); 19:00 St. George's Colts vs. YMSC; 19:45 Monza vs. Milan (DAZN 3); 20:00 Real Mobay AFC vs. Frazsiers Whip FC (DAZN 11); 20:00 Real Madrid vs. Tenerife (DAZN 12); 20:45 Nebraska @ Michigan State (DAZN 1); 21:00 Queen’s Park Cricket Club FC vs. Morvant Caledonia United (DAZN 5); 21:00 Eagles FC vs. Police Force FC (DAZN 6); 21:30 Commanders @ Jaguars (DAZN 2); 21:30 Commanders @ Jaguars (in French) (DAZN 7); 21:30 Leo Victor vs. Flora (DAZN 8); 23:00 Maryland @ UCLA (DAZN 1); 23:00 Indiana @ Minnesota (DAZN 3); 23:00 San Juan Jabloteh vs. La Horquetta Rangers (DAZN 9); 23:00 Central FC vs. Point Fortin Civic (DAZN 10)</desc>
+    <category lang="en">Basketball</category>
   </programme>
   <programme start="20270103000000 +0000" stop="20270103021500 +0000" channel="CA| DAZN 4 HD">
     <title lang="en">Premier League - Bermuda: Somerset Trojans vs. Devonshire Cougars</title>
     <desc lang="en">Watch Soccer action as Devonshire Cougars takes on Somerset Trojans
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 21:30 Commanders @ Jaguars (DAZN 2); 21:30 Commanders @ Jaguars (in French) (DAZN 6); 22:00 Eagles FC vs. Club Sando FC (DAZN 3); 23:00 Maryland @ UCLA (DAZN 1); 00:00 Voorwaarts vs. Notch (DAZN 5); 01:00 Chiefs @ Chargers (DAZN 2); 01:00 Chiefs @ Chargers (in French) (DAZN 3); 01:00 Nebraska @ UCLA (DAZN 6); 01:00 Wisconsin @ Illinois (DAZN 7); 01:00 UTEP @ New Mexico (DAZN 8)</desc>
+Istodobno na DAZN-u (UTC): 21:30 Commanders @ Jaguars (DAZN 2); 21:30 Commanders @ Jaguars (in French) (DAZN 7); 23:00 Maryland @ UCLA (DAZN 1); 23:00 Indiana @ Minnesota (DAZN 3); 23:00 San Juan Jabloteh vs. La Horquetta Rangers (DAZN 9); 23:00 Central FC vs. Point Fortin Civic (DAZN 10); 00:00 Voorwaarts vs. Notch (DAZN 5); 01:00 Chiefs @ Chargers (DAZN 2); 01:00 Chiefs @ Chargers (in French) (DAZN 6); 01:00 Nebraska @ UCLA (DAZN 7); 01:00 Wisconsin @ Illinois (DAZN 8); 01:00 UTEP @ New Mexico (DAZN 11)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20270103110000 +0000" stop="20270103131500 +0000" channel="CA| DAZN 4 HD">
@@ -5828,39 +5834,39 @@ Istodobno na DAZN-u (UTC): 18:30 Girona vs. Andorra (DAZN 1); 19:00 New Haven @ 
     <desc lang="en">Watch Soccer action as Diamond Stars takes on Mighty Blackpool
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:30 Mishref bin Shannan Cup (DAZN 1); 15:00 Yeka Kefle Ketema vs. Arba Minch Ketema (DAZN 2); 15:00 Wrexham vs. Bolton (DAZN 3); 16:00 Leicester Riders vs. Liverpool (DAZN 4); 17:30 Nouakchott Kings vs. FC Tevragh-Zeina (DAZN 1); 17:30 Burnley vs. Sheffield United (DAZN 2)</desc>
+Istodobno na DAZN-u (UTC): 13:15 Mishref bin Shannan Cup (DAZN 4); 15:00 Yeka Kefle Ketema vs. Arba Minch Ketema (DAZN 1); 15:00 Wrexham vs. Bolton (DAZN 2); 16:00 Leicester Riders vs. Liverpool (DAZN 3); 17:30 Nouakchott Kings vs. FC Tevragh-Zeina (DAZN 1); 17:30 Burnley vs. Sheffield United (DAZN 2)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20270102123000 +0000" stop="20270102144500 +0000" channel="CA| DAZN 5 HD">
-    <title lang="en">FDH Bank Premiership - Malawi: Karonga United vs. Silver Strikers</title>
-    <desc lang="en">Watch Soccer action as Silver Strikers takes on Karonga United
+    <title lang="en">FDH Bank Premiership - Malawi: Blue Eagles vs. Kamuzu Barracks FC</title>
+    <desc lang="en">Watch Soccer action as Blue Eagles takes on Kamuzu Barracks
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 11:30 Cagliari vs. Genoa (DAZN 1); 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Brighton vs. Man United (DAZN 3); 12:30 Ministry of Sports Cup (DAZN 4); 12:30 Blue Eagles vs. Kamuzu Barracks FC (DAZN 6); 12:30 Mighty Mukuru Wanderers vs. Civil Service United (DAZN 7); 12:30 Fenerbahçe vs. Galatasaray (DAZN 8); 12:45 Al Wahda vs. Nizwa (DAZN 9); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 10); 12:50 Emirates Club vs. Forte Virtus (DAZN 11); 12:50 Al Dhaid vs. Al Orooba (DAZN 12); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 13); 13:00 Kitwe United vs. Forest Rangers; 13:00 Wealdstone vs. Aldershot; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio</desc>
+Istodobno na DAZN-u (UTC): 11:30 Cagliari vs. Genoa (DAZN 1); 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Brighton vs. Man United (DAZN 3); 12:30 Karonga United vs. Silver Strikers (DAZN 4); 12:30 Mighty Mukuru Wanderers vs. Civil Service United (DAZN 6); 12:30 Fenerbahçe vs. Galatasaray (DAZN 7); 12:45 Al Wahda vs. Nizwa (DAZN 8); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 9); 12:50 Emirates Club vs. Forte Virtus (DAZN 10); 12:50 Al Dhaid vs. Al Orooba (DAZN 11); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 12); 13:00 Kitwe United vs. Forest Rangers (DAZN 13); 13:00 Wealdstone vs. Aldershot; 13:15 Ministry of Sports Cup; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio; 14:30 Raja Aït Iazza (ARAFF) vs. RS Berkane (RSB)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20270102150000 +0000" stop="20270102171500 +0000" channel="CA| DAZN 5 HD">
-    <title lang="en">Premier League: Brentford vs. Crystal Palace</title>
+    <title lang="en">Premier League: Liverpool vs. Coventry</title>
     <desc lang="en">Watch the Premier League through Fubo Sports.
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Ministry of Sports Cup (DAZN 4); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 10); 12:50 Emirates Club vs. Forte Virtus (DAZN 11); 12:50 Al Dhaid vs. Al Orooba (DAZN 12); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 13); 13:00 Kitwe United vs. Forest Rangers; 13:00 Wealdstone vs. Aldershot; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio; 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Liverpool vs. Coventry (DAZN 6); 15:00 Sunderland vs. Hull (DAZN 7); 15:00 Arsenal vs. Ipswich (DAZN 8); 15:00 Worthing vs. Kidderminster (DAZN 9); 15:00 Fylde vs. Boreham Wood; 15:00 Jeunesse Club vs. ASC Kara; 15:00 Carlisle vs. Solihull Moors; 15:00 Tamworth vs. Gateshead; 15:00 Türk Telekom vs. Bahçeşehir Koleji</desc>
+Istodobno na DAZN-u (UTC): 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 9); 12:50 Emirates Club vs. Forte Virtus (DAZN 10); 12:50 Al Dhaid vs. Al Orooba (DAZN 11); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 12); 13:00 Kitwe United vs. Forest Rangers (DAZN 13); 13:00 Wealdstone vs. Aldershot; 13:15 Ministry of Sports Cup; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio; 14:30 Raja Aït Iazza (ARAFF) vs. RS Berkane (RSB); 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 4); 15:00 Sunderland vs. Hull (DAZN 6); 15:00 Arsenal vs. Ipswich (DAZN 7); 15:00 Worthing vs. Kidderminster (DAZN 8); 15:00 Fylde vs. Boreham Wood; 15:00 Jeunesse Club vs. ASC Kara; 15:00 Carlisle vs. Solihull Moors; 15:00 Tamworth vs. Gateshead</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20270102180000 +0000" stop="20270102201500 +0000" channel="CA| DAZN 5 HD">
-    <title lang="en">Super League Basketball: London Lions vs. Sheffield Sharks</title>
-    <desc lang="en">Watch Basketball action as London Lions takes on Sheffield Sharks
+    <title lang="en">Jamaica Women's Premier League: Springers United SC vs. Federal United FC</title>
+    <desc lang="en">Watch Soccer action as Springers United takes on Federal United
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 16:00 Olimpia Milano vs. Varese (DAZN 2); 16:15 Star Sport Academy vs. Bhantal FC (DAZN 1); 16:15 Kamboi Eagles FC vs. East End Lions FC (DAZN 10); 16:15 Ports Authority FC vs. Bo Rangers FC (DAZN 11); 17:00 Roma vs. Frosinone (DAZN 4); 17:00 Purdue @ Rutgers (DAZN 12); 17:00 Iowa @ Ohio State (DAZN 13); 17:00 Obradoiro vs. Valencia; 17:30 Bournemouth vs. Aston Villa (DAZN 3); 18:00 Springers United SC vs. Federal United FC (DAZN 6); 18:00 Surrey 89ers v Cheshire Phoenix (DAZN 7); 18:30 Malaga vs. Bilbao (DAZN 1); 19:00 PVV vs. Inter Moengotapoe (DAZN 2); 19:00 Michigan @ Washington (DAZN 8); 19:00 Indiana @ USC (DAZN 9); 19:00 Penn State @ Oregon (DAZN 10); 19:00 St. George's Colts vs. YMSC (DAZN 11); 19:45 Monza vs. Milan (DAZN 3); 20:00 Real Mobay AFC vs. Frazsiers Whip FC (DAZN 4); 20:00 Real Madrid vs. Tenerife (DAZN 12)</desc>
-    <category lang="en">Basketball</category>
+Istodobno na DAZN-u (UTC): 16:00 Olimpia Milano vs. Varese (DAZN 2); 16:15 Star Sport Academy vs. Bhantal FC (DAZN 1); 16:15 Kamboi Eagles FC vs. East End Lions FC (DAZN 9); 16:15 Ports Authority FC vs. Bo Rangers FC (DAZN 10); 17:00 Roma vs. Frosinone (DAZN 11); 17:00 Purdue @ Rutgers (DAZN 12); 17:00 Iowa @ Ohio State (DAZN 13); 17:00 Obradoiro vs. Valencia; 17:00 Xavier @ Seton Hall; 17:00 Cincinnati @ Texas Tech; 17:30 Bournemouth vs. Aston Villa (DAZN 3); 18:00 London Lions vs. Sheffield Sharks (DAZN 4); 18:00 Surrey 89ers v Cheshire Phoenix (DAZN 6); 18:30 Malaga vs. Bilbao (DAZN 1); 19:00 PVV vs. Inter Moengotapoe (DAZN 2); 19:00 DePaul @ Providence (DAZN 7); 19:00 Michigan @ Washington (DAZN 8); 19:00 Indiana @ USC (DAZN 9); 19:00 Penn State @ Oregon (DAZN 10); 19:00 St. George's Colts vs. YMSC</desc>
+    <category lang="en">Soccer</category>
   </programme>
   <programme start="20270102210000 +0000" stop="20270102231500 +0000" channel="CA| DAZN 5 HD">
-    <title lang="en">TT Premier League - Trinidad and Tobago: San Juan Jabloteh vs. La Horquetta Rangers</title>
-    <desc lang="en">Watch Soccer action as San Juan Jabloteh takes on La Horquetta Rangers
+    <title lang="en">TT Premier League - Trinidad and Tobago: Queen’s Park Cricket Club FC vs. Morvant Caledonia United</title>
+    <desc lang="en">Watch Soccer action as Morvant Caledonia United takes on Queen's Park
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 19:00 PVV vs. Inter Moengotapoe (DAZN 2); 19:00 Michigan @ Washington (DAZN 8); 19:00 Indiana @ USC (DAZN 9); 19:00 Penn State @ Oregon (DAZN 10); 19:00 St. George's Colts vs. YMSC (DAZN 11); 19:45 Monza vs. Milan (DAZN 3); 20:00 Real Mobay AFC vs. Frazsiers Whip FC (DAZN 4); 20:00 Real Madrid vs. Tenerife (DAZN 12); 20:45 Nebraska @ Michigan State (DAZN 1); 21:30 Commanders @ Jaguars (DAZN 2); 21:30 Commanders @ Jaguars (in French) (DAZN 6); 21:30 Leo Victor vs. Flora (DAZN 7); 22:00 Eagles FC vs. Club Sando FC (DAZN 3); 23:00 Maryland @ UCLA (DAZN 1)</desc>
+Istodobno na DAZN-u (UTC): 19:00 PVV vs. Inter Moengotapoe (DAZN 2); 19:00 DePaul @ Providence (DAZN 7); 19:00 Michigan @ Washington (DAZN 8); 19:00 Indiana @ USC (DAZN 9); 19:00 Penn State @ Oregon (DAZN 10); 19:00 St. George's Colts vs. YMSC; 19:45 Monza vs. Milan (DAZN 3); 20:00 Real Mobay AFC vs. Frazsiers Whip FC (DAZN 11); 20:00 Real Madrid vs. Tenerife (DAZN 12); 20:45 Nebraska @ Michigan State (DAZN 1); 21:00 Maryland @ Ohio State (DAZN 4); 21:00 Eagles FC vs. Police Force FC (DAZN 6); 21:30 Commanders @ Jaguars (DAZN 2); 21:30 Commanders @ Jaguars (in French) (DAZN 7); 21:30 Leo Victor vs. Flora (DAZN 8); 23:00 Maryland @ UCLA (DAZN 1); 23:00 Indiana @ Minnesota (DAZN 3); 23:00 San Juan Jabloteh vs. La Horquetta Rangers (DAZN 9); 23:00 Central FC vs. Point Fortin Civic (DAZN 10)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20270103000000 +0000" stop="20270103021500 +0000" channel="CA| DAZN 5 HD">
@@ -5868,7 +5874,7 @@ Istodobno na DAZN-u (UTC): 19:00 PVV vs. Inter Moengotapoe (DAZN 2); 19:00 Michi
     <desc lang="en">Watch Soccer action as Notch takes on Voorwaarts
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 21:30 Commanders @ Jaguars (DAZN 2); 21:30 Commanders @ Jaguars (in French) (DAZN 6); 22:00 Eagles FC vs. Club Sando FC (DAZN 3); 23:00 Maryland @ UCLA (DAZN 1); 00:00 Somerset Trojans vs. Devonshire Cougars (DAZN 4); 01:00 Chiefs @ Chargers (DAZN 2); 01:00 Chiefs @ Chargers (in French) (DAZN 3); 01:00 Nebraska @ UCLA (DAZN 6); 01:00 Wisconsin @ Illinois (DAZN 7); 01:00 UTEP @ New Mexico (DAZN 8)</desc>
+Istodobno na DAZN-u (UTC): 21:30 Commanders @ Jaguars (DAZN 2); 21:30 Commanders @ Jaguars (in French) (DAZN 7); 23:00 Maryland @ UCLA (DAZN 1); 23:00 Indiana @ Minnesota (DAZN 3); 23:00 San Juan Jabloteh vs. La Horquetta Rangers (DAZN 9); 23:00 Central FC vs. Point Fortin Civic (DAZN 10); 00:00 Somerset Trojans vs. Devonshire Cougars (DAZN 4); 01:00 Chiefs @ Chargers (DAZN 2); 01:00 Chiefs @ Chargers (in French) (DAZN 6); 01:00 Nebraska @ UCLA (DAZN 7); 01:00 Wisconsin @ Illinois (DAZN 8); 01:00 UTEP @ New Mexico (DAZN 11)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20270103113000 +0000" stop="20270103134500 +0000" channel="CA| DAZN 5 HD">
@@ -5918,44 +5924,45 @@ Istodobno na DAZN-u (UTC): 17:00 Bilbao vs. Força Lleida (DAZN 3); 17:00 Breog�
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20270102123000 +0000" stop="20270102144500 +0000" channel="CA| DAZN 6 HD">
-    <title lang="en">FDH Bank Premiership - Malawi: Blue Eagles vs. Kamuzu Barracks FC</title>
-    <desc lang="en">Watch Soccer action as Blue Eagles takes on Kamuzu Barracks
+    <title lang="en">FDH Bank Premiership - Malawi: Mighty Mukuru Wanderers vs. Civil Service United</title>
+    <desc lang="en">Watch Soccer action as Mighty Wanderers takes on Civil Service United
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 11:30 Cagliari vs. Genoa (DAZN 1); 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Brighton vs. Man United (DAZN 3); 12:30 Ministry of Sports Cup (DAZN 4); 12:30 Karonga United vs. Silver Strikers (DAZN 5); 12:30 Mighty Mukuru Wanderers vs. Civil Service United (DAZN 7); 12:30 Fenerbahçe vs. Galatasaray (DAZN 8); 12:45 Al Wahda vs. Nizwa (DAZN 9); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 10); 12:50 Emirates Club vs. Forte Virtus (DAZN 11); 12:50 Al Dhaid vs. Al Orooba (DAZN 12); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 13); 13:00 Kitwe United vs. Forest Rangers; 13:00 Wealdstone vs. Aldershot; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio</desc>
+Istodobno na DAZN-u (UTC): 11:30 Cagliari vs. Genoa (DAZN 1); 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Brighton vs. Man United (DAZN 3); 12:30 Karonga United vs. Silver Strikers (DAZN 4); 12:30 Blue Eagles vs. Kamuzu Barracks FC (DAZN 5); 12:30 Fenerbahçe vs. Galatasaray (DAZN 7); 12:45 Al Wahda vs. Nizwa (DAZN 8); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 9); 12:50 Emirates Club vs. Forte Virtus (DAZN 10); 12:50 Al Dhaid vs. Al Orooba (DAZN 11); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 12); 13:00 Kitwe United vs. Forest Rangers (DAZN 13); 13:00 Wealdstone vs. Aldershot; 13:15 Ministry of Sports Cup; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio; 14:30 Raja Aït Iazza (ARAFF) vs. RS Berkane (RSB)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20270102150000 +0000" stop="20270102171500 +0000" channel="CA| DAZN 6 HD">
-    <title lang="en">Premier League: Liverpool vs. Coventry</title>
+    <title lang="en">Premier League: Sunderland vs. Hull</title>
     <desc lang="en">Watch the Premier League through Fubo Sports.
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Ministry of Sports Cup (DAZN 4); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 10); 12:50 Emirates Club vs. Forte Virtus (DAZN 11); 12:50 Al Dhaid vs. Al Orooba (DAZN 12); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 13); 13:00 Kitwe United vs. Forest Rangers; 13:00 Wealdstone vs. Aldershot; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio; 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 5); 15:00 Sunderland vs. Hull (DAZN 7); 15:00 Arsenal vs. Ipswich (DAZN 8); 15:00 Worthing vs. Kidderminster (DAZN 9); 15:00 Fylde vs. Boreham Wood; 15:00 Jeunesse Club vs. ASC Kara; 15:00 Carlisle vs. Solihull Moors; 15:00 Tamworth vs. Gateshead; 15:00 Türk Telekom vs. Bahçeşehir Koleji</desc>
+Istodobno na DAZN-u (UTC): 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 9); 12:50 Emirates Club vs. Forte Virtus (DAZN 10); 12:50 Al Dhaid vs. Al Orooba (DAZN 11); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 12); 13:00 Kitwe United vs. Forest Rangers (DAZN 13); 13:00 Wealdstone vs. Aldershot; 13:15 Ministry of Sports Cup; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio; 14:30 Raja Aït Iazza (ARAFF) vs. RS Berkane (RSB); 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 4); 15:00 Liverpool vs. Coventry (DAZN 5); 15:00 Arsenal vs. Ipswich (DAZN 7); 15:00 Worthing vs. Kidderminster (DAZN 8); 15:00 Fylde vs. Boreham Wood; 15:00 Jeunesse Club vs. ASC Kara; 15:00 Carlisle vs. Solihull Moors; 15:00 Tamworth vs. Gateshead</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20270102180000 +0000" stop="20270102201500 +0000" channel="CA| DAZN 6 HD">
-    <title lang="en">Jamaica Women's Premier League: Springers United SC vs. Federal United FC</title>
-    <desc lang="en">Watch Soccer action as Springers United takes on Federal United
+    <title lang="en">Surrey 89ers v Cheshire Phoenix</title>
+    <sub-title lang="en">Super League Basketball</sub-title>
+    <desc lang="en">Watch Basketball action as Cheshire Phoenix takes on Surrey 89ers
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 16:00 Olimpia Milano vs. Varese (DAZN 2); 16:15 Star Sport Academy vs. Bhantal FC (DAZN 1); 16:15 Kamboi Eagles FC vs. East End Lions FC (DAZN 10); 16:15 Ports Authority FC vs. Bo Rangers FC (DAZN 11); 17:00 Roma vs. Frosinone (DAZN 4); 17:00 Purdue @ Rutgers (DAZN 12); 17:00 Iowa @ Ohio State (DAZN 13); 17:00 Obradoiro vs. Valencia; 17:30 Bournemouth vs. Aston Villa (DAZN 3); 18:00 London Lions vs. Sheffield Sharks (DAZN 5); 18:00 Surrey 89ers v Cheshire Phoenix (DAZN 7); 18:30 Malaga vs. Bilbao (DAZN 1); 19:00 PVV vs. Inter Moengotapoe (DAZN 2); 19:00 Michigan @ Washington (DAZN 8); 19:00 Indiana @ USC (DAZN 9); 19:00 Penn State @ Oregon (DAZN 10); 19:00 St. George's Colts vs. YMSC (DAZN 11); 19:45 Monza vs. Milan (DAZN 3); 20:00 Real Mobay AFC vs. Frazsiers Whip FC (DAZN 4); 20:00 Real Madrid vs. Tenerife (DAZN 12)</desc>
+Istodobno na DAZN-u (UTC): 16:00 Olimpia Milano vs. Varese (DAZN 2); 16:15 Star Sport Academy vs. Bhantal FC (DAZN 1); 16:15 Kamboi Eagles FC vs. East End Lions FC (DAZN 9); 16:15 Ports Authority FC vs. Bo Rangers FC (DAZN 10); 17:00 Roma vs. Frosinone (DAZN 11); 17:00 Purdue @ Rutgers (DAZN 12); 17:00 Iowa @ Ohio State (DAZN 13); 17:00 Obradoiro vs. Valencia; 17:00 Xavier @ Seton Hall; 17:00 Cincinnati @ Texas Tech; 17:30 Bournemouth vs. Aston Villa (DAZN 3); 18:00 London Lions vs. Sheffield Sharks (DAZN 4); 18:00 Springers United SC vs. Federal United FC (DAZN 5); 18:30 Malaga vs. Bilbao (DAZN 1); 19:00 PVV vs. Inter Moengotapoe (DAZN 2); 19:00 DePaul @ Providence (DAZN 7); 19:00 Michigan @ Washington (DAZN 8); 19:00 Indiana @ USC (DAZN 9); 19:00 Penn State @ Oregon (DAZN 10); 19:00 St. George's Colts vs. YMSC</desc>
+    <category lang="en">Basketball</category>
+  </programme>
+  <programme start="20270102210000 +0000" stop="20270102231500 +0000" channel="CA| DAZN 6 HD">
+    <title lang="en">TT Premier League - Trinidad and Tobago: Eagles FC vs. Police Force FC</title>
+    <desc lang="en">Watch Soccer action as Eagles FC takes on Police Force
+(Kraj procijenjen.)
+
+Istodobno na DAZN-u (UTC): 19:00 PVV vs. Inter Moengotapoe (DAZN 2); 19:00 DePaul @ Providence (DAZN 7); 19:00 Michigan @ Washington (DAZN 8); 19:00 Indiana @ USC (DAZN 9); 19:00 Penn State @ Oregon (DAZN 10); 19:00 St. George's Colts vs. YMSC; 19:45 Monza vs. Milan (DAZN 3); 20:00 Real Mobay AFC vs. Frazsiers Whip FC (DAZN 11); 20:00 Real Madrid vs. Tenerife (DAZN 12); 20:45 Nebraska @ Michigan State (DAZN 1); 21:00 Maryland @ Ohio State (DAZN 4); 21:00 Queen’s Park Cricket Club FC vs. Morvant Caledonia United (DAZN 5); 21:30 Commanders @ Jaguars (DAZN 2); 21:30 Commanders @ Jaguars (in French) (DAZN 7); 21:30 Leo Victor vs. Flora (DAZN 8); 23:00 Maryland @ UCLA (DAZN 1); 23:00 Indiana @ Minnesota (DAZN 3); 23:00 San Juan Jabloteh vs. La Horquetta Rangers (DAZN 9); 23:00 Central FC vs. Point Fortin Civic (DAZN 10)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20270102213000 +0000" stop="20270103010000 +0000" channel="CA| DAZN 6 HD">
-    <title lang="en">NFL Game Pass: Commanders @ Jaguars (in French)</title>
-    <desc lang="en">The Jacksonville Jaguars is up against The Washington Commanders in NFL 26/27 action. Can the Jaguars protect their home field, or will the Commanders claim victory on the road? This conference matchup could shape playoff hopes as both sides battle for crucial positioning. Tune in to witness every electrifying moment!
+  <programme start="20270103010000 +0000" stop="20270103043000 +0000" channel="CA| DAZN 6 HD">
+    <title lang="en">NFL Game Pass: Chiefs @ Chargers (in French)</title>
+    <desc lang="en">The Kansas City Chiefs readies to challenge The Los Angeles Chargers in a crucial NFL 26/27 showdown. Can the Chiefs maintain their momentum, or will the Chargers defend their ground successfully? Expect hard-hitting action and strategic plays throughout this riveting divisional clash. Witness every touchdown live!
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 19:45 Monza vs. Milan (DAZN 3); 20:00 Real Mobay AFC vs. Frazsiers Whip FC (DAZN 4); 20:00 Real Madrid vs. Tenerife (DAZN 12); 20:45 Nebraska @ Michigan State (DAZN 1); 21:00 San Juan Jabloteh vs. La Horquetta Rangers (DAZN 5); 21:30 Commanders @ Jaguars (DAZN 2); 21:30 Leo Victor vs. Flora (DAZN 7); 22:00 Eagles FC vs. Club Sando FC (DAZN 3); 23:00 Maryland @ UCLA (DAZN 1); 00:00 Somerset Trojans vs. Devonshire Cougars (DAZN 4); 00:00 Voorwaarts vs. Notch (DAZN 5)</desc>
+Istodobno na DAZN-u (UTC): 23:00 Maryland @ UCLA (DAZN 1); 23:00 Indiana @ Minnesota (DAZN 3); 23:00 San Juan Jabloteh vs. La Horquetta Rangers (DAZN 9); 23:00 Central FC vs. Point Fortin Civic (DAZN 10); 00:00 Somerset Trojans vs. Devonshire Cougars (DAZN 4); 00:00 Voorwaarts vs. Notch (DAZN 5); 01:00 Chiefs @ Chargers (DAZN 2); 01:00 Nebraska @ UCLA (DAZN 7); 01:00 Wisconsin @ Illinois (DAZN 8); 01:00 UTEP @ New Mexico (DAZN 11)</desc>
     <category lang="en">Football</category>
-  </programme>
-  <programme start="20270103010000 +0000" stop="20270103031500 +0000" channel="CA| DAZN 6 HD">
-    <title lang="en">NCAA Women's Basketball: Nebraska @ UCLA</title>
-    <desc lang="en">Watch Basketball action as Nebraska takes on UCLA
-(Kraj procijenjen.)
-
-Istodobno na DAZN-u (UTC): 23:00 Maryland @ UCLA (DAZN 1); 00:00 Somerset Trojans vs. Devonshire Cougars (DAZN 4); 00:00 Voorwaarts vs. Notch (DAZN 5); 01:00 Chiefs @ Chargers (DAZN 2); 01:00 Chiefs @ Chargers (in French) (DAZN 3); 01:00 Wisconsin @ Illinois (DAZN 7); 01:00 UTEP @ New Mexico (DAZN 8)</desc>
-    <category lang="en">Basketball</category>
   </programme>
   <programme start="20270103113000 +0000" stop="20270103134500 +0000" channel="CA| DAZN 6 HD">
     <title lang="en">Liga Endesa: Andorra vs. CB San Pablo Burgos</title>
@@ -5997,44 +6004,43 @@ Istodobno na DAZN-u (UTC): 17:00 Bilbao vs. Força Lleida (DAZN 3); 17:00 Breog�
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20270102123000 +0000" stop="20270102144500 +0000" channel="CA| DAZN 7 HD">
-    <title lang="en">FDH Bank Premiership - Malawi: Mighty Mukuru Wanderers vs. Civil Service United</title>
-    <desc lang="en">Watch Soccer action as Mighty Wanderers takes on Civil Service United
+    <title lang="en">Türkiye BSL: Fenerbahçe vs. Galatasaray</title>
+    <desc lang="en">Watch Basketball action as Galatasaray takes on Fenerbahçe
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 11:30 Cagliari vs. Genoa (DAZN 1); 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Brighton vs. Man United (DAZN 3); 12:30 Ministry of Sports Cup (DAZN 4); 12:30 Karonga United vs. Silver Strikers (DAZN 5); 12:30 Blue Eagles vs. Kamuzu Barracks FC (DAZN 6); 12:30 Fenerbahçe vs. Galatasaray (DAZN 8); 12:45 Al Wahda vs. Nizwa (DAZN 9); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 10); 12:50 Emirates Club vs. Forte Virtus (DAZN 11); 12:50 Al Dhaid vs. Al Orooba (DAZN 12); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 13); 13:00 Kitwe United vs. Forest Rangers; 13:00 Wealdstone vs. Aldershot; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio</desc>
-    <category lang="en">Soccer</category>
+Istodobno na DAZN-u (UTC): 11:30 Cagliari vs. Genoa (DAZN 1); 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Brighton vs. Man United (DAZN 3); 12:30 Karonga United vs. Silver Strikers (DAZN 4); 12:30 Blue Eagles vs. Kamuzu Barracks FC (DAZN 5); 12:30 Mighty Mukuru Wanderers vs. Civil Service United (DAZN 6); 12:45 Al Wahda vs. Nizwa (DAZN 8); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 9); 12:50 Emirates Club vs. Forte Virtus (DAZN 10); 12:50 Al Dhaid vs. Al Orooba (DAZN 11); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 12); 13:00 Kitwe United vs. Forest Rangers (DAZN 13); 13:00 Wealdstone vs. Aldershot; 13:15 Ministry of Sports Cup; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio; 14:30 Raja Aït Iazza (ARAFF) vs. RS Berkane (RSB)</desc>
+    <category lang="en">Basketball</category>
   </programme>
   <programme start="20270102150000 +0000" stop="20270102171500 +0000" channel="CA| DAZN 7 HD">
-    <title lang="en">Premier League: Sunderland vs. Hull</title>
+    <title lang="en">Premier League: Arsenal vs. Ipswich</title>
     <desc lang="en">Watch the Premier League through Fubo Sports.
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Ministry of Sports Cup (DAZN 4); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 10); 12:50 Emirates Club vs. Forte Virtus (DAZN 11); 12:50 Al Dhaid vs. Al Orooba (DAZN 12); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 13); 13:00 Kitwe United vs. Forest Rangers; 13:00 Wealdstone vs. Aldershot; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio; 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 5); 15:00 Liverpool vs. Coventry (DAZN 6); 15:00 Arsenal vs. Ipswich (DAZN 8); 15:00 Worthing vs. Kidderminster (DAZN 9); 15:00 Fylde vs. Boreham Wood; 15:00 Jeunesse Club vs. ASC Kara; 15:00 Carlisle vs. Solihull Moors; 15:00 Tamworth vs. Gateshead; 15:00 Türk Telekom vs. Bahçeşehir Koleji</desc>
+Istodobno na DAZN-u (UTC): 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 9); 12:50 Emirates Club vs. Forte Virtus (DAZN 10); 12:50 Al Dhaid vs. Al Orooba (DAZN 11); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 12); 13:00 Kitwe United vs. Forest Rangers (DAZN 13); 13:00 Wealdstone vs. Aldershot; 13:15 Ministry of Sports Cup; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio; 14:30 Raja Aït Iazza (ARAFF) vs. RS Berkane (RSB); 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 4); 15:00 Liverpool vs. Coventry (DAZN 5); 15:00 Sunderland vs. Hull (DAZN 6); 15:00 Worthing vs. Kidderminster (DAZN 8); 15:00 Fylde vs. Boreham Wood; 15:00 Jeunesse Club vs. ASC Kara; 15:00 Carlisle vs. Solihull Moors; 15:00 Tamworth vs. Gateshead</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20270102180000 +0000" stop="20270102201500 +0000" channel="CA| DAZN 7 HD">
-    <title lang="en">Surrey 89ers v Cheshire Phoenix</title>
-    <sub-title lang="en">Super League Basketball</sub-title>
-    <desc lang="en">Watch Basketball action as Cheshire Phoenix takes on Surrey 89ers
+  <programme start="20270102190000 +0000" stop="20270102211500 +0000" channel="CA| DAZN 7 HD">
+    <title lang="en">NCAA Men's Basketball: DePaul @ Providence</title>
+    <desc lang="en">Watch Basketball action as DePaul takes on Providence
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 16:00 Olimpia Milano vs. Varese (DAZN 2); 16:15 Star Sport Academy vs. Bhantal FC (DAZN 1); 16:15 Kamboi Eagles FC vs. East End Lions FC (DAZN 10); 16:15 Ports Authority FC vs. Bo Rangers FC (DAZN 11); 17:00 Roma vs. Frosinone (DAZN 4); 17:00 Purdue @ Rutgers (DAZN 12); 17:00 Iowa @ Ohio State (DAZN 13); 17:00 Obradoiro vs. Valencia; 17:30 Bournemouth vs. Aston Villa (DAZN 3); 18:00 London Lions vs. Sheffield Sharks (DAZN 5); 18:00 Springers United SC vs. Federal United FC (DAZN 6); 18:30 Malaga vs. Bilbao (DAZN 1); 19:00 PVV vs. Inter Moengotapoe (DAZN 2); 19:00 Michigan @ Washington (DAZN 8); 19:00 Indiana @ USC (DAZN 9); 19:00 Penn State @ Oregon (DAZN 10); 19:00 St. George's Colts vs. YMSC (DAZN 11); 19:45 Monza vs. Milan (DAZN 3); 20:00 Real Mobay AFC vs. Frazsiers Whip FC (DAZN 4); 20:00 Real Madrid vs. Tenerife (DAZN 12)</desc>
+Istodobno na DAZN-u (UTC): 17:00 Roma vs. Frosinone (DAZN 11); 17:00 Purdue @ Rutgers (DAZN 12); 17:00 Iowa @ Ohio State (DAZN 13); 17:00 Obradoiro vs. Valencia; 17:00 Xavier @ Seton Hall; 17:00 Cincinnati @ Texas Tech; 17:30 Bournemouth vs. Aston Villa (DAZN 3); 18:00 London Lions vs. Sheffield Sharks (DAZN 4); 18:00 Springers United SC vs. Federal United FC (DAZN 5); 18:00 Surrey 89ers v Cheshire Phoenix (DAZN 6); 18:30 Malaga vs. Bilbao (DAZN 1); 19:00 PVV vs. Inter Moengotapoe (DAZN 2); 19:00 Michigan @ Washington (DAZN 8); 19:00 Indiana @ USC (DAZN 9); 19:00 Penn State @ Oregon (DAZN 10); 19:00 St. George's Colts vs. YMSC; 19:45 Monza vs. Milan (DAZN 3); 20:00 Real Mobay AFC vs. Frazsiers Whip FC (DAZN 11); 20:00 Real Madrid vs. Tenerife (DAZN 12); 20:45 Nebraska @ Michigan State (DAZN 1)</desc>
     <category lang="en">Basketball</category>
   </programme>
-  <programme start="20270102213000 +0000" stop="20270102234500 +0000" channel="CA| DAZN 7 HD">
-    <title lang="en">Major League - Suriname: Leo Victor vs. Flora</title>
-    <desc lang="en">Watch Soccer action as Leo Victor takes on Flora
+  <programme start="20270102213000 +0000" stop="20270103010000 +0000" channel="CA| DAZN 7 HD">
+    <title lang="en">NFL Game Pass: Commanders @ Jaguars (in French)</title>
+    <desc lang="en">The Jacksonville Jaguars is up against The Washington Commanders in NFL 26/27 action. Can the Jaguars protect their home field, or will the Commanders claim victory on the road? This conference matchup could shape playoff hopes as both sides battle for crucial positioning. Tune in to witness every electrifying moment!
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 19:45 Monza vs. Milan (DAZN 3); 20:00 Real Mobay AFC vs. Frazsiers Whip FC (DAZN 4); 20:00 Real Madrid vs. Tenerife (DAZN 12); 20:45 Nebraska @ Michigan State (DAZN 1); 21:00 San Juan Jabloteh vs. La Horquetta Rangers (DAZN 5); 21:30 Commanders @ Jaguars (DAZN 2); 21:30 Commanders @ Jaguars (in French) (DAZN 6); 22:00 Eagles FC vs. Club Sando FC (DAZN 3); 23:00 Maryland @ UCLA (DAZN 1)</desc>
-    <category lang="en">Soccer</category>
+Istodobno na DAZN-u (UTC): 19:45 Monza vs. Milan (DAZN 3); 20:00 Real Mobay AFC vs. Frazsiers Whip FC (DAZN 11); 20:00 Real Madrid vs. Tenerife (DAZN 12); 20:45 Nebraska @ Michigan State (DAZN 1); 21:00 Maryland @ Ohio State (DAZN 4); 21:00 Queen’s Park Cricket Club FC vs. Morvant Caledonia United (DAZN 5); 21:00 Eagles FC vs. Police Force FC (DAZN 6); 21:30 Commanders @ Jaguars (DAZN 2); 21:30 Leo Victor vs. Flora (DAZN 8); 23:00 Maryland @ UCLA (DAZN 1); 23:00 Indiana @ Minnesota (DAZN 3); 23:00 San Juan Jabloteh vs. La Horquetta Rangers (DAZN 9); 23:00 Central FC vs. Point Fortin Civic (DAZN 10); 00:00 Somerset Trojans vs. Devonshire Cougars (DAZN 4); 00:00 Voorwaarts vs. Notch (DAZN 5)</desc>
+    <category lang="en">Football</category>
   </programme>
   <programme start="20270103010000 +0000" stop="20270103031500 +0000" channel="CA| DAZN 7 HD">
-    <title lang="en">NCAA Men's Basketball: Wisconsin @ Illinois</title>
-    <desc lang="en">Watch Basketball action as Illinois takes on Wisconsin
+    <title lang="en">NCAA Women's Basketball: Nebraska @ UCLA</title>
+    <desc lang="en">Watch Basketball action as Nebraska takes on UCLA
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 23:00 Maryland @ UCLA (DAZN 1); 00:00 Somerset Trojans vs. Devonshire Cougars (DAZN 4); 00:00 Voorwaarts vs. Notch (DAZN 5); 01:00 Chiefs @ Chargers (DAZN 2); 01:00 Chiefs @ Chargers (in French) (DAZN 3); 01:00 Nebraska @ UCLA (DAZN 6); 01:00 UTEP @ New Mexico (DAZN 8)</desc>
+Istodobno na DAZN-u (UTC): 23:00 Maryland @ UCLA (DAZN 1); 23:00 Indiana @ Minnesota (DAZN 3); 23:00 San Juan Jabloteh vs. La Horquetta Rangers (DAZN 9); 23:00 Central FC vs. Point Fortin Civic (DAZN 10); 00:00 Somerset Trojans vs. Devonshire Cougars (DAZN 4); 00:00 Voorwaarts vs. Notch (DAZN 5); 01:00 Chiefs @ Chargers (DAZN 2); 01:00 Chiefs @ Chargers (in French) (DAZN 6); 01:00 Wisconsin @ Illinois (DAZN 8); 01:00 UTEP @ New Mexico (DAZN 11)</desc>
     <category lang="en">Basketball</category>
   </programme>
   <programme start="20270103123000 +0000" stop="20270103144500 +0000" channel="CA| DAZN 7 HD">
@@ -6069,20 +6075,20 @@ Istodobno na DAZN-u (UTC): 16:00 Caledonia Gladiators vs. Bristol Flyers (DAZN 1
 Istodobno na DAZN-u (UTC): 17:00 Bilbao vs. Força Lleida (DAZN 3); 17:00 Breogán vs. Coruña (DAZN 4); 17:00 Toledo @ Michigan (DAZN 5); 18:30 Girona vs. Andorra (DAZN 1); 19:00 New Haven @ Nebraska (DAZN 2); 19:30 Crystal Palace vs. Bournemouth (DAZN 6); 19:30 Coventry vs. Brentford (DAZN 7); 19:30 Sporting vs. Benfica (DAZN 9); 19:30 Man United vs. Sunderland (DAZN 10); 19:30 Fulham vs. Arsenal (DAZN 11); 19:50 ASC Police vs. FC Nouadhibou (DAZN 12); 20:00 Malaga vs. Obradoiro (DAZN 3); 20:00 UCAM Murcia vs. Joventut (DAZN 4); 20:15 Aston Villa vs. Liverpool (DAZN 13); 20:15 Ipswich vs. Chelsea; 21:00 Oliveirense vs. Portimonense (DAZN 5); 21:00 Oregon @ Ohio State</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20270102123000 +0000" stop="20270102144500 +0000" channel="CA| DAZN 8 HD">
-    <title lang="en">Türkiye BSL: Fenerbahçe vs. Galatasaray</title>
-    <desc lang="en">Watch Basketball action as Galatasaray takes on Fenerbahçe
+  <programme start="20270102124500 +0000" stop="20270102150000 +0000" channel="CA| DAZN 8 HD">
+    <title lang="en">First Division League - Oman: Al Wahda vs. Nizwa</title>
+    <desc lang="en">Watch Soccer action as Nizwa takes on Al Wehda
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 11:30 Cagliari vs. Genoa (DAZN 1); 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Brighton vs. Man United (DAZN 3); 12:30 Ministry of Sports Cup (DAZN 4); 12:30 Karonga United vs. Silver Strikers (DAZN 5); 12:30 Blue Eagles vs. Kamuzu Barracks FC (DAZN 6); 12:30 Mighty Mukuru Wanderers vs. Civil Service United (DAZN 7); 12:45 Al Wahda vs. Nizwa (DAZN 9); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 10); 12:50 Emirates Club vs. Forte Virtus (DAZN 11); 12:50 Al Dhaid vs. Al Orooba (DAZN 12); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 13); 13:00 Kitwe United vs. Forest Rangers; 13:00 Wealdstone vs. Aldershot; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio</desc>
-    <category lang="en">Basketball</category>
+Istodobno na DAZN-u (UTC): 11:30 Cagliari vs. Genoa (DAZN 1); 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Brighton vs. Man United (DAZN 3); 12:30 Karonga United vs. Silver Strikers (DAZN 4); 12:30 Blue Eagles vs. Kamuzu Barracks FC (DAZN 5); 12:30 Mighty Mukuru Wanderers vs. Civil Service United (DAZN 6); 12:30 Fenerbahçe vs. Galatasaray (DAZN 7); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 9); 12:50 Emirates Club vs. Forte Virtus (DAZN 10); 12:50 Al Dhaid vs. Al Orooba (DAZN 11); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 12); 13:00 Kitwe United vs. Forest Rangers (DAZN 13); 13:00 Wealdstone vs. Aldershot; 13:15 Ministry of Sports Cup; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio; 14:30 Raja Aït Iazza (ARAFF) vs. RS Berkane (RSB)</desc>
+    <category lang="en">Soccer</category>
   </programme>
   <programme start="20270102150000 +0000" stop="20270102171500 +0000" channel="CA| DAZN 8 HD">
-    <title lang="en">Premier League: Arsenal vs. Ipswich</title>
-    <desc lang="en">Watch the Premier League through Fubo Sports.
+    <title lang="en">Enterprise National League: Worthing vs. Kidderminster</title>
+    <desc lang="en">Watch Soccer action as Kidderminster Harriers takes on Worthing
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Ministry of Sports Cup (DAZN 4); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 10); 12:50 Emirates Club vs. Forte Virtus (DAZN 11); 12:50 Al Dhaid vs. Al Orooba (DAZN 12); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 13); 13:00 Kitwe United vs. Forest Rangers; 13:00 Wealdstone vs. Aldershot; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio; 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 5); 15:00 Liverpool vs. Coventry (DAZN 6); 15:00 Sunderland vs. Hull (DAZN 7); 15:00 Worthing vs. Kidderminster (DAZN 9); 15:00 Fylde vs. Boreham Wood; 15:00 Jeunesse Club vs. ASC Kara; 15:00 Carlisle vs. Solihull Moors; 15:00 Tamworth vs. Gateshead; 15:00 Türk Telekom vs. Bahçeşehir Koleji</desc>
+Istodobno na DAZN-u (UTC): 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 9); 12:50 Emirates Club vs. Forte Virtus (DAZN 10); 12:50 Al Dhaid vs. Al Orooba (DAZN 11); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 12); 13:00 Kitwe United vs. Forest Rangers (DAZN 13); 13:00 Wealdstone vs. Aldershot; 13:15 Ministry of Sports Cup; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio; 14:30 Raja Aït Iazza (ARAFF) vs. RS Berkane (RSB); 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 4); 15:00 Liverpool vs. Coventry (DAZN 5); 15:00 Sunderland vs. Hull (DAZN 6); 15:00 Arsenal vs. Ipswich (DAZN 7); 15:00 Fylde vs. Boreham Wood; 15:00 Jeunesse Club vs. ASC Kara; 15:00 Carlisle vs. Solihull Moors; 15:00 Tamworth vs. Gateshead</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20270102190000 +0000" stop="20270102211500 +0000" channel="CA| DAZN 8 HD">
@@ -6090,15 +6096,23 @@ Istodobno na DAZN-u (UTC): 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Mi
     <desc lang="en">Watch Basketball action as Michigan takes on Washington
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 17:00 Roma vs. Frosinone (DAZN 4); 17:00 Purdue @ Rutgers (DAZN 12); 17:00 Iowa @ Ohio State (DAZN 13); 17:00 Obradoiro vs. Valencia; 17:30 Bournemouth vs. Aston Villa (DAZN 3); 18:00 London Lions vs. Sheffield Sharks (DAZN 5); 18:00 Springers United SC vs. Federal United FC (DAZN 6); 18:00 Surrey 89ers v Cheshire Phoenix (DAZN 7); 18:30 Malaga vs. Bilbao (DAZN 1); 19:00 PVV vs. Inter Moengotapoe (DAZN 2); 19:00 Indiana @ USC (DAZN 9); 19:00 Penn State @ Oregon (DAZN 10); 19:00 St. George's Colts vs. YMSC (DAZN 11); 19:45 Monza vs. Milan (DAZN 3); 20:00 Real Mobay AFC vs. Frazsiers Whip FC (DAZN 4); 20:00 Real Madrid vs. Tenerife (DAZN 12); 20:45 Nebraska @ Michigan State (DAZN 1); 21:00 San Juan Jabloteh vs. La Horquetta Rangers (DAZN 5)</desc>
+Istodobno na DAZN-u (UTC): 17:00 Roma vs. Frosinone (DAZN 11); 17:00 Purdue @ Rutgers (DAZN 12); 17:00 Iowa @ Ohio State (DAZN 13); 17:00 Obradoiro vs. Valencia; 17:00 Xavier @ Seton Hall; 17:00 Cincinnati @ Texas Tech; 17:30 Bournemouth vs. Aston Villa (DAZN 3); 18:00 London Lions vs. Sheffield Sharks (DAZN 4); 18:00 Springers United SC vs. Federal United FC (DAZN 5); 18:00 Surrey 89ers v Cheshire Phoenix (DAZN 6); 18:30 Malaga vs. Bilbao (DAZN 1); 19:00 PVV vs. Inter Moengotapoe (DAZN 2); 19:00 DePaul @ Providence (DAZN 7); 19:00 Indiana @ USC (DAZN 9); 19:00 Penn State @ Oregon (DAZN 10); 19:00 St. George's Colts vs. YMSC; 19:45 Monza vs. Milan (DAZN 3); 20:00 Real Mobay AFC vs. Frazsiers Whip FC (DAZN 11); 20:00 Real Madrid vs. Tenerife (DAZN 12); 20:45 Nebraska @ Michigan State (DAZN 1)</desc>
     <category lang="en">Basketball</category>
   </programme>
-  <programme start="20270103010000 +0000" stop="20270103031500 +0000" channel="CA| DAZN 8 HD">
-    <title lang="en">NCAA Men's Basketball: UTEP @ New Mexico</title>
-    <desc lang="en">Watch Basketball action as UTEP takes on New Mexico
+  <programme start="20270102213000 +0000" stop="20270102234500 +0000" channel="CA| DAZN 8 HD">
+    <title lang="en">Major League - Suriname: Leo Victor vs. Flora</title>
+    <desc lang="en">Watch Soccer action as Leo Victor takes on Flora
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 23:00 Maryland @ UCLA (DAZN 1); 00:00 Somerset Trojans vs. Devonshire Cougars (DAZN 4); 00:00 Voorwaarts vs. Notch (DAZN 5); 01:00 Chiefs @ Chargers (DAZN 2); 01:00 Chiefs @ Chargers (in French) (DAZN 3); 01:00 Nebraska @ UCLA (DAZN 6); 01:00 Wisconsin @ Illinois (DAZN 7)</desc>
+Istodobno na DAZN-u (UTC): 19:45 Monza vs. Milan (DAZN 3); 20:00 Real Mobay AFC vs. Frazsiers Whip FC (DAZN 11); 20:00 Real Madrid vs. Tenerife (DAZN 12); 20:45 Nebraska @ Michigan State (DAZN 1); 21:00 Maryland @ Ohio State (DAZN 4); 21:00 Queen’s Park Cricket Club FC vs. Morvant Caledonia United (DAZN 5); 21:00 Eagles FC vs. Police Force FC (DAZN 6); 21:30 Commanders @ Jaguars (DAZN 2); 21:30 Commanders @ Jaguars (in French) (DAZN 7); 23:00 Maryland @ UCLA (DAZN 1); 23:00 Indiana @ Minnesota (DAZN 3); 23:00 San Juan Jabloteh vs. La Horquetta Rangers (DAZN 9); 23:00 Central FC vs. Point Fortin Civic (DAZN 10)</desc>
+    <category lang="en">Soccer</category>
+  </programme>
+  <programme start="20270103010000 +0000" stop="20270103031500 +0000" channel="CA| DAZN 8 HD">
+    <title lang="en">NCAA Men's Basketball: Wisconsin @ Illinois</title>
+    <desc lang="en">Watch Basketball action as Illinois takes on Wisconsin
+(Kraj procijenjen.)
+
+Istodobno na DAZN-u (UTC): 23:00 Maryland @ UCLA (DAZN 1); 23:00 Indiana @ Minnesota (DAZN 3); 23:00 San Juan Jabloteh vs. La Horquetta Rangers (DAZN 9); 23:00 Central FC vs. Point Fortin Civic (DAZN 10); 00:00 Somerset Trojans vs. Devonshire Cougars (DAZN 4); 00:00 Voorwaarts vs. Notch (DAZN 5); 01:00 Chiefs @ Chargers (DAZN 2); 01:00 Chiefs @ Chargers (in French) (DAZN 6); 01:00 Nebraska @ UCLA (DAZN 7); 01:00 UTEP @ New Mexico (DAZN 11)</desc>
     <category lang="en">Basketball</category>
   </programme>
   <programme start="20270103123000 +0000" stop="20270103144500 +0000" channel="CA| DAZN 8 HD">
@@ -6132,20 +6146,20 @@ Istodobno na DAZN-u (UTC): 16:00 Caledonia Gladiators vs. Bristol Flyers (DAZN 1
 Istodobno na DAZN-u (UTC): 17:00 Bilbao vs. Força Lleida (DAZN 3); 17:00 Breogán vs. Coruña (DAZN 4); 17:00 Toledo @ Michigan (DAZN 5); 18:30 Girona vs. Andorra (DAZN 1); 19:00 New Haven @ Nebraska (DAZN 2); 19:30 Crystal Palace vs. Bournemouth (DAZN 6); 19:30 Coventry vs. Brentford (DAZN 7); 19:30 Newcastle vs. Nottingham Forest (DAZN 8); 19:30 Man United vs. Sunderland (DAZN 10); 19:30 Fulham vs. Arsenal (DAZN 11); 19:50 ASC Police vs. FC Nouadhibou (DAZN 12); 20:00 Malaga vs. Obradoiro (DAZN 3); 20:00 UCAM Murcia vs. Joventut (DAZN 4); 20:15 Aston Villa vs. Liverpool (DAZN 13); 20:15 Ipswich vs. Chelsea; 21:00 Oliveirense vs. Portimonense (DAZN 5); 21:00 Oregon @ Ohio State; 22:00 NFL Fantasy Live (DAZN 1)</desc>
     <category lang="en">Basketball</category>
   </programme>
-  <programme start="20270102124500 +0000" stop="20270102150000 +0000" channel="CA| DAZN 9 HD">
-    <title lang="en">First Division League - Oman: Al Wahda vs. Nizwa</title>
-    <desc lang="en">Watch Soccer action as Nizwa takes on Al Wehda
+  <programme start="20270102125000 +0000" stop="20270102150500 +0000" channel="CA| DAZN 9 HD">
+    <title lang="en">Division 1 - UAE: Dibba Al Fujairah vs. Dubai City</title>
+    <desc lang="en">Watch Soccer action as Dibba Al Fujairah takes on Dubai City
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 11:30 Cagliari vs. Genoa (DAZN 1); 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Brighton vs. Man United (DAZN 3); 12:30 Ministry of Sports Cup (DAZN 4); 12:30 Karonga United vs. Silver Strikers (DAZN 5); 12:30 Blue Eagles vs. Kamuzu Barracks FC (DAZN 6); 12:30 Mighty Mukuru Wanderers vs. Civil Service United (DAZN 7); 12:30 Fenerbahçe vs. Galatasaray (DAZN 8); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 10); 12:50 Emirates Club vs. Forte Virtus (DAZN 11); 12:50 Al Dhaid vs. Al Orooba (DAZN 12); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 13); 13:00 Kitwe United vs. Forest Rangers; 13:00 Wealdstone vs. Aldershot; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio</desc>
+Istodobno na DAZN-u (UTC): 11:30 Cagliari vs. Genoa (DAZN 1); 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Brighton vs. Man United (DAZN 3); 12:30 Karonga United vs. Silver Strikers (DAZN 4); 12:30 Blue Eagles vs. Kamuzu Barracks FC (DAZN 5); 12:30 Mighty Mukuru Wanderers vs. Civil Service United (DAZN 6); 12:30 Fenerbahçe vs. Galatasaray (DAZN 7); 12:45 Al Wahda vs. Nizwa (DAZN 8); 12:50 Emirates Club vs. Forte Virtus (DAZN 10); 12:50 Al Dhaid vs. Al Orooba (DAZN 11); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 12); 13:00 Kitwe United vs. Forest Rangers (DAZN 13); 13:00 Wealdstone vs. Aldershot; 13:15 Ministry of Sports Cup; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio; 14:30 Raja Aït Iazza (ARAFF) vs. RS Berkane (RSB); 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 4); 15:00 Liverpool vs. Coventry (DAZN 5)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20270102150000 +0000" stop="20270102171500 +0000" channel="CA| DAZN 9 HD">
-    <title lang="en">Enterprise National League: Worthing vs. Kidderminster</title>
-    <desc lang="en">Watch Soccer action as Kidderminster Harriers takes on Worthing
+  <programme start="20270102161500 +0000" stop="20270102183000 +0000" channel="CA| DAZN 9 HD">
+    <title lang="en">Premier League - Sierra Leone: Kamboi Eagles FC vs. East End Lions FC</title>
+    <desc lang="en">Watch Soccer action as Kamboi Eagles takes on East End Lions
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Ministry of Sports Cup (DAZN 4); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 10); 12:50 Emirates Club vs. Forte Virtus (DAZN 11); 12:50 Al Dhaid vs. Al Orooba (DAZN 12); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 13); 13:00 Kitwe United vs. Forest Rangers; 13:00 Wealdstone vs. Aldershot; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio; 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 5); 15:00 Liverpool vs. Coventry (DAZN 6); 15:00 Sunderland vs. Hull (DAZN 7); 15:00 Arsenal vs. Ipswich (DAZN 8); 15:00 Fylde vs. Boreham Wood; 15:00 Jeunesse Club vs. ASC Kara; 15:00 Carlisle vs. Solihull Moors; 15:00 Tamworth vs. Gateshead; 15:00 Türk Telekom vs. Bahçeşehir Koleji</desc>
+Istodobno na DAZN-u (UTC): 13:15 Ministry of Sports Cup; 14:30 Raja Aït Iazza (ARAFF) vs. RS Berkane (RSB); 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 4); 15:00 Liverpool vs. Coventry (DAZN 5); 15:00 Sunderland vs. Hull (DAZN 6); 15:00 Arsenal vs. Ipswich (DAZN 7); 15:00 Worthing vs. Kidderminster (DAZN 8); 15:00 Fylde vs. Boreham Wood; 15:00 Jeunesse Club vs. ASC Kara; 15:00 Carlisle vs. Solihull Moors; 15:00 Tamworth vs. Gateshead; 15:00 Türk Telekom vs. Bahçeşehir Koleji; 15:00 Dagenham &amp; Redbridge vs. Chelmsford; 15:00 Forest Green vs. Barrow; 15:00 Woking vs. Scunthorpe; 15:00 FC Halifax Town vs. Southend; 15:00 Boston vs. Eastleigh; 15:00 Altrincham vs. Yeovil; 15:00 Hornchurch vs. Hartlepool</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20270102190000 +0000" stop="20270102211500 +0000" channel="CA| DAZN 9 HD">
@@ -6153,8 +6167,16 @@ Istodobno na DAZN-u (UTC): 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Mi
     <desc lang="en">Watch Basketball action as Indiana takes on USC
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 17:00 Roma vs. Frosinone (DAZN 4); 17:00 Purdue @ Rutgers (DAZN 12); 17:00 Iowa @ Ohio State (DAZN 13); 17:00 Obradoiro vs. Valencia; 17:30 Bournemouth vs. Aston Villa (DAZN 3); 18:00 London Lions vs. Sheffield Sharks (DAZN 5); 18:00 Springers United SC vs. Federal United FC (DAZN 6); 18:00 Surrey 89ers v Cheshire Phoenix (DAZN 7); 18:30 Malaga vs. Bilbao (DAZN 1); 19:00 PVV vs. Inter Moengotapoe (DAZN 2); 19:00 Michigan @ Washington (DAZN 8); 19:00 Penn State @ Oregon (DAZN 10); 19:00 St. George's Colts vs. YMSC (DAZN 11); 19:45 Monza vs. Milan (DAZN 3); 20:00 Real Mobay AFC vs. Frazsiers Whip FC (DAZN 4); 20:00 Real Madrid vs. Tenerife (DAZN 12); 20:45 Nebraska @ Michigan State (DAZN 1); 21:00 San Juan Jabloteh vs. La Horquetta Rangers (DAZN 5)</desc>
+Istodobno na DAZN-u (UTC): 17:00 Roma vs. Frosinone (DAZN 11); 17:00 Purdue @ Rutgers (DAZN 12); 17:00 Iowa @ Ohio State (DAZN 13); 17:00 Obradoiro vs. Valencia; 17:00 Xavier @ Seton Hall; 17:00 Cincinnati @ Texas Tech; 17:30 Bournemouth vs. Aston Villa (DAZN 3); 18:00 London Lions vs. Sheffield Sharks (DAZN 4); 18:00 Springers United SC vs. Federal United FC (DAZN 5); 18:00 Surrey 89ers v Cheshire Phoenix (DAZN 6); 18:30 Malaga vs. Bilbao (DAZN 1); 19:00 PVV vs. Inter Moengotapoe (DAZN 2); 19:00 DePaul @ Providence (DAZN 7); 19:00 Michigan @ Washington (DAZN 8); 19:00 Penn State @ Oregon (DAZN 10); 19:00 St. George's Colts vs. YMSC; 19:45 Monza vs. Milan (DAZN 3); 20:00 Real Mobay AFC vs. Frazsiers Whip FC (DAZN 11); 20:00 Real Madrid vs. Tenerife (DAZN 12); 20:45 Nebraska @ Michigan State (DAZN 1)</desc>
     <category lang="en">Basketball</category>
+  </programme>
+  <programme start="20270102230000 +0000" stop="20270103011500 +0000" channel="CA| DAZN 9 HD">
+    <title lang="en">TT Premier League - Trinidad and Tobago: San Juan Jabloteh vs. La Horquetta Rangers</title>
+    <desc lang="en">Watch Soccer action as San Juan Jabloteh takes on La Horquetta Rangers
+(Kraj procijenjen.)
+
+Istodobno na DAZN-u (UTC): 21:00 Maryland @ Ohio State (DAZN 4); 21:00 Queen’s Park Cricket Club FC vs. Morvant Caledonia United (DAZN 5); 21:00 Eagles FC vs. Police Force FC (DAZN 6); 21:30 Commanders @ Jaguars (DAZN 2); 21:30 Commanders @ Jaguars (in French) (DAZN 7); 21:30 Leo Victor vs. Flora (DAZN 8); 23:00 Maryland @ UCLA (DAZN 1); 23:00 Indiana @ Minnesota (DAZN 3); 23:00 Central FC vs. Point Fortin Civic (DAZN 10); 00:00 Somerset Trojans vs. Devonshire Cougars (DAZN 4); 00:00 Voorwaarts vs. Notch (DAZN 5); 01:00 Chiefs @ Chargers (DAZN 2); 01:00 Chiefs @ Chargers (in French) (DAZN 6); 01:00 Nebraska @ UCLA (DAZN 7); 01:00 Wisconsin @ Illinois (DAZN 8); 01:00 UTEP @ New Mexico (DAZN 11)</desc>
+    <category lang="en">Soccer</category>
   </programme>
   <programme start="20270103123000 +0000" stop="20270103144500 +0000" channel="CA| DAZN 9 HD">
     <title lang="en">FDH Bank Premiership - Malawi: Masters FC vs. Moyale Barracks</title>
@@ -6189,19 +6211,19 @@ Istodobno na DAZN-u (UTC): 17:00 Bilbao vs. Força Lleida (DAZN 3); 17:00 Breog�
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20270102125000 +0000" stop="20270102150500 +0000" channel="CA| DAZN 10 HD">
-    <title lang="en">Division 1 - UAE: Dibba Al Fujairah vs. Dubai City</title>
-    <desc lang="en">Watch Soccer action as Dibba Al Fujairah takes on Dubai City
+    <title lang="en">Division 1 - UAE: Emirates Club vs. Forte Virtus</title>
+    <desc lang="en">Watch Soccer action as Emirates takes on Forte Virtus
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 11:30 Cagliari vs. Genoa (DAZN 1); 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Brighton vs. Man United (DAZN 3); 12:30 Ministry of Sports Cup (DAZN 4); 12:30 Karonga United vs. Silver Strikers (DAZN 5); 12:30 Blue Eagles vs. Kamuzu Barracks FC (DAZN 6); 12:30 Mighty Mukuru Wanderers vs. Civil Service United (DAZN 7); 12:30 Fenerbahçe vs. Galatasaray (DAZN 8); 12:45 Al Wahda vs. Nizwa (DAZN 9); 12:50 Emirates Club vs. Forte Virtus (DAZN 11); 12:50 Al Dhaid vs. Al Orooba (DAZN 12); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 13); 13:00 Kitwe United vs. Forest Rangers; 13:00 Wealdstone vs. Aldershot; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio; 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 5); 15:00 Liverpool vs. Coventry (DAZN 6); 15:00 Sunderland vs. Hull (DAZN 7)</desc>
+Istodobno na DAZN-u (UTC): 11:30 Cagliari vs. Genoa (DAZN 1); 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Brighton vs. Man United (DAZN 3); 12:30 Karonga United vs. Silver Strikers (DAZN 4); 12:30 Blue Eagles vs. Kamuzu Barracks FC (DAZN 5); 12:30 Mighty Mukuru Wanderers vs. Civil Service United (DAZN 6); 12:30 Fenerbahçe vs. Galatasaray (DAZN 7); 12:45 Al Wahda vs. Nizwa (DAZN 8); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 9); 12:50 Al Dhaid vs. Al Orooba (DAZN 11); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 12); 13:00 Kitwe United vs. Forest Rangers (DAZN 13); 13:00 Wealdstone vs. Aldershot; 13:15 Ministry of Sports Cup; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio; 14:30 Raja Aït Iazza (ARAFF) vs. RS Berkane (RSB); 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 4); 15:00 Liverpool vs. Coventry (DAZN 5)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20270102161500 +0000" stop="20270102183000 +0000" channel="CA| DAZN 10 HD">
-    <title lang="en">Premier League - Sierra Leone: Kamboi Eagles FC vs. East End Lions FC</title>
-    <desc lang="en">Watch Soccer action as Kamboi Eagles takes on East End Lions
+    <title lang="en">Premier League - Sierra Leone: Ports Authority FC vs. Bo Rangers FC</title>
+    <desc lang="en">Watch Soccer action as Ports Authority takes on Bo Rangers
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:30 Ministry of Sports Cup (DAZN 4); 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 5); 15:00 Liverpool vs. Coventry (DAZN 6); 15:00 Sunderland vs. Hull (DAZN 7); 15:00 Arsenal vs. Ipswich (DAZN 8); 15:00 Worthing vs. Kidderminster (DAZN 9); 15:00 Fylde vs. Boreham Wood; 15:00 Jeunesse Club vs. ASC Kara; 15:00 Carlisle vs. Solihull Moors; 15:00 Tamworth vs. Gateshead; 15:00 Türk Telekom vs. Bahçeşehir Koleji; 15:00 Dagenham &amp; Redbridge vs. Chelmsford; 15:00 Forest Green vs. Barrow; 15:00 Woking vs. Scunthorpe; 15:00 FC Halifax Town vs. Southend; 15:00 Boston vs. Eastleigh; 15:00 Altrincham vs. Yeovil; 15:00 Hornchurch vs. Hartlepool; 15:00 Sutton vs. Harrogate</desc>
+Istodobno na DAZN-u (UTC): 13:15 Ministry of Sports Cup; 14:30 Raja Aït Iazza (ARAFF) vs. RS Berkane (RSB); 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 4); 15:00 Liverpool vs. Coventry (DAZN 5); 15:00 Sunderland vs. Hull (DAZN 6); 15:00 Arsenal vs. Ipswich (DAZN 7); 15:00 Worthing vs. Kidderminster (DAZN 8); 15:00 Fylde vs. Boreham Wood; 15:00 Jeunesse Club vs. ASC Kara; 15:00 Carlisle vs. Solihull Moors; 15:00 Tamworth vs. Gateshead; 15:00 Türk Telekom vs. Bahçeşehir Koleji; 15:00 Dagenham &amp; Redbridge vs. Chelmsford; 15:00 Forest Green vs. Barrow; 15:00 Woking vs. Scunthorpe; 15:00 FC Halifax Town vs. Southend; 15:00 Boston vs. Eastleigh; 15:00 Altrincham vs. Yeovil; 15:00 Hornchurch vs. Hartlepool</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20270102190000 +0000" stop="20270102211500 +0000" channel="CA| DAZN 10 HD">
@@ -6209,8 +6231,15 @@ Istodobno na DAZN-u (UTC): 12:30 Ministry of Sports Cup (DAZN 4); 15:00 Nottingh
     <desc lang="en">Watch Basketball action as Oregon takes on Penn State
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 17:00 Roma vs. Frosinone (DAZN 4); 17:00 Purdue @ Rutgers (DAZN 12); 17:00 Iowa @ Ohio State (DAZN 13); 17:00 Obradoiro vs. Valencia; 17:30 Bournemouth vs. Aston Villa (DAZN 3); 18:00 London Lions vs. Sheffield Sharks (DAZN 5); 18:00 Springers United SC vs. Federal United FC (DAZN 6); 18:00 Surrey 89ers v Cheshire Phoenix (DAZN 7); 18:30 Malaga vs. Bilbao (DAZN 1); 19:00 PVV vs. Inter Moengotapoe (DAZN 2); 19:00 Michigan @ Washington (DAZN 8); 19:00 Indiana @ USC (DAZN 9); 19:00 St. George's Colts vs. YMSC (DAZN 11); 19:45 Monza vs. Milan (DAZN 3); 20:00 Real Mobay AFC vs. Frazsiers Whip FC (DAZN 4); 20:00 Real Madrid vs. Tenerife (DAZN 12); 20:45 Nebraska @ Michigan State (DAZN 1); 21:00 San Juan Jabloteh vs. La Horquetta Rangers (DAZN 5)</desc>
+Istodobno na DAZN-u (UTC): 17:00 Roma vs. Frosinone (DAZN 11); 17:00 Purdue @ Rutgers (DAZN 12); 17:00 Iowa @ Ohio State (DAZN 13); 17:00 Obradoiro vs. Valencia; 17:00 Xavier @ Seton Hall; 17:00 Cincinnati @ Texas Tech; 17:30 Bournemouth vs. Aston Villa (DAZN 3); 18:00 London Lions vs. Sheffield Sharks (DAZN 4); 18:00 Springers United SC vs. Federal United FC (DAZN 5); 18:00 Surrey 89ers v Cheshire Phoenix (DAZN 6); 18:30 Malaga vs. Bilbao (DAZN 1); 19:00 PVV vs. Inter Moengotapoe (DAZN 2); 19:00 DePaul @ Providence (DAZN 7); 19:00 Michigan @ Washington (DAZN 8); 19:00 Indiana @ USC (DAZN 9); 19:00 St. George's Colts vs. YMSC; 19:45 Monza vs. Milan (DAZN 3); 20:00 Real Mobay AFC vs. Frazsiers Whip FC (DAZN 11); 20:00 Real Madrid vs. Tenerife (DAZN 12); 20:45 Nebraska @ Michigan State (DAZN 1)</desc>
     <category lang="en">Basketball</category>
+  </programme>
+  <programme start="20270102230000 +0000" stop="20270103011500 +0000" channel="CA| DAZN 10 HD">
+    <title lang="en">TT Premier League - Trinidad and Tobago: Central FC vs. Point Fortin Civic</title>
+    <desc lang="en">(Kraj procijenjen.)
+
+Istodobno na DAZN-u (UTC): 21:00 Maryland @ Ohio State (DAZN 4); 21:00 Queen’s Park Cricket Club FC vs. Morvant Caledonia United (DAZN 5); 21:00 Eagles FC vs. Police Force FC (DAZN 6); 21:30 Commanders @ Jaguars (DAZN 2); 21:30 Commanders @ Jaguars (in French) (DAZN 7); 21:30 Leo Victor vs. Flora (DAZN 8); 23:00 Maryland @ UCLA (DAZN 1); 23:00 Indiana @ Minnesota (DAZN 3); 23:00 San Juan Jabloteh vs. La Horquetta Rangers (DAZN 9); 00:00 Somerset Trojans vs. Devonshire Cougars (DAZN 4); 00:00 Voorwaarts vs. Notch (DAZN 5); 01:00 Chiefs @ Chargers (DAZN 2); 01:00 Chiefs @ Chargers (in French) (DAZN 6); 01:00 Nebraska @ UCLA (DAZN 7); 01:00 Wisconsin @ Illinois (DAZN 8); 01:00 UTEP @ New Mexico (DAZN 11)</desc>
+    <category lang="en">Soccer</category>
   </programme>
   <programme start="20270103123000 +0000" stop="20270103144500 +0000" channel="CA| DAZN 10 HD">
     <title lang="en">FDH Bank Premiership - Malawi: FCB Nyasa Big Bullets vs. Ekhaya FC</title>
@@ -6244,28 +6273,36 @@ Istodobno na DAZN-u (UTC): 17:00 Bilbao vs. Força Lleida (DAZN 3); 17:00 Breog�
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20270102125000 +0000" stop="20270102150500 +0000" channel="CA| DAZN 11 HD">
-    <title lang="en">Division 1 - UAE: Emirates Club vs. Forte Virtus</title>
-    <desc lang="en">Watch Soccer action as Emirates takes on Forte Virtus
+    <title lang="en">Division 1 - UAE: Al Dhaid vs. Al Orooba</title>
+    <desc lang="en">Watch Soccer action as Al Orooba takes on Al Dhaid
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 11:30 Cagliari vs. Genoa (DAZN 1); 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Brighton vs. Man United (DAZN 3); 12:30 Ministry of Sports Cup (DAZN 4); 12:30 Karonga United vs. Silver Strikers (DAZN 5); 12:30 Blue Eagles vs. Kamuzu Barracks FC (DAZN 6); 12:30 Mighty Mukuru Wanderers vs. Civil Service United (DAZN 7); 12:30 Fenerbahçe vs. Galatasaray (DAZN 8); 12:45 Al Wahda vs. Nizwa (DAZN 9); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 10); 12:50 Al Dhaid vs. Al Orooba (DAZN 12); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 13); 13:00 Kitwe United vs. Forest Rangers; 13:00 Wealdstone vs. Aldershot; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio; 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 5); 15:00 Liverpool vs. Coventry (DAZN 6); 15:00 Sunderland vs. Hull (DAZN 7)</desc>
+Istodobno na DAZN-u (UTC): 11:30 Cagliari vs. Genoa (DAZN 1); 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Brighton vs. Man United (DAZN 3); 12:30 Karonga United vs. Silver Strikers (DAZN 4); 12:30 Blue Eagles vs. Kamuzu Barracks FC (DAZN 5); 12:30 Mighty Mukuru Wanderers vs. Civil Service United (DAZN 6); 12:30 Fenerbahçe vs. Galatasaray (DAZN 7); 12:45 Al Wahda vs. Nizwa (DAZN 8); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 9); 12:50 Emirates Club vs. Forte Virtus (DAZN 10); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 12); 13:00 Kitwe United vs. Forest Rangers (DAZN 13); 13:00 Wealdstone vs. Aldershot; 13:15 Ministry of Sports Cup; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio; 14:30 Raja Aït Iazza (ARAFF) vs. RS Berkane (RSB); 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 4); 15:00 Liverpool vs. Coventry (DAZN 5)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20270102161500 +0000" stop="20270102183000 +0000" channel="CA| DAZN 11 HD">
-    <title lang="en">Premier League - Sierra Leone: Ports Authority FC vs. Bo Rangers FC</title>
-    <desc lang="en">Watch Soccer action as Ports Authority takes on Bo Rangers
+  <programme start="20270102170000 +0000" stop="20270102191500 +0000" channel="CA| DAZN 11 HD">
+    <title lang="en">Lega Serie A: Roma vs. Frosinone</title>
+    <desc lang="en">Frosinone readies to challenge Roma in this Serie A 26/27 encounter. The visitors aim to secure valuable points while the home side looks to strengthen their league position. Can Frosinone find a way through, or will Roma control the match? Tune in for what promises to be an intense battle!
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 12:30 Ministry of Sports Cup (DAZN 4); 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 5); 15:00 Liverpool vs. Coventry (DAZN 6); 15:00 Sunderland vs. Hull (DAZN 7); 15:00 Arsenal vs. Ipswich (DAZN 8); 15:00 Worthing vs. Kidderminster (DAZN 9); 15:00 Fylde vs. Boreham Wood; 15:00 Jeunesse Club vs. ASC Kara; 15:00 Carlisle vs. Solihull Moors; 15:00 Tamworth vs. Gateshead; 15:00 Türk Telekom vs. Bahçeşehir Koleji; 15:00 Dagenham &amp; Redbridge vs. Chelmsford; 15:00 Forest Green vs. Barrow; 15:00 Woking vs. Scunthorpe; 15:00 FC Halifax Town vs. Southend; 15:00 Boston vs. Eastleigh; 15:00 Altrincham vs. Yeovil; 15:00 Hornchurch vs. Hartlepool; 15:00 Sutton vs. Harrogate</desc>
+Istodobno na DAZN-u (UTC): 13:15 Ministry of Sports Cup; 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 4); 15:00 Liverpool vs. Coventry (DAZN 5); 15:00 Sunderland vs. Hull (DAZN 6); 15:00 Arsenal vs. Ipswich (DAZN 7); 15:00 Worthing vs. Kidderminster (DAZN 8); 15:00 Fylde vs. Boreham Wood; 15:00 Jeunesse Club vs. ASC Kara; 15:00 Carlisle vs. Solihull Moors; 15:00 Tamworth vs. Gateshead; 15:00 Türk Telekom vs. Bahçeşehir Koleji; 15:00 Dagenham &amp; Redbridge vs. Chelmsford; 15:00 Forest Green vs. Barrow; 15:00 Woking vs. Scunthorpe; 15:00 FC Halifax Town vs. Southend; 15:00 Boston vs. Eastleigh; 15:00 Altrincham vs. Yeovil; 15:00 Hornchurch vs. Hartlepool; 15:00 Sutton vs. Harrogate</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20270102190000 +0000" stop="20270102211500 +0000" channel="CA| DAZN 11 HD">
-    <title lang="en">Premier League - Bermuda: St. George's Colts vs. YMSC</title>
-    <desc lang="en">Watch Soccer action as YMSC takes on St. George's Colts
+  <programme start="20270102200000 +0000" stop="20270102221500 +0000" channel="CA| DAZN 11 HD">
+    <title lang="en">Jamaica Women's Premier League: Real Mobay AFC vs. Frazsiers Whip FC</title>
+    <desc lang="en">Watch Soccer action as Real Mobay takes on Frazsiers Whip
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 17:00 Roma vs. Frosinone (DAZN 4); 17:00 Purdue @ Rutgers (DAZN 12); 17:00 Iowa @ Ohio State (DAZN 13); 17:00 Obradoiro vs. Valencia; 17:30 Bournemouth vs. Aston Villa (DAZN 3); 18:00 London Lions vs. Sheffield Sharks (DAZN 5); 18:00 Springers United SC vs. Federal United FC (DAZN 6); 18:00 Surrey 89ers v Cheshire Phoenix (DAZN 7); 18:30 Malaga vs. Bilbao (DAZN 1); 19:00 PVV vs. Inter Moengotapoe (DAZN 2); 19:00 Michigan @ Washington (DAZN 8); 19:00 Indiana @ USC (DAZN 9); 19:00 Penn State @ Oregon (DAZN 10); 19:45 Monza vs. Milan (DAZN 3); 20:00 Real Mobay AFC vs. Frazsiers Whip FC (DAZN 4); 20:00 Real Madrid vs. Tenerife (DAZN 12); 20:45 Nebraska @ Michigan State (DAZN 1); 21:00 San Juan Jabloteh vs. La Horquetta Rangers (DAZN 5)</desc>
+Istodobno na DAZN-u (UTC): 18:00 London Lions vs. Sheffield Sharks (DAZN 4); 18:00 Springers United SC vs. Federal United FC (DAZN 5); 18:00 Surrey 89ers v Cheshire Phoenix (DAZN 6); 18:30 Malaga vs. Bilbao (DAZN 1); 19:00 PVV vs. Inter Moengotapoe (DAZN 2); 19:00 DePaul @ Providence (DAZN 7); 19:00 Michigan @ Washington (DAZN 8); 19:00 Indiana @ USC (DAZN 9); 19:00 Penn State @ Oregon (DAZN 10); 19:00 St. George's Colts vs. YMSC; 19:45 Monza vs. Milan (DAZN 3); 20:00 Real Madrid vs. Tenerife (DAZN 12); 20:45 Nebraska @ Michigan State (DAZN 1); 21:00 Maryland @ Ohio State (DAZN 4); 21:00 Queen’s Park Cricket Club FC vs. Morvant Caledonia United (DAZN 5); 21:00 Eagles FC vs. Police Force FC (DAZN 6); 21:30 Commanders @ Jaguars (DAZN 2); 21:30 Commanders @ Jaguars (in French) (DAZN 7); 21:30 Leo Victor vs. Flora (DAZN 8)</desc>
     <category lang="en">Soccer</category>
+  </programme>
+  <programme start="20270103010000 +0000" stop="20270103031500 +0000" channel="CA| DAZN 11 HD">
+    <title lang="en">NCAA Men's Basketball: UTEP @ New Mexico</title>
+    <desc lang="en">Watch Basketball action as UTEP takes on New Mexico
+(Kraj procijenjen.)
+
+Istodobno na DAZN-u (UTC): 23:00 Maryland @ UCLA (DAZN 1); 23:00 Indiana @ Minnesota (DAZN 3); 23:00 San Juan Jabloteh vs. La Horquetta Rangers (DAZN 9); 23:00 Central FC vs. Point Fortin Civic (DAZN 10); 00:00 Somerset Trojans vs. Devonshire Cougars (DAZN 4); 00:00 Voorwaarts vs. Notch (DAZN 5); 01:00 Chiefs @ Chargers (DAZN 2); 01:00 Chiefs @ Chargers (in French) (DAZN 6); 01:00 Nebraska @ UCLA (DAZN 7); 01:00 Wisconsin @ Illinois (DAZN 8)</desc>
+    <category lang="en">Basketball</category>
   </programme>
   <programme start="20270103123000 +0000" stop="20270103144500 +0000" channel="CA| DAZN 11 HD">
     <title lang="en">FDH Bank Premiership - Malawi: Chitipa United vs. Dedza Dynamos FC</title>
@@ -6298,12 +6335,12 @@ Istodobno na DAZN-u (UTC): 16:00 Caledonia Gladiators vs. Bristol Flyers (DAZN 1
 Istodobno na DAZN-u (UTC): 17:00 Bilbao vs. Força Lleida (DAZN 3); 17:00 Breogán vs. Coruña (DAZN 4); 17:00 Toledo @ Michigan (DAZN 5); 18:30 Girona vs. Andorra (DAZN 1); 19:00 New Haven @ Nebraska (DAZN 2); 19:30 Crystal Palace vs. Bournemouth (DAZN 6); 19:30 Coventry vs. Brentford (DAZN 7); 19:30 Newcastle vs. Nottingham Forest (DAZN 8); 19:30 Sporting vs. Benfica (DAZN 9); 19:30 Man United vs. Sunderland (DAZN 10); 19:30 Fulham vs. Arsenal (DAZN 11); 20:00 Malaga vs. Obradoiro (DAZN 3); 20:00 UCAM Murcia vs. Joventut (DAZN 4); 20:15 Aston Villa vs. Liverpool (DAZN 13); 20:15 Ipswich vs. Chelsea; 21:00 Oliveirense vs. Portimonense (DAZN 5); 21:00 Oregon @ Ohio State; 22:00 NFL Fantasy Live (DAZN 1)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20270102125000 +0000" stop="20270102150500 +0000" channel="CA| DAZN 12 HD">
-    <title lang="en">Division 1 - UAE: Al Dhaid vs. Al Orooba</title>
-    <desc lang="en">Watch Soccer action as Al Orooba takes on Al Dhaid
+  <programme start="20270102125500 +0000" stop="20270102151000 +0000" channel="CA| DAZN 12 HD">
+    <title lang="en">Division 1 - UAE: Al Ittifaq vs. Al Bataeh</title>
+    <desc lang="en">Watch Soccer action as Al Ittifaq takes on Al Bataeh
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 11:30 Cagliari vs. Genoa (DAZN 1); 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Brighton vs. Man United (DAZN 3); 12:30 Ministry of Sports Cup (DAZN 4); 12:30 Karonga United vs. Silver Strikers (DAZN 5); 12:30 Blue Eagles vs. Kamuzu Barracks FC (DAZN 6); 12:30 Mighty Mukuru Wanderers vs. Civil Service United (DAZN 7); 12:30 Fenerbahçe vs. Galatasaray (DAZN 8); 12:45 Al Wahda vs. Nizwa (DAZN 9); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 10); 12:50 Emirates Club vs. Forte Virtus (DAZN 11); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 13); 13:00 Kitwe United vs. Forest Rangers; 13:00 Wealdstone vs. Aldershot; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio; 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 5); 15:00 Liverpool vs. Coventry (DAZN 6); 15:00 Sunderland vs. Hull (DAZN 7)</desc>
+Istodobno na DAZN-u (UTC): 11:30 Cagliari vs. Genoa (DAZN 1); 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Brighton vs. Man United (DAZN 3); 12:30 Karonga United vs. Silver Strikers (DAZN 4); 12:30 Blue Eagles vs. Kamuzu Barracks FC (DAZN 5); 12:30 Mighty Mukuru Wanderers vs. Civil Service United (DAZN 6); 12:30 Fenerbahçe vs. Galatasaray (DAZN 7); 12:45 Al Wahda vs. Nizwa (DAZN 8); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 9); 12:50 Emirates Club vs. Forte Virtus (DAZN 10); 12:50 Al Dhaid vs. Al Orooba (DAZN 11); 13:00 Kitwe United vs. Forest Rangers (DAZN 13); 13:00 Wealdstone vs. Aldershot; 13:15 Ministry of Sports Cup; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio; 14:30 Raja Aït Iazza (ARAFF) vs. RS Berkane (RSB); 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 4); 15:00 Liverpool vs. Coventry (DAZN 5)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20270102170000 +0000" stop="20270102191500 +0000" channel="CA| DAZN 12 HD">
@@ -6311,7 +6348,7 @@ Istodobno na DAZN-u (UTC): 11:30 Cagliari vs. Genoa (DAZN 1); 12:10 RWS: Thananc
     <desc lang="en">Watch Basketball action as Rutgers takes on Purdue
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 5); 15:00 Liverpool vs. Coventry (DAZN 6); 15:00 Sunderland vs. Hull (DAZN 7); 15:00 Arsenal vs. Ipswich (DAZN 8); 15:00 Worthing vs. Kidderminster (DAZN 9); 15:00 Fylde vs. Boreham Wood; 15:00 Jeunesse Club vs. ASC Kara; 15:00 Carlisle vs. Solihull Moors; 15:00 Tamworth vs. Gateshead; 15:00 Türk Telekom vs. Bahçeşehir Koleji; 15:00 Dagenham &amp; Redbridge vs. Chelmsford; 15:00 Forest Green vs. Barrow; 15:00 Woking vs. Scunthorpe; 15:00 FC Halifax Town vs. Southend; 15:00 Boston vs. Eastleigh; 15:00 Altrincham vs. Yeovil; 15:00 Hornchurch vs. Hartlepool; 15:00 Sutton vs. Harrogate; 16:00 Olimpia Milano vs. Varese (DAZN 2)</desc>
+Istodobno na DAZN-u (UTC): 13:15 Ministry of Sports Cup; 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 4); 15:00 Liverpool vs. Coventry (DAZN 5); 15:00 Sunderland vs. Hull (DAZN 6); 15:00 Arsenal vs. Ipswich (DAZN 7); 15:00 Worthing vs. Kidderminster (DAZN 8); 15:00 Fylde vs. Boreham Wood; 15:00 Jeunesse Club vs. ASC Kara; 15:00 Carlisle vs. Solihull Moors; 15:00 Tamworth vs. Gateshead; 15:00 Türk Telekom vs. Bahçeşehir Koleji; 15:00 Dagenham &amp; Redbridge vs. Chelmsford; 15:00 Forest Green vs. Barrow; 15:00 Woking vs. Scunthorpe; 15:00 FC Halifax Town vs. Southend; 15:00 Boston vs. Eastleigh; 15:00 Altrincham vs. Yeovil; 15:00 Hornchurch vs. Hartlepool; 15:00 Sutton vs. Harrogate</desc>
     <category lang="en">Basketball</category>
   </programme>
   <programme start="20270102200000 +0000" stop="20270102221500 +0000" channel="CA| DAZN 12 HD">
@@ -6319,7 +6356,7 @@ Istodobno na DAZN-u (UTC): 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Br
     <desc lang="en">Watch Basketball action as Tenerife takes on Real Madrid
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 18:00 London Lions vs. Sheffield Sharks (DAZN 5); 18:00 Springers United SC vs. Federal United FC (DAZN 6); 18:00 Surrey 89ers v Cheshire Phoenix (DAZN 7); 18:30 Malaga vs. Bilbao (DAZN 1); 19:00 PVV vs. Inter Moengotapoe (DAZN 2); 19:00 Michigan @ Washington (DAZN 8); 19:00 Indiana @ USC (DAZN 9); 19:00 Penn State @ Oregon (DAZN 10); 19:00 St. George's Colts vs. YMSC (DAZN 11); 19:45 Monza vs. Milan (DAZN 3); 20:00 Real Mobay AFC vs. Frazsiers Whip FC (DAZN 4); 20:45 Nebraska @ Michigan State (DAZN 1); 21:00 San Juan Jabloteh vs. La Horquetta Rangers (DAZN 5); 21:30 Commanders @ Jaguars (DAZN 2); 21:30 Commanders @ Jaguars (in French) (DAZN 6); 21:30 Leo Victor vs. Flora (DAZN 7); 22:00 Eagles FC vs. Club Sando FC (DAZN 3)</desc>
+Istodobno na DAZN-u (UTC): 18:00 London Lions vs. Sheffield Sharks (DAZN 4); 18:00 Springers United SC vs. Federal United FC (DAZN 5); 18:00 Surrey 89ers v Cheshire Phoenix (DAZN 6); 18:30 Malaga vs. Bilbao (DAZN 1); 19:00 PVV vs. Inter Moengotapoe (DAZN 2); 19:00 DePaul @ Providence (DAZN 7); 19:00 Michigan @ Washington (DAZN 8); 19:00 Indiana @ USC (DAZN 9); 19:00 Penn State @ Oregon (DAZN 10); 19:00 St. George's Colts vs. YMSC; 19:45 Monza vs. Milan (DAZN 3); 20:00 Real Mobay AFC vs. Frazsiers Whip FC (DAZN 11); 20:45 Nebraska @ Michigan State (DAZN 1); 21:00 Maryland @ Ohio State (DAZN 4); 21:00 Queen’s Park Cricket Club FC vs. Morvant Caledonia United (DAZN 5); 21:00 Eagles FC vs. Police Force FC (DAZN 6); 21:30 Commanders @ Jaguars (DAZN 2); 21:30 Commanders @ Jaguars (in French) (DAZN 7); 21:30 Leo Victor vs. Flora (DAZN 8)</desc>
     <category lang="en">Basketball</category>
   </programme>
   <programme start="20270103123000 +0000" stop="20270103144500 +0000" channel="CA| DAZN 12 HD">
@@ -6345,12 +6382,12 @@ Istodobno na DAZN-u (UTC): 14:00 Udinese vs. Atalanta (DAZN 1); 14:00 Chelsea vs
 Istodobno na DAZN-u (UTC): 17:00 Toledo @ Michigan (DAZN 5); 18:30 Girona vs. Andorra (DAZN 1); 19:00 New Haven @ Nebraska (DAZN 2); 19:30 Crystal Palace vs. Bournemouth (DAZN 6); 19:30 Coventry vs. Brentford (DAZN 7); 19:30 Newcastle vs. Nottingham Forest (DAZN 8); 19:30 Sporting vs. Benfica (DAZN 9); 19:30 Man United vs. Sunderland (DAZN 10); 19:30 Fulham vs. Arsenal (DAZN 11); 19:50 ASC Police vs. FC Nouadhibou (DAZN 12); 20:00 Malaga vs. Obradoiro (DAZN 3); 20:00 UCAM Murcia vs. Joventut (DAZN 4); 20:15 Ipswich vs. Chelsea; 21:00 Oliveirense vs. Portimonense (DAZN 5); 21:00 Oregon @ Ohio State; 22:00 NFL Fantasy Live (DAZN 1)</desc>
     <category lang="en">Soccer</category>
   </programme>
-  <programme start="20270102125500 +0000" stop="20270102151000 +0000" channel="CA| DAZN 13 HD">
-    <title lang="en">Division 1 - UAE: Al Ittifaq vs. Al Bataeh</title>
-    <desc lang="en">Watch Soccer action as Al Ittifaq takes on Al Bataeh
+  <programme start="20270102130000 +0000" stop="20270102151500 +0000" channel="CA| DAZN 13 HD">
+    <title lang="en">ZPL Men's National League - Zambia: Kitwe United vs. Forest Rangers</title>
+    <desc lang="en">Watch Soccer action as Kitwe United takes on Forest Rangers
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 11:30 Cagliari vs. Genoa (DAZN 1); 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Brighton vs. Man United (DAZN 3); 12:30 Ministry of Sports Cup (DAZN 4); 12:30 Karonga United vs. Silver Strikers (DAZN 5); 12:30 Blue Eagles vs. Kamuzu Barracks FC (DAZN 6); 12:30 Mighty Mukuru Wanderers vs. Civil Service United (DAZN 7); 12:30 Fenerbahçe vs. Galatasaray (DAZN 8); 12:45 Al Wahda vs. Nizwa (DAZN 9); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 10); 12:50 Emirates Club vs. Forte Virtus (DAZN 11); 12:50 Al Dhaid vs. Al Orooba (DAZN 12); 13:00 Kitwe United vs. Forest Rangers; 13:00 Wealdstone vs. Aldershot; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio; 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 5); 15:00 Liverpool vs. Coventry (DAZN 6); 15:00 Sunderland vs. Hull (DAZN 7)</desc>
+Istodobno na DAZN-u (UTC): 11:30 Cagliari vs. Genoa (DAZN 1); 12:10 RWS: Thananchai vs. Ferreira (DAZN 2); 12:30 Brighton vs. Man United (DAZN 3); 12:30 Karonga United vs. Silver Strikers (DAZN 4); 12:30 Blue Eagles vs. Kamuzu Barracks FC (DAZN 5); 12:30 Mighty Mukuru Wanderers vs. Civil Service United (DAZN 6); 12:30 Fenerbahçe vs. Galatasaray (DAZN 7); 12:45 Al Wahda vs. Nizwa (DAZN 8); 12:50 Dibba Al Fujairah vs. Dubai City (DAZN 9); 12:50 Emirates Club vs. Forte Virtus (DAZN 10); 12:50 Al Dhaid vs. Al Orooba (DAZN 11); 12:55 Al Ittifaq vs. Al Bataeh (DAZN 12); 13:00 Wealdstone vs. Aldershot; 13:15 Ministry of Sports Cup; 14:00 Torino vs. Venezia (DAZN 1); 14:00 Fiorentina vs. Lazio; 14:30 Raja Aït Iazza (ARAFF) vs. RS Berkane (RSB); 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 4); 15:00 Liverpool vs. Coventry (DAZN 5)</desc>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20270102170000 +0000" stop="20270102191500 +0000" channel="CA| DAZN 13 HD">
@@ -6358,7 +6395,7 @@ Istodobno na DAZN-u (UTC): 11:30 Cagliari vs. Genoa (DAZN 1); 12:10 RWS: Thananc
     <desc lang="en">Watch Basketball action as Ohio State takes on Iowa
 (Kraj procijenjen.)
 
-Istodobno na DAZN-u (UTC): 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 5); 15:00 Liverpool vs. Coventry (DAZN 6); 15:00 Sunderland vs. Hull (DAZN 7); 15:00 Arsenal vs. Ipswich (DAZN 8); 15:00 Worthing vs. Kidderminster (DAZN 9); 15:00 Fylde vs. Boreham Wood; 15:00 Jeunesse Club vs. ASC Kara; 15:00 Carlisle vs. Solihull Moors; 15:00 Tamworth vs. Gateshead; 15:00 Türk Telekom vs. Bahçeşehir Koleji; 15:00 Dagenham &amp; Redbridge vs. Chelmsford; 15:00 Forest Green vs. Barrow; 15:00 Woking vs. Scunthorpe; 15:00 FC Halifax Town vs. Southend; 15:00 Boston vs. Eastleigh; 15:00 Altrincham vs. Yeovil; 15:00 Hornchurch vs. Hartlepool; 15:00 Sutton vs. Harrogate; 16:00 Olimpia Milano vs. Varese (DAZN 2)</desc>
+Istodobno na DAZN-u (UTC): 13:15 Ministry of Sports Cup; 15:00 Nottingham Forest vs. Fulham (DAZN 3); 15:00 Brentford vs. Crystal Palace (DAZN 4); 15:00 Liverpool vs. Coventry (DAZN 5); 15:00 Sunderland vs. Hull (DAZN 6); 15:00 Arsenal vs. Ipswich (DAZN 7); 15:00 Worthing vs. Kidderminster (DAZN 8); 15:00 Fylde vs. Boreham Wood; 15:00 Jeunesse Club vs. ASC Kara; 15:00 Carlisle vs. Solihull Moors; 15:00 Tamworth vs. Gateshead; 15:00 Türk Telekom vs. Bahçeşehir Koleji; 15:00 Dagenham &amp; Redbridge vs. Chelmsford; 15:00 Forest Green vs. Barrow; 15:00 Woking vs. Scunthorpe; 15:00 FC Halifax Town vs. Southend; 15:00 Boston vs. Eastleigh; 15:00 Altrincham vs. Yeovil; 15:00 Hornchurch vs. Hartlepool; 15:00 Sutton vs. Harrogate</desc>
     <category lang="en">Basketball</category>
   </programme>
   <programme start="20270103125000 +0000" stop="20270103150500 +0000" channel="CA| DAZN 13 HD">
